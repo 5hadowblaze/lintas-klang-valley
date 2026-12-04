@@ -1,0 +1,738 @@
+{
+  "name": "08-recovery",
+  "series": "verified",
+  "build": "3b12dcea28c120029e9ad0ee5f41ad9aa8d7ec9d",
+  "base": "http://127.0.0.1:8765",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "devicePixelRatio": 1,
+  "clock": "Asia/Kuala_Lumpur",
+  "date": "2025-10-15",
+  "seed": 2025,
+  "runId": "KV-AF1FEC4FC0A3",
+  "events": [
+    {
+      "seconds": 0.02,
+      "event": "Map and model ready",
+      "view": {
+        "runId": "KV-AF1FEC4FC0A3",
+        "camera": {
+          "center": [
+            101.581,
+            3.016
+          ],
+          "zoom": 9.073668539503464,
+          "pitch": 32,
+          "bearing": -13.000000000000002,
+          "elevation": 17.688110054852284
+        },
+        "minute": 480.0055666666667,
+        "period": "am",
+        "roadEngine": "matsim",
+        "drawing": null,
+        "playing": true,
+        "compare": false,
+        "map": {
+          "followed": null,
+          "elevationLock": null,
+          "centerElevation": 17.688110054852284,
+          "groundAtCenter": 17.688110054852284,
+          "lastRenderMs": 1194.6000000014901,
+          "totalRenderedFrames": 38,
+          "glbAssets": {
+            "landmarks": "idle",
+            "fleet": "idle"
+          },
+          "windowStatus": "streamed",
+          "dynamicTileCount": 4,
+          "comparisonReference": null,
+          "loadedTiles": 127,
+          "qsimTraces": 125,
+          "activeActors": 236,
+          "displayedVehicles": 0,
+          "observedVehicles": 0,
+          "hasBuildings": true,
+          "scheduledPatterns": 320,
+          "renderSources": [
+            "MapLibre",
+            "Three.js",
+            "deck.gl"
+          ]
+        }
+      }
+    },
+    {
+      "seconds": 1.816,
+      "event": "Dense downtown",
+      "view": {
+        "runId": "KV-AF1FEC4FC0A3",
+        "camera": {
+          "center": [
+            101.71170000000001,
+            3.157899999999998
+          ],
+          "zoom": 15.2,
+          "pitch": 55.00000000000001,
+          "bearing": -13.000000000000002,
+          "elevation": 17.688110054852284
+        },
+        "minute": 480.30556666666234,
+        "period": "am",
+        "roadEngine": "matsim",
+        "drawing": null,
+        "playing": true,
+        "selection": "klcc",
+        "compare": false,
+        "map": {
+          "followed": null,
+          "elevationLock": null,
+          "centerElevation": 17.688110054852284,
+          "groundAtCenter": 47.43674660604542,
+          "lastRenderMs": 3094.60000000149,
+          "totalRenderedFrames": 141,
+          "glbAssets": {
+            "landmarks": "ready",
+            "fleet": "ready"
+          },
+          "windowStatus": "streamed",
+          "dynamicTileCount": 4,
+          "comparisonReference": null,
+          "loadedTiles": 123,
+          "qsimTraces": 125,
+          "activeActors": 22,
+          "displayedVehicles": 22,
+          "observedVehicles": 0,
+          "hasBuildings": true,
+          "scheduledPatterns": 320,
+          "renderSources": [
+            "MapLibre",
+            "Three.js",
+            "deck.gl"
+          ]
+        }
+      }
+    },
+    {
+      "seconds": 3.858,
+      "event": "Narrow viewport",
+      "view": {
+        "runId": "KV-AF1FEC4FC0A3",
+        "camera": {
+          "center": [
+            101.71981019222403,
+            3.1544535772387547
+          ],
+          "zoom": 15.222763520444184,
+          "pitch": 55.00000000000001,
+          "bearing": -13.000000000000002,
+          "elevation": 38.619743056861395
+        },
+        "minute": 480.64443333332383,
+        "period": "am",
+        "roadEngine": "matsim",
+        "drawing": null,
+        "playing": true,
+        "selection": "klcc",
+        "compare": false,
+        "map": {
+          "followed": null,
+          "elevationLock": null,
+          "centerElevation": 38.619743056861395,
+          "groundAtCenter": 38.619743056861395,
+          "lastRenderMs": 5127.29999999702,
+          "totalRenderedFrames": 259,
+          "glbAssets": {
+            "landmarks": "ready",
+            "fleet": "ready"
+          },
+          "windowStatus": "streamed",
+          "dynamicTileCount": 2,
+          "comparisonReference": null,
+          "loadedTiles": 98,
+          "qsimTraces": 125,
+          "activeActors": 1,
+          "displayedVehicles": 1,
+          "observedVehicles": 0,
+          "hasBuildings": true,
+          "scheduledPatterns": 320,
+          "renderSources": [
+            "MapLibre",
+            "Three.js",
+            "deck.gl"
+          ]
+        }
+      }
+    },
+    {
+      "seconds": 5.654,
+      "event": "Outer area",
+      "view": {
+        "runId": "KV-AF1FEC4FC0A3",
+        "camera": {
+          "center": [
+            101.50149999999996,
+            2.8134999999999906
+          ],
+          "zoom": 12,
+          "pitch": 38.00000000000001,
+          "bearing": -13.000000000000002,
+          "elevation": 38.619743056861395
+        },
+        "minute": 480.9444166666526,
+        "period": "am",
+        "roadEngine": "matsim",
+        "drawing": null,
+        "playing": true,
+        "selection": "kuala-langat",
+        "compare": false,
+        "map": {
+          "followed": null,
+          "elevationLock": null,
+          "centerElevation": 38.619743056861395,
+          "groundAtCenter": 6.952854512663401,
+          "lastRenderMs": 6858.19999999553,
+          "totalRenderedFrames": 363,
+          "glbAssets": {
+            "landmarks": "ready",
+            "fleet": "ready"
+          },
+          "windowStatus": "streamed",
+          "dynamicTileCount": 2,
+          "comparisonReference": null,
+          "loadedTiles": 39,
+          "qsimTraces": 125,
+          "activeActors": 3,
+          "displayedVehicles": 3,
+          "observedVehicles": 0,
+          "hasBuildings": true,
+          "scheduledPatterns": 320,
+          "renderSources": [
+            "MapLibre",
+            "Three.js",
+            "deck.gl"
+          ]
+        }
+      }
+    },
+    {
+      "seconds": 6.742,
+      "event": "Desktop restored",
+      "view": {
+        "runId": "KV-AF1FEC4FC0A3",
+        "camera": {
+          "center": [
+            101.50149999999996,
+            2.8134999999999906
+          ],
+          "zoom": 12,
+          "pitch": 38.00000000000001,
+          "bearing": -13.000000000000002,
+          "elevation": 38.619743056861395
+        },
+        "minute": 481.12774999998373,
+        "period": "am",
+        "roadEngine": "matsim",
+        "drawing": null,
+        "playing": true,
+        "selection": "kuala-langat",
+        "compare": false,
+        "map": {
+          "followed": null,
+          "elevationLock": null,
+          "centerElevation": 38.619743056861395,
+          "groundAtCenter": 6.952854512663401,
+          "lastRenderMs": 7943.89999999851,
+          "totalRenderedFrames": 386,
+          "glbAssets": {
+            "landmarks": "ready",
+            "fleet": "ready"
+          },
+          "windowStatus": "streamed",
+          "dynamicTileCount": 4,
+          "comparisonReference": null,
+          "loadedTiles": 74,
+          "qsimTraces": 125,
+          "activeActors": 4,
+          "displayedVehicles": 4,
+          "observedVehicles": 0,
+          "hasBuildings": true,
+          "scheduledPatterns": 320,
+          "renderSources": [
+            "MapLibre",
+            "Three.js",
+            "deck.gl"
+          ]
+        }
+      }
+    },
+    {
+      "seconds": 9.89,
+      "event": "Saved GPS snapshot",
+      "view": {
+        "runId": "KV-AF1FEC4FC0A3",
+        "camera": {
+          "center": [
+            101.56068515553609,
+            3.0225005974908314
+          ],
+          "zoom": 18.25,
+          "pitch": 45,
+          "bearing": -13.000000000000002,
+          "elevation": 10
+        },
+        "minute": 1191,
+        "period": "offpeak",
+        "roadEngine": "matsim",
+        "drawing": null,
+        "playing": false,
+        "selection": "bus:bus-71be745231aafe4c",
+        "compare": false,
+        "map": {
+          "followed": {
+            "id": "bus:bus-71be745231aafe4c",
+            "mode": "bus",
+            "coordinates": [
+              101.56068515553609,
+              3.0225005974908314
+            ],
+            "screen": [
+              569,
+              375.5
+            ],
+            "projectedCenter": [
+              569,
+              375.5
+            ],
+            "viewport": [
+              1138,
+              751
+            ],
+            "safeFrame": true,
+            "source": "Stale GPS",
+            "structure": null
+          },
+          "elevationLock": null,
+          "centerElevation": 10,
+          "groundAtCenter": 10,
+          "lastRenderMs": 10310.19999999553,
+          "totalRenderedFrames": 508,
+          "glbAssets": {
+            "landmarks": "ready",
+            "fleet": "ready"
+          },
+          "windowStatus": "streamed",
+          "dynamicTileCount": 0,
+          "comparisonReference": null,
+          "loadedTiles": 84,
+          "qsimTraces": 125,
+          "activeActors": 1,
+          "displayedVehicles": 1,
+          "observedVehicles": 1,
+          "hasBuildings": true,
+          "scheduledPatterns": 320,
+          "renderSources": [
+            "MapLibre",
+            "Three.js",
+            "deck.gl"
+          ]
+        }
+      }
+    },
+    {
+      "seconds": 11.399,
+      "event": "Interrupted refresh retains positions",
+      "view": {
+        "runId": "KV-AF1FEC4FC0A3",
+        "camera": {
+          "center": [
+            101.56068515553609,
+            3.0225005974908314
+          ],
+          "zoom": 18.25,
+          "pitch": 45,
+          "bearing": -13.000000000000002,
+          "elevation": 10
+        },
+        "minute": 1191,
+        "period": "offpeak",
+        "roadEngine": "matsim",
+        "drawing": null,
+        "playing": false,
+        "selection": "bus:bus-71be745231aafe4c",
+        "compare": false,
+        "map": {
+          "followed": {
+            "id": "bus:bus-71be745231aafe4c",
+            "mode": "bus",
+            "coordinates": [
+              101.56068515553609,
+              3.0225005974908314
+            ],
+            "screen": [
+              569,
+              375.5
+            ],
+            "projectedCenter": [
+              569,
+              375.5
+            ],
+            "viewport": [
+              1138,
+              751
+            ],
+            "safeFrame": true,
+            "source": "Stale GPS",
+            "structure": null
+          },
+          "elevationLock": null,
+          "centerElevation": 10,
+          "groundAtCenter": 10,
+          "lastRenderMs": 11376.79999999702,
+          "totalRenderedFrames": 516,
+          "glbAssets": {
+            "landmarks": "ready",
+            "fleet": "ready"
+          },
+          "windowStatus": "streamed",
+          "dynamicTileCount": 0,
+          "comparisonReference": null,
+          "loadedTiles": 84,
+          "qsimTraces": 125,
+          "activeActors": 1,
+          "displayedVehicles": 1,
+          "observedVehicles": 1,
+          "hasBuildings": true,
+          "scheduledPatterns": 320,
+          "renderSources": [
+            "MapLibre",
+            "Three.js",
+            "deck.gl"
+          ]
+        }
+      }
+    },
+    {
+      "seconds": 11.479,
+      "event": "End",
+      "view": {
+        "runId": "KV-AF1FEC4FC0A3",
+        "camera": {
+          "center": [
+            101.56068515553609,
+            3.0225005974908314
+          ],
+          "zoom": 18.25,
+          "pitch": 45,
+          "bearing": -13.000000000000002,
+          "elevation": 10
+        },
+        "minute": 1191,
+        "period": "offpeak",
+        "roadEngine": "matsim",
+        "drawing": null,
+        "playing": false,
+        "selection": "bus:bus-71be745231aafe4c",
+        "compare": false,
+        "map": {
+          "followed": {
+            "id": "bus:bus-71be745231aafe4c",
+            "mode": "bus",
+            "coordinates": [
+              101.56068515553609,
+              3.0225005974908314
+            ],
+            "screen": [
+              569,
+              375.5
+            ],
+            "projectedCenter": [
+              569,
+              375.5
+            ],
+            "viewport": [
+              1138,
+              751
+            ],
+            "safeFrame": true,
+            "source": "Stale GPS",
+            "structure": null
+          },
+          "elevationLock": null,
+          "centerElevation": 10,
+          "groundAtCenter": 10,
+          "lastRenderMs": 11376.79999999702,
+          "totalRenderedFrames": 516,
+          "glbAssets": {
+            "landmarks": "ready",
+            "fleet": "ready"
+          },
+          "windowStatus": "streamed",
+          "dynamicTileCount": 0,
+          "comparisonReference": null,
+          "loadedTiles": 84,
+          "qsimTraces": 125,
+          "activeActors": 1,
+          "displayedVehicles": 1,
+          "observedVehicles": 1,
+          "hasBuildings": true,
+          "scheduledPatterns": 320,
+          "renderSources": [
+            "MapLibre",
+            "Three.js",
+            "deck.gl"
+          ]
+        }
+      }
+    }
+  ],
+  "errors": [],
+  "issue": null,
+  "capture": "Clocked composited viewport screenshots, encoded at 25 fps. Source frame times retained. The mobile resize is shown over the previous desktop view.",
+  "capturedSourceFrames": 241,
+  "sourceFrameTimesMs": [
+    0,
+    39,
+    100,
+    161,
+    210,
+    260,
+    306,
+    361,
+    414,
+    463,
+    513,
+    563,
+    614,
+    665,
+    727,
+    790,
+    843,
+    902,
+    959,
+    1018,
+    1078,
+    1140,
+    1197,
+    1247,
+    1297,
+    1347,
+    1396,
+    1446,
+    1496,
+    1547,
+    1597,
+    1647,
+    1693,
+    1738,
+    1785,
+    1829,
+    1872,
+    1919,
+    1971,
+    2022,
+    2073,
+    2126,
+    2175,
+    2225,
+    2275,
+    2321,
+    2371,
+    2421,
+    2472,
+    2524,
+    2575,
+    2625,
+    2674,
+    2723,
+    2773,
+    3133,
+    3182,
+    3220,
+    3266,
+    3306,
+    3348,
+    3387,
+    3435,
+    3482,
+    3521,
+    3567,
+    3606,
+    3651,
+    3690,
+    3736,
+    3777,
+    3819,
+    3857,
+    3903,
+    3939,
+    3985,
+    4021,
+    4068,
+    4106,
+    4152,
+    4189,
+    4232,
+    4272,
+    4316,
+    4355,
+    4398,
+    4437,
+    4482,
+    4520,
+    4566,
+    4610,
+    4651,
+    4688,
+    4733,
+    4770,
+    4816,
+    4853,
+    4898,
+    4936,
+    4981,
+    5017,
+    5063,
+    5100,
+    5139,
+    5183,
+    5220,
+    5265,
+    5302,
+    5348,
+    5384,
+    5429,
+    5466,
+    5503,
+    5549,
+    5586,
+    5632,
+    5668,
+    6018,
+    6055,
+    6101,
+    6138,
+    6182,
+    6221,
+    6266,
+    6304,
+    6349,
+    6390,
+    6431,
+    6470,
+    6517,
+    6556,
+    6601,
+    6638,
+    6682,
+    6720,
+    6765,
+    6807,
+    6851,
+    6900,
+    6950,
+    7003,
+    7053,
+    7091,
+    7137,
+    7184,
+    7234,
+    7284,
+    7334,
+    7382,
+    7423,
+    7469,
+    7515,
+    7557,
+    7605,
+    7652,
+    7689,
+    7739,
+    7785,
+    7823,
+    7868,
+    7905,
+    7951,
+    7992,
+    8033,
+    8072,
+    8119,
+    8174,
+    8222,
+    8274,
+    8333,
+    8401,
+    8461,
+    8512,
+    8561,
+    8613,
+    8663,
+    8712,
+    8761,
+    8811,
+    8860,
+    8911,
+    8962,
+    9012,
+    9061,
+    9102,
+    9147,
+    9186,
+    9232,
+    9270,
+    9315,
+    9352,
+    9398,
+    9436,
+    9482,
+    9521,
+    9566,
+    9603,
+    9649,
+    9686,
+    9731,
+    9769,
+    9815,
+    9853,
+    9898,
+    9942,
+    9985,
+    10023,
+    10072,
+    10116,
+    10153,
+    10199,
+    10236,
+    10281,
+    10318,
+    10365,
+    10403,
+    10449,
+    10485,
+    10532,
+    10570,
+    10616,
+    10654,
+    10699,
+    10737,
+    10782,
+    10819,
+    10865,
+    10904,
+    10948,
+    10986,
+    11032,
+    11070,
+    11115,
+    11154,
+    11198,
+    11236,
+    11282,
+    11320,
+    11366,
+    11403,
+    11473
+  ],
+  "video": "08-recovery.mp4"
+}

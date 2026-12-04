@@ -1,0 +1,11 @@
+mode,person_journeys,share_pct
+walk,1459953.048,7.5701
+wheelchair,11801.421,0.0612
+cycle,1154661.862,5.9871
+bike_transit,180635.069,0.9366
+bus,2128449.177,11.0364
+transit,933408.753,4.8399
+motorcycle,4665759.173,24.1928
+car,8655238.478,44.879
+taxi,95792.319,0.4967
+micromobility,0,0.0

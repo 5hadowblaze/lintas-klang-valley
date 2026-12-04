@@ -1,0 +1,13 @@
+{
+  "baseline": "KV-AF1FEC4FC0A3",
+  "scenario": "KV-31E7CB70121B",
+  "linksPerRun": 57,
+  "rowsChecked": 684,
+  "checks": [
+    "period",
+    "reference and scenario levels",
+    "signed delta",
+    "native event count",
+    "geographic resolution"
+  ]
+}

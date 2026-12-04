@@ -1,0 +1,2 @@
+site,period,date,count,units,direction,vehicle_class,source
+site-A,am,2025-10-15,280,vehicles_per_hour,eastbound,all,Illustrative road count

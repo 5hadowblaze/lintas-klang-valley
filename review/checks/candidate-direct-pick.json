@@ -1,0 +1,57 @@
+{
+  "selected": "rkl:KJ:shp_KJ_1:1:c87e06cb50@25920",
+  "service": "rkl:KJ:shp_KJ_1:1:c87e06cb50@25920",
+  "beforeMinute": 481.9555499999933,
+  "afterMinute": 503.08331666666527,
+  "before": {
+    "id": "rkl:KJ:shp_KJ_1:1:c87e06cb50@25920",
+    "mode": "rail",
+    "coordinates": [
+      101.64524917144638,
+      3.1040940446754544
+    ],
+    "screen": [
+      569,
+      363.7062896223163
+    ],
+    "projectedCenter": [
+      569,
+      375.50000001354533
+    ],
+    "viewport": [
+      1138,
+      751
+    ],
+    "safeFrame": true,
+    "source": "Scheduled · 2026-12-09 weekday proxy",
+    "structure": "viaduct"
+  },
+  "after": {
+    "id": "rkl:KJ:shp_KJ_1:1:c87e06cb50@25920",
+    "mode": "rail",
+    "coordinates": [
+      101.58716907768266,
+      3.084914872423978
+    ],
+    "screen": [
+      566.7746355479426,
+      363.2128994702717
+    ],
+    "projectedCenter": [
+      569,
+      375.50000000677267
+    ],
+    "viewport": [
+      1138,
+      751
+    ],
+    "safeFrame": true,
+    "source": "Scheduled · 2026-12-09 weekday proxy",
+    "structure": "viaduct"
+  },
+  "expectedStillOperating": true,
+  "expectedCoordinate": [
+    101.58716907768266,
+    3.084914872423978
+  ]
+}

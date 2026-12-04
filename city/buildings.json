@@ -1,0 +1,29 @@
+{
+  "release": "2026-11-18.0",
+  "schema": "2.0.0",
+  "crs": "EPSG:4326",
+  "source": "Overture Maps buildings and building_parts",
+  "input_bbox": [
+    100.95,
+    2.43,
+    102.1,
+    3.65
+  ],
+  "boundary": "boundary.geojson",
+  "counts": {
+    "imputed": 1431080,
+    "levels \u00d7 3.1 m": 43268,
+    "parent_or_underground_suppressed": 447,
+    "source height": 1723,
+    "landmark_shell_suppressed": 42
+  },
+  "sha256": "e6d7acfeb6dc482a2e82e957a47ffbc6c347132b95979e8ba63e05bd07c53b5f",
+  "raw_sha256": {
+    "2026-11-18.0-building-0.parquet": "a3169c90e95f38c6be9bad689b8765ae846b0dfba1b5b8080f1d3b0e2679d477",
+    "2026-11-18.0-building-1.parquet": "8139283512741c8022a9eb4798d7670d35098534d3b8863e7bfabf45ae109ab1",
+    "2026-11-18.0-building-2.parquet": "e63c66c2d1e27027a1bf1344ee5717a7a4ae17beba30a169473a7a4896fc2dd4",
+    "2026-11-18.0-building_part-0.parquet": "4be153652c33d0303a6f94e2f98dfa415bad7cbd8a309bdc421ef7c4b1cbcbcc",
+    "2026-11-18.0-building_part-1.parquet": "2816594b293c031ed6e30ce7e41080aa66cc5fd188f0c43139419f308d3eb1d6",
+    "2026-11-18.0-building_part-2.parquet": "93d0919f42eba8b705f9ec8e394ca81554f286eefac814c56ed42b7af0b15b8c"
+  }
+}

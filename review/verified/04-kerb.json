@@ -1,0 +1,799 @@
+{
+  "name": "04-kerb",
+  "series": "verified",
+  "build": "3b12dcea28c120029e9ad0ee5f41ad9aa8d7ec9d",
+  "base": "http://127.0.0.1:8765",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "devicePixelRatio": 1,
+  "clock": "Asia/Kuala_Lumpur",
+  "date": "2025-10-15",
+  "seed": 2025,
+  "runId": "KV-AF1FEC4FC0A3",
+  "events": [
+    {
+      "seconds": 0.0165,
+      "event": "Map and model ready",
+      "view": {
+        "runId": "KV-AF1FEC4FC0A3",
+        "camera": {
+          "center": [
+            101.581,
+            3.016
+          ],
+          "zoom": 9.073668539503464,
+          "pitch": 32,
+          "bearing": -13.000000000000002,
+          "elevation": 17.688110054852284
+        },
+        "minute": 480.00554999999986,
+        "period": "am",
+        "roadEngine": "matsim",
+        "drawing": null,
+        "playing": true,
+        "compare": false,
+        "map": {
+          "followed": null,
+          "elevationLock": null,
+          "centerElevation": 17.688110054852284,
+          "groundAtCenter": 17.688110054852284,
+          "lastRenderMs": 1194.5,
+          "totalRenderedFrames": 36,
+          "glbAssets": {
+            "landmarks": "idle",
+            "fleet": "idle"
+          },
+          "windowStatus": "streamed",
+          "dynamicTileCount": 4,
+          "comparisonReference": null,
+          "loadedTiles": 127,
+          "qsimTraces": 125,
+          "activeActors": 236,
+          "displayedVehicles": 0,
+          "observedVehicles": 0,
+          "hasBuildings": true,
+          "scheduledPatterns": 320,
+          "renderSources": [
+            "MapLibre",
+            "Three.js",
+            "deck.gl"
+          ]
+        }
+      }
+    },
+    {
+      "seconds": 1.8015,
+      "event": "Empty approach",
+      "view": {
+        "runId": "KV-AF1FEC4FC0A3",
+        "camera": {
+          "center": [
+            101.64777838394257,
+            3.1067614634429965
+          ],
+          "zoom": 18.5,
+          "pitch": 45,
+          "bearing": -13.000000000000002,
+          "elevation": 37.565734557966586
+        },
+        "minute": 480.0010000000002,
+        "period": "am",
+        "roadEngine": "matsim",
+        "drawing": null,
+        "playing": true,
+        "journeyId": "J-15FBF5A164",
+        "compare": false,
+        "map": {
+          "followed": {
+            "id": "TAXI-petaling-jaya-kuala-lumpur-am",
+            "mode": "taxi",
+            "phase": "empty approach",
+            "coordinates": [
+              101.64777838394257,
+              3.1067614634429965
+            ],
+            "screen": [
+              569,
+              375.50000000677267
+            ],
+            "projectedCenter": [
+              569,
+              375.50000000677267
+            ],
+            "viewport": [
+              1138,
+              751
+            ],
+            "safeFrame": true,
+            "source": "Modelled",
+            "structure": null
+          },
+          "elevationLock": null,
+          "centerElevation": 37.565734557966586,
+          "groundAtCenter": 37.565734557966586,
+          "lastRenderMs": 3026.60000000149,
+          "totalRenderedFrames": 132,
+          "glbAssets": {
+            "landmarks": "idle",
+            "fleet": "ready"
+          },
+          "windowStatus": "streamed",
+          "dynamicTileCount": 1,
+          "comparisonReference": null,
+          "loadedTiles": 80,
+          "qsimTraces": 125,
+          "activeActors": 1,
+          "displayedVehicles": 1,
+          "observedVehicles": 0,
+          "hasBuildings": true,
+          "scheduledPatterns": 320,
+          "renderSources": [
+            "MapLibre",
+            "Three.js",
+            "deck.gl"
+          ]
+        }
+      }
+    },
+    {
+      "seconds": 3.6335,
+      "event": "Occupied after pickup",
+      "view": {
+        "runId": "KV-AF1FEC4FC0A3",
+        "camera": {
+          "center": [
+            101.64426395219526,
+            3.1054865966053367
+          ],
+          "zoom": 18.5,
+          "pitch": 45,
+          "bearing": -13.000000000000002,
+          "elevation": 37.622021053292755
+        },
+        "minute": 487.05615000000944,
+        "period": "am",
+        "roadEngine": "matsim",
+        "drawing": null,
+        "playing": true,
+        "journeyId": "J-15FBF5A164",
+        "compare": false,
+        "map": {
+          "followed": {
+            "id": "TAXI-petaling-jaya-kuala-lumpur-am",
+            "mode": "taxi",
+            "phase": "occupied",
+            "coordinates": [
+              101.64426395219526,
+              3.1054865966053367
+            ],
+            "screen": [
+              568.9999999864547,
+              375.49999998645467
+            ],
+            "projectedCenter": [
+              568.9999999864547,
+              375.49999998645467
+            ],
+            "viewport": [
+              1138,
+              751
+            ],
+            "safeFrame": true,
+            "source": "Modelled",
+            "structure": null
+          },
+          "elevationLock": null,
+          "centerElevation": 37.622021053292755,
+          "groundAtCenter": 37.622021053292755,
+          "lastRenderMs": 4859.39999999851,
+          "totalRenderedFrames": 242,
+          "glbAssets": {
+            "landmarks": "idle",
+            "fleet": "ready"
+          },
+          "windowStatus": "streamed",
+          "dynamicTileCount": 1,
+          "comparisonReference": null,
+          "loadedTiles": 99,
+          "qsimTraces": 125,
+          "activeActors": 1,
+          "displayedVehicles": 1,
+          "observedVehicles": 0,
+          "hasBuildings": true,
+          "scheduledPatterns": 320,
+          "renderSources": [
+            "MapLibre",
+            "Three.js",
+            "deck.gl"
+          ]
+        }
+      }
+    },
+    {
+      "seconds": 10.4085,
+      "event": "Empty after drop-off",
+      "view": {
+        "runId": "KV-AF1FEC4FC0A3",
+        "camera": {
+          "center": [
+            101.69413479701367,
+            3.147948275719588
+          ],
+          "zoom": 18.5,
+          "pitch": 30,
+          "bearing": -13.000000000000002,
+          "elevation": 40.70476008214202
+        },
+        "minute": 514.1889500000452,
+        "period": "am",
+        "roadEngine": "matsim",
+        "drawing": null,
+        "playing": true,
+        "journeyId": "J-15FBF5A164",
+        "compare": false,
+        "map": {
+          "followed": {
+            "id": "TAXI-petaling-jaya-kuala-lumpur-am",
+            "mode": "taxi",
+            "phase": "empty reposition",
+            "coordinates": [
+              101.69413479701367,
+              3.147948275719588
+            ],
+            "screen": [
+              569.0000000270907,
+              375.50000001354533
+            ],
+            "projectedCenter": [
+              569.0000000270907,
+              375.50000001354533
+            ],
+            "viewport": [
+              1138,
+              751
+            ],
+            "safeFrame": true,
+            "source": "Modelled",
+            "structure": null
+          },
+          "elevationLock": null,
+          "centerElevation": 40.70476008214202,
+          "groundAtCenter": 40.70476008214202,
+          "lastRenderMs": 11642.89999999851,
+          "totalRenderedFrames": 649,
+          "glbAssets": {
+            "landmarks": "idle",
+            "fleet": "ready"
+          },
+          "windowStatus": "streamed",
+          "dynamicTileCount": 1,
+          "comparisonReference": null,
+          "loadedTiles": 104,
+          "qsimTraces": 125,
+          "activeActors": 1,
+          "displayedVehicles": 1,
+          "observedVehicles": 0,
+          "hasBuildings": true,
+          "scheduledPatterns": 320,
+          "renderSources": [
+            "MapLibre",
+            "Three.js",
+            "deck.gl"
+          ]
+        }
+      }
+    },
+    {
+      "seconds": 12.8665,
+      "event": "Goods vehicle",
+      "view": {
+        "runId": "KV-AF1FEC4FC0A3",
+        "camera": {
+          "center": [
+            101.45594665946498,
+            3.050126555362972
+          ],
+          "zoom": 18.5,
+          "pitch": 45,
+          "bearing": -13.000000000000002,
+          "elevation": 5.519625562329502
+        },
+        "minute": 486.20000000000846,
+        "period": "am",
+        "roadEngine": "matsim",
+        "drawing": null,
+        "playing": true,
+        "journeyId": "J-2A5A356EDB",
+        "compare": false,
+        "map": {
+          "followed": {
+            "id": "J-2A5A356EDB",
+            "mode": "van",
+            "phase": "delivery",
+            "coordinates": [
+              101.45594665946498,
+              3.050126555362972
+            ],
+            "screen": [
+              569.0000000270907,
+              375.49999998645467
+            ],
+            "projectedCenter": [
+              569.0000000270907,
+              375.49999998645467
+            ],
+            "viewport": [
+              1138,
+              751
+            ],
+            "safeFrame": true,
+            "source": "Modelled",
+            "structure": null
+          },
+          "elevationLock": null,
+          "centerElevation": 5.519625562329502,
+          "groundAtCenter": 5.519625562329502,
+          "lastRenderMs": 14093.80000000447,
+          "totalRenderedFrames": 796,
+          "glbAssets": {
+            "landmarks": "idle",
+            "fleet": "ready"
+          },
+          "windowStatus": "streamed",
+          "dynamicTileCount": 1,
+          "comparisonReference": null,
+          "loadedTiles": 87,
+          "qsimTraces": 125,
+          "activeActors": 3,
+          "displayedVehicles": 3,
+          "observedVehicles": 0,
+          "hasBuildings": true,
+          "scheduledPatterns": 320,
+          "renderSources": [
+            "MapLibre",
+            "Three.js",
+            "deck.gl"
+          ]
+        }
+      }
+    },
+    {
+      "seconds": 14.1375,
+      "event": "Loading at destination",
+      "view": {
+        "runId": "KV-AF1FEC4FC0A3",
+        "camera": {
+          "center": [
+            101.5186129024038,
+            3.0732767966857293
+          ],
+          "zoom": 18.5,
+          "pitch": 45,
+          "bearing": -13.000000000000002,
+          "elevation": 19.710749635289865
+        },
+        "minute": 503.79400000000396,
+        "period": "am",
+        "roadEngine": "matsim",
+        "drawing": null,
+        "playing": true,
+        "journeyId": "J-2A5A356EDB",
+        "compare": false,
+        "map": {
+          "followed": {
+            "id": "J-2A5A356EDB",
+            "mode": "van",
+            "phase": "loading",
+            "coordinates": [
+              101.5186129024038,
+              3.0732767966857293
+            ],
+            "screen": [
+              569,
+              375.5
+            ],
+            "projectedCenter": [
+              569,
+              375.5
+            ],
+            "viewport": [
+              1138,
+              751
+            ],
+            "safeFrame": true,
+            "source": "Modelled",
+            "structure": null
+          },
+          "elevationLock": null,
+          "centerElevation": 19.710749635289865,
+          "groundAtCenter": 19.710749635289865,
+          "lastRenderMs": 15359.5,
+          "totalRenderedFrames": 869,
+          "glbAssets": {
+            "landmarks": "idle",
+            "fleet": "ready"
+          },
+          "windowStatus": "streamed",
+          "dynamicTileCount": 2,
+          "comparisonReference": null,
+          "loadedTiles": 89,
+          "qsimTraces": 125,
+          "activeActors": 2,
+          "displayedVehicles": 2,
+          "observedVehicles": 0,
+          "hasBuildings": true,
+          "scheduledPatterns": 320,
+          "renderSources": [
+            "MapLibre",
+            "Three.js",
+            "deck.gl"
+          ]
+        }
+      }
+    },
+    {
+      "seconds": 14.2535,
+      "event": "End",
+      "view": {
+        "runId": "KV-AF1FEC4FC0A3",
+        "camera": {
+          "center": [
+            101.5186129024038,
+            3.0732767966857293
+          ],
+          "zoom": 18.5,
+          "pitch": 45,
+          "bearing": -13.000000000000002,
+          "elevation": 19.710749635289865
+        },
+        "minute": 503.7959433333376,
+        "period": "am",
+        "roadEngine": "matsim",
+        "drawing": null,
+        "playing": true,
+        "journeyId": "J-2A5A356EDB",
+        "compare": false,
+        "map": {
+          "followed": {
+            "id": "J-2A5A356EDB",
+            "mode": "van",
+            "phase": "loading",
+            "coordinates": [
+              101.5186129024038,
+              3.0732767966857293
+            ],
+            "screen": [
+              569,
+              375.5
+            ],
+            "projectedCenter": [
+              569,
+              375.5
+            ],
+            "viewport": [
+              1138,
+              751
+            ],
+            "safeFrame": true,
+            "source": "Modelled",
+            "structure": null
+          },
+          "elevationLock": null,
+          "centerElevation": 19.710749635289865,
+          "groundAtCenter": 19.710749635289865,
+          "lastRenderMs": 15476.20000000298,
+          "totalRenderedFrames": 875,
+          "glbAssets": {
+            "landmarks": "idle",
+            "fleet": "ready"
+          },
+          "windowStatus": "streamed",
+          "dynamicTileCount": 2,
+          "comparisonReference": null,
+          "loadedTiles": 89,
+          "qsimTraces": 125,
+          "activeActors": 2,
+          "displayedVehicles": 2,
+          "observedVehicles": 0,
+          "hasBuildings": true,
+          "scheduledPatterns": 320,
+          "renderSources": [
+            "MapLibre",
+            "Three.js",
+            "deck.gl"
+          ]
+        }
+      }
+    }
+  ],
+  "errors": [],
+  "issue": null,
+  "capture": "Clocked composited viewport screenshots, encoded at 25 fps. Source frame times retained. The mobile resize is shown over the previous desktop view.",
+  "capturedSourceFrames": 281,
+  "sourceFrameTimesMs": [
+    0,
+    34,
+    99,
+    200,
+    292,
+    356,
+    410,
+    459,
+    511,
+    565,
+    623,
+    680,
+    747,
+    810,
+    857,
+    906,
+    957,
+    1007,
+    1056,
+    1107,
+    1151,
+    1188,
+    1238,
+    1290,
+    1340,
+    1390,
+    1440,
+    1490,
+    1535,
+    1580,
+    1626,
+    1674,
+    1725,
+    1776,
+    1824,
+    1874,
+    1926,
+    1976,
+    2025,
+    2074,
+    2124,
+    2174,
+    2224,
+    2275,
+    2326,
+    2375,
+    2428,
+    2487,
+    2541,
+    2591,
+    2641,
+    2692,
+    2742,
+    2791,
+    2841,
+    2892,
+    2942,
+    2991,
+    3042,
+    3093,
+    3143,
+    3191,
+    3240,
+    3290,
+    3341,
+    3391,
+    3441,
+    3492,
+    3542,
+    3591,
+    3645,
+    3699,
+    3749,
+    3803,
+    3857,
+    3907,
+    3959,
+    4012,
+    4060,
+    4108,
+    4159,
+    4210,
+    4258,
+    4308,
+    4358,
+    4409,
+    4460,
+    4510,
+    4558,
+    4608,
+    4658,
+    4708,
+    4758,
+    4807,
+    4858,
+    4909,
+    4957,
+    5008,
+    5057,
+    5109,
+    5159,
+    5207,
+    5257,
+    5307,
+    5359,
+    5409,
+    5458,
+    5508,
+    5557,
+    5608,
+    5658,
+    5708,
+    5757,
+    5808,
+    5857,
+    5908,
+    5958,
+    6008,
+    6057,
+    6108,
+    6158,
+    6208,
+    6258,
+    6310,
+    6360,
+    6408,
+    6458,
+    6507,
+    6558,
+    6608,
+    6658,
+    6709,
+    6759,
+    6809,
+    6859,
+    6916,
+    6980,
+    7033,
+    7077,
+    7125,
+    7174,
+    7223,
+    7274,
+    7324,
+    7375,
+    7424,
+    7475,
+    7534,
+    7588,
+    7638,
+    7691,
+    7736,
+    7782,
+    7830,
+    7871,
+    7923,
+    7977,
+    8025,
+    8075,
+    8124,
+    8175,
+    8225,
+    8274,
+    8325,
+    8375,
+    8426,
+    8476,
+    8526,
+    8576,
+    8625,
+    8676,
+    8737,
+    8793,
+    8842,
+    8891,
+    8940,
+    8991,
+    9044,
+    9093,
+    9142,
+    9191,
+    9240,
+    9291,
+    9341,
+    9391,
+    9442,
+    9492,
+    9542,
+    9591,
+    9643,
+    9693,
+    9742,
+    9792,
+    9843,
+    9892,
+    9942,
+    9992,
+    10041,
+    10091,
+    10141,
+    10190,
+    10241,
+    10296,
+    10349,
+    10397,
+    10446,
+    10495,
+    10543,
+    10585,
+    10628,
+    10670,
+    10715,
+    10764,
+    10817,
+    10873,
+    10923,
+    10972,
+    11021,
+    11065,
+    11117,
+    11167,
+    11210,
+    11257,
+    11309,
+    11368,
+    11425,
+    11477,
+    11536,
+    11592,
+    11641,
+    11690,
+    11741,
+    11792,
+    11842,
+    11891,
+    11941,
+    11991,
+    12041,
+    12091,
+    12143,
+    12193,
+    12241,
+    12292,
+    12344,
+    12401,
+    12459,
+    12511,
+    12560,
+    12609,
+    12657,
+    12707,
+    12757,
+    12807,
+    12857,
+    12907,
+    12960,
+    13010,
+    13058,
+    13109,
+    13159,
+    13209,
+    13258,
+    13307,
+    13357,
+    13407,
+    13457,
+    13507,
+    13556,
+    13607,
+    13657,
+    13707,
+    13757,
+    13807,
+    13856,
+    13907,
+    13958,
+    14008,
+    14056,
+    14106,
+    14157,
+    14237
+  ],
+  "video": "04-kerb.mp4"
+}

@@ -1,0 +1,53 @@
+{
+  "checks": [
+    {
+      "name": "cold launch",
+      "detail": "KV-AF1FEC4FC0A3"
+    },
+    {
+      "name": "density, OD, regional reset",
+      "detail": "Visible layers toggled"
+    },
+    {
+      "name": "locked camera",
+      "detail": {
+        "center": [
+          101.58099999999678,
+          3.016000000004354
+        ],
+        "zoom": 9.073668539503464,
+        "pitch": 38.00000000000001,
+        "bearing": 29.000000000000004,
+        "elevation": 17.68811005483832
+      }
+    },
+    {
+      "name": "clicked link equals exact exported result",
+      "detail": {
+        "runId": "KV-31E7CB70121B",
+        "engine": "matsim",
+        "linkId": "kajang--kajang",
+        "period": "am",
+        "flow": 52000,
+        "delta": -3333.3334
+      }
+    },
+    {
+      "name": "native SILO housing and income groups",
+      "detail": "SILO 0.1.0-20251013.030032-22 · SILO-11E2347DE2EF0650\nTransport run KV-31E7CB70121B"
+    },
+    {
+      "name": "save and reload",
+      "detail": "KV-31E7CB70121B"
+    },
+    {
+      "name": "local fleet import",
+      "detail": "taxi_summary-e9d85d07ffff5bbe"
+    },
+    {
+      "name": "mobile",
+      "detail": "390 × 844; no horizontal overflow"
+    }
+  ],
+  "errors": []
+}

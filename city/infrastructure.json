@@ -1,0 +1,13 @@
+{
+  "source": "OSM regional buffered network",
+  "date": "2025-01-01",
+  "counts": {
+    "mapped_walk_links": 26227,
+    "mapped_cycle_links": 4106,
+    "rail_unclassified": 1111,
+    "rail_viaduct": 562,
+    "rail_tunnel": 155
+  },
+  "coverage": "Links with explicit active-mode or facility tags only; classification does not certify step-free continuity or authorise micromobility.",
+  "vertical": "Viaduct +8 m and tunnel \u22128 m are schematic offsets; vertical survey unavailable."
+}

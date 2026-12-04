@@ -1,0 +1,27 @@
+{
+  "runId": "KV-AF1FEC4FC0A3",
+  "serviceDate": "2025-10-15",
+  "timeZone": "Asia/Kuala_Lumpur",
+  "crs": "EPSG:4326",
+  "seed": 2025,
+  "counts": {
+    "households": 3872,
+    "persons": 4840,
+    "tours": 7260,
+    "journeys": 14520,
+    "legs": 16326,
+    "vehicle_movements": 11694
+  },
+  "expanded": {
+    "residents": 8932700.000000024,
+    "personJourneys": 19205304.99999965
+  },
+  "unavailablePathDraws": {
+    "transit": 20,
+    "cycle": 2
+  },
+  "routingMethod": "For a sampled party with an unavailable mapped itinerary, redraw from its remaining eligible mode probabilities using the same seeded random stream. Keep unresolved demand as a separate record, with no boardings or vehicle movements.",
+  "scope": "Synthetic resident-tour sample with 16 behavioural draws per OD, weighted for origin populations and trip production. Stable household and person IDs across scenarios with the same seed; one or two co-travellers. Work-tour incidence describes the modelled weekday, and is not an estimate of official employment. Household members in a party travel together. Sample mode shares are discrete draws. Regional published mode shares use all probability strata. Gateway flows, fleet repositioning outside sampled trips, and freight are in the full run export.",
+  "units": "Leg km and 2025 MYR; times are service minutes including next day. Expand each table once using weight. Shared travellers link to the same id and split road operating charges and taxi fares evenly. Service vehicle occupancy here counts only the sampled party.",
+  "allToursLinked": true
+}

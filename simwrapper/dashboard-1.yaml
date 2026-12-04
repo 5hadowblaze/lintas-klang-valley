@@ -1,0 +1,15 @@
+header:
+  title: Klang Valley mobility
+  description: "15 October 2025 \xB7 KV-AF1FEC4FC0A3"
+layout:
+  modes:
+  - type: bar
+    title: Daily person journeys by primary mode
+    dataset: mode-share.csv
+    x: mode
+    columns:
+    - person_journeys
+  validation:
+  - type: table
+    title: Reserved Rapid Rail gate pairs by authority of entry
+    dataset: heldout.csv

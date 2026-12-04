@@ -1,0 +1,55 @@
+{
+  "name": "01-region",
+  "series": "before",
+  "build": "7287699f8e4d09996a11d76c1a6602b22b70db22",
+  "base": "http://127.0.0.1:8765",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "devicePixelRatio": 1,
+  "clock": "Asia/Kuala_Lumpur",
+  "date": "2025-10-15",
+  "seed": 2025,
+  "runId": "KV-C818FFC093B1",
+  "events": [
+    {
+      "seconds": 0.369,
+      "event": "Regional opening",
+      "view": {
+        "clock": "08:00"
+      }
+    },
+    {
+      "seconds": 1.921,
+      "event": "Orbit",
+      "view": {
+        "clock": "08:00"
+      }
+    },
+    {
+      "seconds": 5.196,
+      "event": "KLCC street camera",
+      "view": {
+        "clock": "08:00"
+      }
+    },
+    {
+      "seconds": 8.581,
+      "event": "Outer municipality",
+      "view": {
+        "clock": "08:01"
+      }
+    },
+    {
+      "seconds": 9.909,
+      "event": "End",
+      "view": {
+        "clock": "08:01"
+      }
+    }
+  ],
+  "errors": [],
+  "issue": null,
+  "video": "01-region.webm"
+}

@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "runtimeVersion": "314.0.8",
+  "model": "regional.zip",
+  "modelSha256": "32d1bf0b92689c5914a79e3ceda97e7c18dd65bb1c031d82b5c7fcb5b3503c7a",
+  "modelBytes": 935912,
+  "files": [
+    "engines/population.py",
+    "model/__init__.py",
+    "model/config.py",
+    "model/demand.py",
+    "model/derived/active.json",
+    "model/derived/airport.json",
+    "model/derived/connectors.json",
+    "model/derived/feeder-matches.json",
+    "model/derived/matsim-baseline.json",
+    "model/derived/matsim-kajang-feeder.json",
+    "model/derived/r5-baseline.json",
+    "model/derived/r5-double-feeder.json",
+    "model/derived/transit.json",
+    "model/engine.py",
+    "model/gateways.json",
+    "model/geography.py",
+    "model/itinerary.py",
+    "model/landuse.py",
+    "model/micromobility.py",
+    "model/observations.py",
+    "model/parameters.json",
+    "model/products.py",
+    "public/data/zones.json",
+    "scripts/pages_model.py",
+    "server/evidence.py",
+    "server/road_views.py",
+    "sources/imports.py"
+  ],
+  "runtimeFiles": [
+    "package.json",
+    "pyodide-lock.json",
+    "pyodide.asm.mjs",
+    "pyodide.asm.wasm",
+    "pyodide.mjs",
+    "python_stdlib.zip"
+  ],
+  "runtimeLicense": "MPL-2.0",
+  "runtimeSource": "https://github.com/pyodide/pyodide/tree/314.0.8",
+  "parquetReader": "hyparquet 1.34.1",
+  "runtimeArchives": {
+    "pyodide": {
+      "file": "pages_model_pyodide_314.0.8.tgz",
+      "sha256": "9a52704e0ae5b07aaacb8e4fed9f1658e8024694a078695ea45ac79dee4cefcb"
+    },
+    "hyparquet": {
+      "file": "pages_model_hyparquet_1.34.1.tgz",
+      "sha256": "8050b6ce8be0103c9495539334dad851fe68bbed815ad8cdf8da7d34965c47d9"
+    },
+    "codecs": {
+      "file": "pages_model_hyparquet_compressors_1.1.3.tgz",
+      "sha256": "8aa221143ee6a96631e8fa03c16a27a64da289f7c2892acabe0d8b77b16c00a7"
+    },
+    "fzstd": {
+      "file": "pages_model_fzstd_0.1.1.tgz",
+      "sha256": "5ed2ee2d3439067be211d0093292c708a831045372342c897437e5a4997c45c5"
+    }
+  }
+}

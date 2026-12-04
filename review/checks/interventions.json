@@ -1,0 +1,27 @@
+{
+  "outcomes": [
+    [
+      "Archive forward and reverse",
+      6
+    ],
+    [
+      "Feed outage retained observations",
+      213
+    ],
+    [
+      "Feeder matched on directed streets",
+      71
+    ],
+    [
+      "Drawn feeder run",
+      "KV-910284AE7714"
+    ],
+    [
+      "Matched 2030 housing controls",
+      "KV-AACFC53B3896",
+      "KV-A1FCE00BBB63",
+      9481680
+    ]
+  ],
+  "errors": []
+}

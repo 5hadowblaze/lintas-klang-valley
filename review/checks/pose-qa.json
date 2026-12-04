@@ -1,0 +1,3877 @@
+{
+  "stats": {
+    "driving": {
+      "n": 1,
+      "clipped": 0,
+      "minPitch": 45,
+      "maxPitch": 45
+    },
+    "going overhead": {
+      "n": 47,
+      "clipped": 0,
+      "minPitch": 0,
+      "maxPitch": 45
+    },
+    "returning 3D": {
+      "n": 48,
+      "clipped": 0,
+      "minPitch": 0,
+      "maxPitch": 50
+    },
+    "going overhead again": {
+      "n": 48,
+      "clipped": 0,
+      "minPitch": 0,
+      "maxPitch": 50
+    },
+    "returning 3D again": {
+      "n": 68,
+      "clipped": 0,
+      "minPitch": 0,
+      "maxPitch": 50
+    },
+    "taxi phase 2": {
+      "n": 27,
+      "clipped": 0,
+      "minPitch": 45,
+      "maxPitch": 45
+    },
+    "taxi phase 0": {
+      "n": 27,
+      "clipped": 0,
+      "minPitch": 45,
+      "maxPitch": 45
+    },
+    "taxi phase 1": {
+      "n": 28,
+      "clipped": 0,
+      "minPitch": 45,
+      "maxPitch": 45
+    }
+  },
+  "errors": [],
+  "samples": [
+    {
+      "stage": "driving",
+      "minute": 482.29956666666567,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999864547,
+        375.49999997968206
+      ],
+      "pitch": 45,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead",
+      "minute": 482.3667666666656,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999864547,
+        375.49999997968206
+      ],
+      "pitch": 45,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead",
+      "minute": 482.43276666666543,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999593641,
+        375.49999998645467
+      ],
+      "pitch": 45,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead",
+      "minute": 482.4999666666654,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999593641,
+        375.49999998645467
+      ],
+      "pitch": 45,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead",
+      "minute": 482.56636666666554,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999729093,
+        375.49999999322733
+      ],
+      "pitch": 44.92150901475455,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead",
+      "minute": 482.6331666666656,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999729093,
+        375.50000000677267
+      ],
+      "pitch": 44.635117946939275,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead",
+      "minute": 482.69956666666576,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000135453,
+        375.50000000677267
+      ],
+      "pitch": 44.147481293563914,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead",
+      "minute": 482.7663666666658,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999864547,
+        375.49999998645467
+      ],
+      "pitch": 43.47716265522732,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead",
+      "minute": 482.8331666666659,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999864547,
+        375.5
+      ],
+      "pitch": 42.62891184475476,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead",
+      "minute": 482.89956666666603,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.50000001354533
+      ],
+      "pitch": 41.619109179041196,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead",
+      "minute": 482.9663666666661,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999864547,
+        375.50000001354533
+      ],
+      "pitch": 40.46799868782353,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead",
+      "minute": 483.03316666666615,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999864547,
+        375.49999998645467
+      ],
+      "pitch": 39.174537511000736,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead",
+      "minute": 483.0995666666663,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000135453,
+        375.49999998645467
+      ],
+      "pitch": 37.7581178509489,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead",
+      "minute": 483.16636666666636,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.49999998645467
+      ],
+      "pitch": 36.24107261456266,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead",
+      "minute": 483.2331666666664,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 34.617950089389545,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead",
+      "minute": 483.2995666666666,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000135453,
+        375.5
+      ],
+      "pitch": 32.910462452999354,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead",
+      "minute": 483.36636666666664,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 31.142339579157035,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead",
+      "minute": 483.4331666666667,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999593641,
+        375.49999998645467
+      ],
+      "pitch": 29.305104723633505,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead",
+      "minute": 483.49956666666685,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000270907,
+        375.5
+      ],
+      "pitch": 27.42209812890488,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead",
+      "minute": 483.5663666666669,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999593641,
+        375.50000001354533
+      ],
+      "pitch": 25.517754725318966,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead",
+      "minute": 483.63316666666697,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.4999999729094
+      ],
+      "pitch": 23.581956557444954,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead",
+      "minute": 483.699966666667,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000135453,
+        375.50000001354533
+      ],
+      "pitch": 21.638980022377822,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead",
+      "minute": 483.7663666666672,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000406359,
+        375.4999999729094
+      ],
+      "pitch": 19.701715306369664,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead",
+      "minute": 483.83316666666724,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000270907,
+        375.49999998645467
+      ],
+      "pitch": 17.79446073453623,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead",
+      "minute": 483.8999666666673,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000270907,
+        375.5
+      ],
+      "pitch": 15.907063277130495,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead",
+      "minute": 483.96636666666745,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000270907,
+        375.50000001354533
+      ],
+      "pitch": 14.06397101079571,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead",
+      "minute": 484.0331666666675,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999729093,
+        375.5
+      ],
+      "pitch": 12.288572398619642,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead",
+      "minute": 484.09996666666757,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000270907,
+        375.50000004063594
+      ],
+      "pitch": 10.572303036875233,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead",
+      "minute": 484.1667666666676,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.49999998645467
+      ],
+      "pitch": 8.938932238213738,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead",
+      "minute": 484.23276666666743,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.50000001354533
+      ],
+      "pitch": 7.4013501888871165,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead",
+      "minute": 484.2999666666674,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000270907,
+        375.5
+      ],
+      "pitch": 5.988866171768635,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead",
+      "minute": 484.36636666666755,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000270907,
+        375.4999999729094
+      ],
+      "pitch": 4.672554132336088,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead",
+      "minute": 484.4327666666677,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999729093,
+        375.49999998645467
+      ],
+      "pitch": 3.5054387626122225,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead",
+      "minute": 484.49956666666776,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 2.4837609758162174,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead",
+      "minute": 484.5663666666678,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5000000270906
+      ],
+      "pitch": 1.6154832095737393,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead",
+      "minute": 484.632766666668,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.49999998645467
+      ],
+      "pitch": 0.9201037499460513,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead",
+      "minute": 484.69956666666803,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000270907,
+        375.5
+      ],
+      "pitch": 0.4129858057054463,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead",
+      "minute": 484.7663666666681,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000270907,
+        375.5
+      ],
+      "pitch": 0.10084546310000775,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead",
+      "minute": 484.83316666666815,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.50000001354533
+      ],
+      "pitch": 0,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead",
+      "minute": 484.8999666666682,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.50000001354533
+      ],
+      "pitch": 0,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead",
+      "minute": 484.96636666666836,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 0,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead",
+      "minute": 485.0331666666684,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 0,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead",
+      "minute": 485.0995666666686,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000270907,
+        375.5
+      ],
+      "pitch": 0,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead",
+      "minute": 485.16636666666864,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000270907,
+        375.5
+      ],
+      "pitch": 0,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead",
+      "minute": 485.2331666666687,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.49999998645467
+      ],
+      "pitch": 0,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead",
+      "minute": 485.29956666666885,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.49999998645467
+      ],
+      "pitch": 0,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead",
+      "minute": 485.3663666666689,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999729093,
+        375.5
+      ],
+      "pitch": 0,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead",
+      "minute": 485.43316666666897,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999729093,
+        375.5
+      ],
+      "pitch": 0,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D",
+      "minute": 485.4995666666691,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 0,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D",
+      "minute": 485.5659666666693,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 0,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D",
+      "minute": 485.63276666666934,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 0,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D",
+      "minute": 485.6995666666694,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 0.04327748119212772,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D",
+      "minute": 485.76636666666946,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000270907,
+        375.49999998645467
+      ],
+      "pitch": 0.3896927001953153,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D",
+      "minute": 485.8327666666696,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000270907,
+        375.5
+      ],
+      "pitch": 1.0615703703703658,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D",
+      "minute": 485.89996666666957,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.50000001354533
+      ],
+      "pitch": 2.026977929687488,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D",
+      "minute": 485.9663666666697,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999729093,
+        375.5
+      ],
+      "pitch": 3.2806396484374996,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D",
+      "minute": 486.0327666666699,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000270907,
+        375.4999999729094
+      ],
+      "pitch": 4.767639525462953,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D",
+      "minute": 486.09956666666994,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.49999998645467
+      ],
+      "pitch": 6.476498690682849,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D",
+      "minute": 486.16636666667,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999729093,
+        375.5
+      ],
+      "pitch": 8.394428124095786,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D",
+      "minute": 486.23276666667016,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.49999998645467
+      ],
+      "pitch": 10.486512499999987,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D",
+      "minute": 486.2995666666702,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.50000001354533
+      ],
+      "pitch": 12.713671361400438,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D",
+      "minute": 486.3663666666703,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.49999998645467
+      ],
+      "pitch": 15.077595532226571,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D",
+      "minute": 486.43316666667033,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.49999998645467
+      ],
+      "pitch": 17.540020891203692,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D",
+      "minute": 486.4995666666705,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.49999998645467
+      ],
+      "pitch": 20.07567908438226,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D",
+      "minute": 486.56636666667055,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.50000001354533
+      ],
+      "pitch": 22.64373820077403,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D",
+      "minute": 486.6327666666707,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 25.24999629629629,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D",
+      "minute": 486.69956666667076,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 27.83829882089117,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D",
+      "minute": 486.7663666666708,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.50000001354533
+      ],
+      "pitch": 30.414687726960373,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D",
+      "minute": 486.832766666671,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999729093,
+        375.5
+      ],
+      "pitch": 32.93827031249998,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D",
+      "minute": 486.89956666667103,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999729093,
+        375.49999999322733
+      ],
+      "pitch": 35.36941680410877,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D",
+      "minute": 486.9663666666711,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000135453,
+        375.50000000677267
+      ],
+      "pitch": 37.71227570800783,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D",
+      "minute": 487.03276666667125,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999864547,
+        375.49999998645467
+      ],
+      "pitch": 39.92667453703702,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D",
+      "minute": 487.0995666666713,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999864547,
+        375.5
+      ],
+      "pitch": 41.975513085937486,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D",
+      "minute": 487.16636666667137,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999864547,
+        375.49999999322733
+      ],
+      "pitch": 43.85833374113861,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D",
+      "minute": 487.2327666666715,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999729093,
+        375.49999998645467
+      ],
+      "pitch": 45.53704056712963,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D",
+      "minute": 487.2995666666716,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999864547,
+        375.49999998645467
+      ],
+      "pitch": 46.97841926359952,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D",
+      "minute": 487.36636666667164,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.50000001354533
+      ],
+      "pitch": 48.17469342357494,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D",
+      "minute": 487.4327666666718,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 49.09119999999999,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D",
+      "minute": 487.49956666667185,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.50000000677267
+      ],
+      "pitch": 49.699966934317125,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D",
+      "minute": 487.5663666666719,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.50000000677267
+      ],
+      "pitch": 49.98318635253906,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D",
+      "minute": 487.63276666667207,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999729093,
+        375.49999999322733
+      ],
+      "pitch": 50,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D",
+      "minute": 487.6995666666721,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999729093,
+        375.49999999322733
+      ],
+      "pitch": 50,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D",
+      "minute": 487.7663666666722,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.49999999322733
+      ],
+      "pitch": 50,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D",
+      "minute": 487.83276666667234,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.49999999322733
+      ],
+      "pitch": 50,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D",
+      "minute": 487.8995666666724,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 50,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D",
+      "minute": 487.96596666667256,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.49999999322733
+      ],
+      "pitch": 50,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D",
+      "minute": 488.0327666666726,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000406359,
+        375.50000000677267
+      ],
+      "pitch": 50,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D",
+      "minute": 488.0995666666727,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000406359,
+        375.50000000677267
+      ],
+      "pitch": 50,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D",
+      "minute": 488.16636666667273,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999729093,
+        375.49999999322733
+      ],
+      "pitch": 50,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D",
+      "minute": 488.2331666666728,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999729093,
+        375.49999999322733
+      ],
+      "pitch": 50,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D",
+      "minute": 488.29956666667294,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 50,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D",
+      "minute": 488.3659666666731,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999864547,
+        375.5
+      ],
+      "pitch": 50,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D",
+      "minute": 488.43276666667316,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999729093,
+        375.5
+      ],
+      "pitch": 50,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D",
+      "minute": 488.4995666666732,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999729093,
+        375.5
+      ],
+      "pitch": 50,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D",
+      "minute": 488.5659666666734,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000135453,
+        375.50000000677267
+      ],
+      "pitch": 50,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D",
+      "minute": 488.63316666667333,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000135453,
+        375.50000000677267
+      ],
+      "pitch": 50,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead again",
+      "minute": 488.6995666666735,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.50000000677267
+      ],
+      "pitch": 50,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead again",
+      "minute": 488.76636666667355,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 50,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead again",
+      "minute": 488.8327666666737,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999864547,
+        375.49999999322733
+      ],
+      "pitch": 50,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead again",
+      "minute": 488.89956666667376,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999864547,
+        375.49999999322733
+      ],
+      "pitch": 49.95935951454779,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead again",
+      "minute": 488.9663666666738,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000135453,
+        375.5
+      ],
+      "pitch": 49.700900583800646,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead again",
+      "minute": 489.032766666674,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000135453,
+        375.5
+      ],
+      "pitch": 49.216284493062034,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead again",
+      "minute": 489.09956666667404,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000135453,
+        375.49999998645467
+      ],
+      "pitch": 48.52460614218432,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead again",
+      "minute": 489.1663666666741,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 47.6317831026138,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead again",
+      "minute": 489.23276666667425,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 46.55568442750954,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead again",
+      "minute": 489.2995666666743,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000135453,
+        375.5
+      ],
+      "pitch": 45.31856243400227,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead again",
+      "minute": 489.36636666667437,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000270907,
+        375.49999999322733
+      ],
+      "pitch": 43.919763083386066,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead again",
+      "minute": 489.4331666666744,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000270907,
+        375.5
+      ],
+      "pitch": 42.380569621693844,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead again",
+      "minute": 489.4995666666746,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999593641,
+        375.50000000677267
+      ],
+      "pitch": 40.715304478094644,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead again",
+      "minute": 489.56596666667474,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999729093,
+        375.50000000677267
+      ],
+      "pitch": 38.94923513024224,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead again",
+      "minute": 489.6327666666748,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.50000000677267
+      ],
+      "pitch": 37.08681751472684,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead again",
+      "minute": 489.69956666667485,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 35.13018242668165,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead again",
+      "minute": 489.765966666675,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999729093,
+        375.5
+      ],
+      "pitch": 33.104593847307136,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead again",
+      "minute": 489.83316666667497,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 31.036964866008255,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead again",
+      "minute": 489.8995666666751,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999729093,
+        375.50000001354533
+      ],
+      "pitch": 28.90384593124554,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead again",
+      "minute": 489.9659666666753,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 26.77023383870557,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead again",
+      "minute": 490.03276666667534,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 24.625012500192668,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead again",
+      "minute": 490.0995666666754,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.4999999729094
+      ],
+      "pitch": 22.469376325584427,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead again",
+      "minute": 490.16636666667546,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 20.330549708562334,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead again",
+      "minute": 490.2327666666756,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000270907,
+        375.49999998645467
+      ],
+      "pitch": 18.222855078295186,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead again",
+      "minute": 490.2991666666758,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000270907,
+        375.50000001354533
+      ],
+      "pitch": 16.172800000181617,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead again",
+      "minute": 490.36596666667583,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000270907,
+        375.5
+      ],
+      "pitch": 14.181723281162974,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead again",
+      "minute": 490.4327666666759,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.49999998645467
+      ],
+      "pitch": 12.252387033769644,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead again",
+      "minute": 490.49956666667595,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.4999999729094
+      ],
+      "pitch": 10.411300963709067,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead again",
+      "minute": 490.566366666676,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000270907,
+        375.5
+      ],
+      "pitch": 8.672787500150164,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead again",
+      "minute": 490.63276666667616,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000270907,
+        375.5
+      ],
+      "pitch": 7.0511690722617,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead again",
+      "minute": 490.6995666666762,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000270907,
+        375.49999998645467
+      ],
+      "pitch": 5.569273820291634,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead again",
+      "minute": 490.7659666666764,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999729093,
+        375.49999998645467
+      ],
+      "pitch": 4.223498630130827,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead again",
+      "minute": 490.83276666667643,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.49999998645467
+      ],
+      "pitch": 3.0440979484562334,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead again",
+      "minute": 490.8995666666765,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000270907,
+        375.4999999729094
+      ],
+      "pitch": 2.0311131740540844,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead again",
+      "minute": 490.96636666667655,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999729093,
+        375.5
+      ],
+      "pitch": 1.206464055069077,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead again",
+      "minute": 491.0327666666767,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000270907,
+        375.50000001354533
+      ],
+      "pitch": 0.5844730206700746,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead again",
+      "minute": 491.09956666667676,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5000000270906
+      ],
+      "pitch": 0.1812136291212454,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead again",
+      "minute": 491.1663666666768,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 0.006078379089721864,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead again",
+      "minute": 491.232766666677,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 0,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead again",
+      "minute": 491.29956666667704,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 0,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead again",
+      "minute": 491.3659666666772,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 0,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead again",
+      "minute": 491.43276666667725,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 0,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead again",
+      "minute": 491.4995666666773,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.50000001354533
+      ],
+      "pitch": 0,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead again",
+      "minute": 491.56596666667747,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.50000001354533
+      ],
+      "pitch": 0,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead again",
+      "minute": 491.6327666666775,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.50000001354533
+      ],
+      "pitch": 0,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead again",
+      "minute": 491.6995666666776,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.50000001354533
+      ],
+      "pitch": 0,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead again",
+      "minute": 491.76596666667774,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.50000001354533
+      ],
+      "pitch": 0,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "going overhead again",
+      "minute": 491.8327666666778,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.50000001354533
+      ],
+      "pitch": 0,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 491.89916666667796,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.49999998645467
+      ],
+      "pitch": 0,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 491.965966666678,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.49999998645467
+      ],
+      "pitch": 0,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 492.03276666667807,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999729093,
+        375.49999998645467
+      ],
+      "pitch": 0,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 492.09916666667823,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999729093,
+        375.49999998645467
+      ],
+      "pitch": 0.07343004647713872,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 492.1659666666783,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 0.4668171142578186,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 492.23236666667844,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 1.1833912037037035,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 492.2995666666784,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.49999998645467
+      ],
+      "pitch": 2.189628710937525,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 492.36596666667856,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.50000001354533
+      ],
+      "pitch": 3.4809591796874697,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 492.4327666666786,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.49999998645467
+      ],
+      "pitch": 5.0015697337962965,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 492.4995666666787,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 6.751537866210916,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 492.56596666667883,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 8.697146607349493,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 492.6327666666789,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 10.8,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 492.69956666667895,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.50000001354533
+      ],
+      "pitch": 13.060291211841696,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 492.7659666666791,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000270907,
+        375.50000001354533
+      ],
+      "pitch": 15.440569278067077,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 492.83276666667916,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.50000001354533
+      ],
+      "pitch": 17.900513599537035,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 492.8991666666793,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.49999998645467
+      ],
+      "pitch": 20.444619644278042,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 492.9659666666794,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000270907,
+        375.50000001354533
+      ],
+      "pitch": 23.01747719816988,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 493.03276666667944,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 25.624942129629627,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 493.0995666666795,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999729093,
+        375.5
+      ],
+      "pitch": 28.22635476074216,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 493.16596666667965,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999729093,
+        375.49999998645467
+      ],
+      "pitch": 30.796446737557808,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 493.2327666666797,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.50000001354533
+      ],
+      "pitch": 33.295117187500004,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 493.29916666667987,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999864547,
+        375.49999998645467
+      ],
+      "pitch": 35.72732815845628,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 493.3659666666799,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.49999999322733
+      ],
+      "pitch": 38.03900949707034,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 493.43276666668,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.49999998645467
+      ],
+      "pitch": 40.23287037037037,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 493.49956666668004,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000270907,
+        375.5
+      ],
+      "pitch": 42.269371434642636,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 493.5659666666802,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000270907,
+        375.5
+      ],
+      "pitch": 44.123244335937464,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 493.63276666668025,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 45.76003327546296,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 493.6991666666804,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000135453,
+        375.50000001354533
+      ],
+      "pitch": 47.17431618652343,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 493.76596666668047,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.49999999322733
+      ],
+      "pitch": 48.32421367097079,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 493.8327666666805,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 49.198437500000004,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 493.8991666666807,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000135453,
+        375.5
+      ],
+      "pitch": 49.76399401132089,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 493.96596666668074,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000270907,
+        375.5
+      ],
+      "pitch": 49.99527170410157,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 494.0323666666809,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000270907,
+        375.5
+      ],
+      "pitch": 50,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 494.09956666668086,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000270907,
+        375.5
+      ],
+      "pitch": 50,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 494.165966666681,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.49999999322733
+      ],
+      "pitch": 50,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 494.2327666666811,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.49999997968206
+      ],
+      "pitch": 50,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 494.29916666668123,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.50000000677267
+      ],
+      "pitch": 50,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 494.3659666666813,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.50000000677267
+      ],
+      "pitch": 50,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 494.43276666668135,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000135453,
+        375.5
+      ],
+      "pitch": 50,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 494.4991666666815,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000135453,
+        375.5
+      ],
+      "pitch": 50,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 494.56596666668156,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 50,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 494.6327666666816,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 50,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 494.6991666666818,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999593641,
+        375.5
+      ],
+      "pitch": 50,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 494.76596666668183,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999593641,
+        375.5
+      ],
+      "pitch": 50,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 494.8327666666819,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999729093,
+        375.5
+      ],
+      "pitch": 50,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 494.89956666668195,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999729093,
+        375.5
+      ],
+      "pitch": 50,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 494.9659666666821,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000406359,
+        375.50000001354533
+      ],
+      "pitch": 50,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 495.03236666668226,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000406359,
+        375.50000001354533
+      ],
+      "pitch": 50,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 495.0991666666823,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 50,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 495.1659666666824,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 50,
+      "mode": "car",
+      "phase": "driver"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 480.06640000000016,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000812719,
+        375.50000001354533
+      ],
+      "pitch": 45,
+      "mode": "walk",
+      "phase": "waiting"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 480.1332000000002,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000812719,
+        375.50000001354533
+      ],
+      "pitch": 45,
+      "mode": "walk",
+      "phase": "waiting"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 480.2000000000003,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000541812,
+        375.5
+      ],
+      "pitch": 45,
+      "mode": "walk",
+      "phase": "waiting"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 480.26680000000033,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000541812,
+        375.5
+      ],
+      "pitch": 45,
+      "mode": "walk",
+      "phase": "waiting"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 480.3332000000005,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000541812,
+        375.5
+      ],
+      "pitch": 45,
+      "mode": "walk",
+      "phase": "waiting"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 480.40000000000055,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000541812,
+        375.5
+      ],
+      "pitch": 45,
+      "mode": "walk",
+      "phase": "waiting"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 480.4668000000006,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000541812,
+        375.5
+      ],
+      "pitch": 45,
+      "mode": "walk",
+      "phase": "waiting"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 480.53360000000066,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000541812,
+        375.5
+      ],
+      "pitch": 45,
+      "mode": "walk",
+      "phase": "waiting"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 480.6000000000008,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000541812,
+        375.5
+      ],
+      "pitch": 45,
+      "mode": "walk",
+      "phase": "waiting"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 480.666400000001,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000541812,
+        375.5
+      ],
+      "pitch": 45,
+      "mode": "walk",
+      "phase": "waiting"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 480.73360000000093,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000541812,
+        375.5
+      ],
+      "pitch": 45,
+      "mode": "walk",
+      "phase": "waiting"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 480.79960000000074,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000541812,
+        375.5
+      ],
+      "pitch": 45,
+      "mode": "walk",
+      "phase": "waiting"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 480.8664000000008,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000541812,
+        375.5
+      ],
+      "pitch": 45,
+      "mode": "walk",
+      "phase": "waiting"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 480.93360000000075,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000541812,
+        375.5
+      ],
+      "pitch": 45,
+      "mode": "walk",
+      "phase": "waiting"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 481.0000000000009,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000541812,
+        375.5
+      ],
+      "pitch": 45,
+      "mode": "walk",
+      "phase": "waiting"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 481.06680000000097,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000541812,
+        375.5
+      ],
+      "pitch": 45,
+      "mode": "walk",
+      "phase": "waiting"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 481.1332000000011,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000541812,
+        375.5
+      ],
+      "pitch": 45,
+      "mode": "walk",
+      "phase": "waiting"
+    },
+    {
+      "stage": "returning 3D again",
+      "minute": 481.2000000000012,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000541812,
+        375.5
+      ],
+      "pitch": 45,
+      "mode": "walk",
+      "phase": "waiting"
+    },
+    {
+      "stage": "taxi phase 2",
+      "minute": 481.26680000000124,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000541812,
+        375.5
+      ],
+      "pitch": 45,
+      "mode": "walk",
+      "phase": "waiting"
+    },
+    {
+      "stage": "taxi phase 2",
+      "minute": 481.3332000000014,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000541812,
+        375.5
+      ],
+      "pitch": 45,
+      "mode": "walk",
+      "phase": "waiting"
+    },
+    {
+      "stage": "taxi phase 2",
+      "minute": 481.39960000000156,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000541812,
+        375.5
+      ],
+      "pitch": 45,
+      "mode": "walk",
+      "phase": "waiting"
+    },
+    {
+      "stage": "taxi phase 2",
+      "minute": 514.2530299999999,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.4999999729094
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "empty reposition"
+    },
+    {
+      "stage": "taxi phase 2",
+      "minute": 514.3198299999999,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "empty reposition"
+    },
+    {
+      "stage": "taxi phase 2",
+      "minute": 514.3862300000001,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000541812,
+        375.4999999729094
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "empty reposition"
+    },
+    {
+      "stage": "taxi phase 2",
+      "minute": 514.4530300000001,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000270907,
+        375.5
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "empty reposition"
+    },
+    {
+      "stage": "taxi phase 2",
+      "minute": 514.5198300000002,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.49999998645467
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "empty reposition"
+    },
+    {
+      "stage": "taxi phase 2",
+      "minute": 514.58583,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "empty reposition"
+    },
+    {
+      "stage": "taxi phase 2",
+      "minute": 514.65263,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "empty reposition"
+    },
+    {
+      "stage": "taxi phase 2",
+      "minute": 514.7194300000001,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000541812,
+        375.50000001354533
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "empty reposition"
+    },
+    {
+      "stage": "taxi phase 2",
+      "minute": 514.7858300000003,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.50000000677267
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "empty reposition"
+    },
+    {
+      "stage": "taxi phase 2",
+      "minute": 514.8526300000003,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.49999999322733
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "empty reposition"
+    },
+    {
+      "stage": "taxi phase 2",
+      "minute": 514.9194300000004,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999729093,
+        375.5
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "empty reposition"
+    },
+    {
+      "stage": "taxi phase 2",
+      "minute": 514.9862300000004,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000270907,
+        375.49999998645467
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "empty reposition"
+    },
+    {
+      "stage": "taxi phase 2",
+      "minute": 515.0526300000006,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "empty reposition"
+    },
+    {
+      "stage": "taxi phase 2",
+      "minute": 515.1194300000006,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.49999999322733
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "empty reposition"
+    },
+    {
+      "stage": "taxi phase 2",
+      "minute": 515.1858300000008,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "empty reposition"
+    },
+    {
+      "stage": "taxi phase 2",
+      "minute": 515.2526300000009,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.50000000677267
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "empty reposition"
+    },
+    {
+      "stage": "taxi phase 2",
+      "minute": 515.3194300000009,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999864547,
+        375.49999998645467
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "empty reposition"
+    },
+    {
+      "stage": "taxi phase 2",
+      "minute": 515.386230000001,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.49999998645467
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "empty reposition"
+    },
+    {
+      "stage": "taxi phase 2",
+      "minute": 515.453030000001,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.49999998645467
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "empty reposition"
+    },
+    {
+      "stage": "taxi phase 2",
+      "minute": 515.5194300000012,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000135453,
+        375.49999999322733
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "empty reposition"
+    },
+    {
+      "stage": "taxi phase 2",
+      "minute": 515.5862300000013,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000135453,
+        375.5
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "empty reposition"
+    },
+    {
+      "stage": "taxi phase 2",
+      "minute": 515.6530300000013,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000135453,
+        375.5
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "empty reposition"
+    },
+    {
+      "stage": "taxi phase 2",
+      "minute": 515.7194300000015,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "empty reposition"
+    },
+    {
+      "stage": "taxi phase 2",
+      "minute": 515.7862300000015,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "empty reposition"
+    },
+    {
+      "stage": "taxi phase 0",
+      "minute": 515.8526300000017,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000135453,
+        375.49999998645467
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "empty reposition"
+    },
+    {
+      "stage": "taxi phase 0",
+      "minute": 515.9194300000017,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000135453,
+        375.49999998645467
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "empty reposition"
+    },
+    {
+      "stage": "taxi phase 0",
+      "minute": 515.9862300000018,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000135453,
+        375.5
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "empty reposition"
+    },
+    {
+      "stage": "taxi phase 0",
+      "minute": 480.06740000000036,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "empty approach"
+    },
+    {
+      "stage": "taxi phase 0",
+      "minute": 480.1342000000004,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "empty approach"
+    },
+    {
+      "stage": "taxi phase 0",
+      "minute": 480.2010000000005,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999864547,
+        375.49999999322733
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "empty approach"
+    },
+    {
+      "stage": "taxi phase 0",
+      "minute": 480.26780000000053,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999864547,
+        375.49999999322733
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "empty approach"
+    },
+    {
+      "stage": "taxi phase 0",
+      "minute": 480.3342000000007,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000135453,
+        375.49999998645467
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "empty approach"
+    },
+    {
+      "stage": "taxi phase 0",
+      "minute": 480.40100000000075,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000135453,
+        375.49999998645467
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "empty approach"
+    },
+    {
+      "stage": "taxi phase 0",
+      "minute": 480.4674000000009,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.50000000677267
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "empty approach"
+    },
+    {
+      "stage": "taxi phase 0",
+      "minute": 480.53420000000096,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.50000000677267
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "empty approach"
+    },
+    {
+      "stage": "taxi phase 0",
+      "minute": 480.601000000001,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999729093,
+        375.49999998645467
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "empty approach"
+    },
+    {
+      "stage": "taxi phase 0",
+      "minute": 480.6674000000012,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999729093,
+        375.49999998645467
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "empty approach"
+    },
+    {
+      "stage": "taxi phase 0",
+      "minute": 480.73420000000124,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000135453,
+        375.5
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "empty approach"
+    },
+    {
+      "stage": "taxi phase 0",
+      "minute": 480.8006000000014,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000135453,
+        375.5
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "empty approach"
+    },
+    {
+      "stage": "taxi phase 0",
+      "minute": 480.86740000000145,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "empty approach"
+    },
+    {
+      "stage": "taxi phase 0",
+      "minute": 480.9342000000015,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "empty approach"
+    },
+    {
+      "stage": "taxi phase 0",
+      "minute": 481.00100000000157,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.49999999322733
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "empty approach"
+    },
+    {
+      "stage": "taxi phase 0",
+      "minute": 481.0678000000016,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.49999999322733
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "empty approach"
+    },
+    {
+      "stage": "taxi phase 0",
+      "minute": 481.1342000000018,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000270907,
+        375.5
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "empty approach"
+    },
+    {
+      "stage": "taxi phase 0",
+      "minute": 481.20100000000184,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000270907,
+        375.5
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "empty approach"
+    },
+    {
+      "stage": "taxi phase 0",
+      "minute": 481.267400000002,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000270907,
+        375.5
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "empty approach"
+    },
+    {
+      "stage": "taxi phase 0",
+      "minute": 481.33420000000206,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000270907,
+        375.5
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "empty approach"
+    },
+    {
+      "stage": "taxi phase 0",
+      "minute": 481.4010000000021,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000135453,
+        375.49999999322733
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "empty approach"
+    },
+    {
+      "stage": "taxi phase 0",
+      "minute": 481.46780000000217,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000135453,
+        375.49999999322733
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "empty approach"
+    },
+    {
+      "stage": "taxi phase 0",
+      "minute": 481.53420000000233,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999864547,
+        375.49999998645467
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "empty approach"
+    },
+    {
+      "stage": "taxi phase 0",
+      "minute": 481.6010000000024,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999864547,
+        375.49999998645467
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "empty approach"
+    },
+    {
+      "stage": "taxi phase 1",
+      "minute": 481.66740000000254,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000270907,
+        375.5
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "empty approach"
+    },
+    {
+      "stage": "taxi phase 1",
+      "minute": 481.7342000000026,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000270907,
+        375.5
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "empty approach"
+    },
+    {
+      "stage": "taxi phase 1",
+      "minute": 481.80100000000266,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000135453,
+        375.5
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "empty approach"
+    },
+    {
+      "stage": "taxi phase 1",
+      "minute": 487.06740000000036,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "occupied"
+    },
+    {
+      "stage": "taxi phase 1",
+      "minute": 487.1342000000004,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "occupied"
+    },
+    {
+      "stage": "taxi phase 1",
+      "minute": 487.2006000000006,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999729093,
+        375.5
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "occupied"
+    },
+    {
+      "stage": "taxi phase 1",
+      "minute": 487.26740000000063,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999729093,
+        375.5
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "occupied"
+    },
+    {
+      "stage": "taxi phase 1",
+      "minute": 487.3342000000007,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000135453,
+        375.49999999322733
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "occupied"
+    },
+    {
+      "stage": "taxi phase 1",
+      "minute": 487.40100000000075,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000135453,
+        375.49999999322733
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "occupied"
+    },
+    {
+      "stage": "taxi phase 1",
+      "minute": 487.4674000000009,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000270907,
+        375.49999998645467
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "occupied"
+    },
+    {
+      "stage": "taxi phase 1",
+      "minute": 487.53380000000107,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000270907,
+        375.49999998645467
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "occupied"
+    },
+    {
+      "stage": "taxi phase 1",
+      "minute": 487.6006000000011,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000270907,
+        375.50000000677267
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "occupied"
+    },
+    {
+      "stage": "taxi phase 1",
+      "minute": 487.6674000000012,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000270907,
+        375.50000000677267
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "occupied"
+    },
+    {
+      "stage": "taxi phase 1",
+      "minute": 487.73420000000124,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "occupied"
+    },
+    {
+      "stage": "taxi phase 1",
+      "minute": 487.8006000000014,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "occupied"
+    },
+    {
+      "stage": "taxi phase 1",
+      "minute": 487.86740000000145,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999864547,
+        375.49999999322733
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "occupied"
+    },
+    {
+      "stage": "taxi phase 1",
+      "minute": 487.9342000000015,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999864547,
+        375.49999999322733
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "occupied"
+    },
+    {
+      "stage": "taxi phase 1",
+      "minute": 488.00060000000167,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.49999999322733
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "occupied"
+    },
+    {
+      "stage": "taxi phase 1",
+      "minute": 488.0674000000017,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.49999999322733
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "occupied"
+    },
+    {
+      "stage": "taxi phase 1",
+      "minute": 488.1338000000019,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000135453,
+        375.49999999322733
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "occupied"
+    },
+    {
+      "stage": "taxi phase 1",
+      "minute": 488.20060000000194,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000135453,
+        375.49999999322733
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "occupied"
+    },
+    {
+      "stage": "taxi phase 1",
+      "minute": 488.267400000002,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000270907,
+        375.49999998645467
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "occupied"
+    },
+    {
+      "stage": "taxi phase 1",
+      "minute": 488.33420000000206,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569.0000000270907,
+        375.49999998645467
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "occupied"
+    },
+    {
+      "stage": "taxi phase 1",
+      "minute": 488.4006000000022,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "occupied"
+    },
+    {
+      "stage": "taxi phase 1",
+      "minute": 488.46740000000227,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "occupied"
+    },
+    {
+      "stage": "taxi phase 1",
+      "minute": 488.53420000000233,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "occupied"
+    },
+    {
+      "stage": "taxi phase 1",
+      "minute": 488.6006000000025,
+      "safe": true,
+      "tag": true,
+      "center": [
+        569,
+        375.5
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "occupied"
+    },
+    {
+      "stage": "taxi phase 1",
+      "minute": 488.66740000000254,
+      "safe": true,
+      "tag": true,
+      "center": [
+        568.9999999593641,
+        375.50000000677267
+      ],
+      "pitch": 45,
+      "mode": "taxi",
+      "phase": "occupied"
+    }
+  ]
+}
