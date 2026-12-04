@@ -1,0 +1,891 @@
+{
+  "durationSeconds": 21.52,
+  "captureFrameRate": "25/1",
+  "wholeShotSampleSeconds": [
+    0.0,
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    5.0,
+    6.0,
+    7.0,
+    8.0,
+    9.0,
+    10.0,
+    11.0,
+    12.0,
+    13.0,
+    14.0,
+    15.0,
+    16.0,
+    17.0,
+    18.0,
+    19.0,
+    20.0,
+    21.0,
+    21.44
+  ],
+  "eventFrameSeconds": [
+    1.7025,
+    1.7425,
+    1.7825,
+    1.8224999999999998,
+    3.5045,
+    3.5445,
+    3.5845000000000002,
+    3.6245000000000003,
+    5.9055,
+    5.9455,
+    5.9855,
+    6.0255,
+    7.6085,
+    7.6485,
+    7.6885,
+    7.7285,
+    9.4265,
+    9.4665,
+    9.5065,
+    9.5465,
+    11.8275,
+    11.8675,
+    11.9075,
+    11.9475,
+    13.6735,
+    13.7135,
+    13.7535,
+    13.7935,
+    15.4855,
+    15.5255,
+    15.5655,
+    15.6055,
+    17.8895,
+    17.9295,
+    17.9695,
+    18.009500000000003,
+    19.6835,
+    19.723499999999998,
+    19.763499999999997,
+    19.8035
+  ],
+  "log": [
+    {
+      "seconds": 0.0205,
+      "event": "Map and model ready",
+      "view": {
+        "runId": "KV-AF1FEC4FC0A3",
+        "camera": {
+          "center": [
+            101.581,
+            3.016
+          ],
+          "zoom": 9.073668539503464,
+          "pitch": 32,
+          "bearing": -13.000000000000002,
+          "elevation": 17.688110054852284
+        },
+        "minute": 480.00554999999986,
+        "period": "am",
+        "roadEngine": "matsim",
+        "drawing": null,
+        "playing": true,
+        "compare": false,
+        "map": {
+          "followed": null,
+          "elevationLock": null,
+          "centerElevation": 17.688110054852284,
+          "groundAtCenter": 17.688110054852284,
+          "lastRenderMs": 1208.1999999955297,
+          "totalRenderedFrames": 38,
+          "glbAssets": {
+            "landmarks": "idle",
+            "fleet": "idle"
+          },
+          "windowStatus": "streamed",
+          "dynamicTileCount": 4,
+          "comparisonReference": null,
+          "loadedTiles": 127,
+          "qsimTraces": 125,
+          "activeActors": 236,
+          "displayedVehicles": 0,
+          "observedVehicles": 0,
+          "hasBuildings": true,
+          "scheduledPatterns": 320,
+          "renderSources": [
+            "MapLibre",
+            "Three.js",
+            "deck.gl"
+          ]
+        }
+      }
+    },
+    {
+      "seconds": 1.7025,
+      "event": "Bus approaching",
+      "view": {
+        "runId": "KV-AF1FEC4FC0A3",
+        "camera": {
+          "center": [
+            101.64082047162326,
+            3.1014633750077243
+          ],
+          "zoom": 18.25,
+          "pitch": 45,
+          "bearing": -13.000000000000002,
+          "elevation": 36.81158491666369
+        },
+        "minute": 487.25666666666666,
+        "period": "am",
+        "roadEngine": "matsim",
+        "drawing": null,
+        "playing": true,
+        "selection": "bus:1000165",
+        "compare": false,
+        "map": {
+          "followed": {
+            "id": "bus:P0010:P001002:0:e979f67023@27600",
+            "mode": "bus",
+            "phase": "approaching stop",
+            "coordinates": [
+              101.64082047162326,
+              3.1014633750077243
+            ],
+            "screen": [
+              569.0000000135453,
+              375.5
+            ],
+            "projectedCenter": [
+              569.0000000135453,
+              375.5
+            ],
+            "viewport": [
+              1138,
+              751
+            ],
+            "safeFrame": true,
+            "source": "GTFS + modelled 9s dwell \u00b7 2026-12-09",
+            "structure": null
+          },
+          "elevationLock": null,
+          "centerElevation": 36.81158491666369,
+          "groundAtCenter": 36.81158491666369,
+          "lastRenderMs": 2944.5,
+          "totalRenderedFrames": 135,
+          "glbAssets": {
+            "landmarks": "ready",
+            "fleet": "ready"
+          },
+          "windowStatus": "streamed",
+          "dynamicTileCount": 1,
+          "comparisonReference": null,
+          "loadedTiles": 131,
+          "qsimTraces": 125,
+          "activeActors": 3,
+          "displayedVehicles": 3,
+          "observedVehicles": 0,
+          "hasBuildings": true,
+          "scheduledPatterns": 320,
+          "renderSources": [
+            "MapLibre",
+            "Three.js",
+            "deck.gl"
+          ]
+        }
+      }
+    },
+    {
+      "seconds": 3.5045,
+      "event": "Bus at stop",
+      "view": {
+        "runId": "KV-AF1FEC4FC0A3",
+        "camera": {
+          "center": [
+            101.64008404255425,
+            3.10315274600623
+          ],
+          "zoom": 18.25,
+          "pitch": 45,
+          "bearing": -13.000000000000002,
+          "elevation": 31.980825607664883
+        },
+        "minute": 487.55666666666184,
+        "period": "am",
+        "roadEngine": "matsim",
+        "drawing": null,
+        "playing": true,
+        "selection": "bus:1000165",
+        "compare": false,
+        "map": {
+          "followed": {
+            "id": "bus:P0010:P001002:0:e979f67023@27600",
+            "mode": "bus",
+            "phase": "boarding at stop",
+            "coordinates": [
+              101.64008404839531,
+              3.1031527494959046
+            ],
+            "screen": [
+              569.0028719168497,
+              375.49940185641884
+            ],
+            "projectedCenter": [
+              569,
+              375.5
+            ],
+            "viewport": [
+              1138,
+              751
+            ],
+            "safeFrame": true,
+            "source": "GTFS + modelled 9s dwell \u00b7 2026-12-09",
+            "structure": null
+          },
+          "elevationLock": null,
+          "centerElevation": 31.980825607664883,
+          "groundAtCenter": 31.980825607664883,
+          "lastRenderMs": 4757.89999999851,
+          "totalRenderedFrames": 241,
+          "glbAssets": {
+            "landmarks": "ready",
+            "fleet": "ready"
+          },
+          "windowStatus": "streamed",
+          "dynamicTileCount": 1,
+          "comparisonReference": null,
+          "loadedTiles": 111,
+          "qsimTraces": 125,
+          "activeActors": 3,
+          "displayedVehicles": 3,
+          "observedVehicles": 0,
+          "hasBuildings": true,
+          "scheduledPatterns": 320,
+          "renderSources": [
+            "MapLibre",
+            "Three.js",
+            "deck.gl"
+          ]
+        }
+      }
+    },
+    {
+      "seconds": 5.9055,
+      "event": "Bus departing",
+      "view": {
+        "runId": "KV-AF1FEC4FC0A3",
+        "camera": {
+          "center": [
+            101.64080725921247,
+            3.1035129336318468
+          ],
+          "zoom": 18.25,
+          "pitch": 45,
+          "bearing": -13.000000000000002,
+          "elevation": 31.8284960062777
+        },
+        "minute": 487.95664999998917,
+        "period": "am",
+        "roadEngine": "matsim",
+        "drawing": null,
+        "playing": true,
+        "selection": "bus:1000165",
+        "compare": false,
+        "map": {
+          "followed": {
+            "id": "bus:P0010:P001002:0:e979f67023@27600",
+            "mode": "bus",
+            "phase": "in service",
+            "coordinates": [
+              101.64081772381225,
+              3.103518328425527
+            ],
+            "screen": [
+              574.0562888915466,
+              374.4150803140037
+            ],
+            "projectedCenter": [
+              568.9999999864547,
+              375.5
+            ],
+            "viewport": [
+              1138,
+              751
+            ],
+            "safeFrame": true,
+            "source": "GTFS + modelled 9s dwell \u00b7 2026-12-09",
+            "structure": null
+          },
+          "elevationLock": null,
+          "centerElevation": 31.8284960062777,
+          "groundAtCenter": 31.8284960062777,
+          "lastRenderMs": 7157.5999999940395,
+          "totalRenderedFrames": 379,
+          "glbAssets": {
+            "landmarks": "ready",
+            "fleet": "ready"
+          },
+          "windowStatus": "streamed",
+          "dynamicTileCount": 1,
+          "comparisonReference": null,
+          "loadedTiles": 95,
+          "qsimTraces": 125,
+          "activeActors": 1,
+          "displayedVehicles": 1,
+          "observedVehicles": 0,
+          "hasBuildings": true,
+          "scheduledPatterns": 320,
+          "renderSources": [
+            "MapLibre",
+            "Three.js",
+            "deck.gl"
+          ]
+        }
+      }
+    },
+    {
+      "seconds": 7.6085,
+      "event": "Elevated train approaching",
+      "view": {
+        "runId": "KV-AF1FEC4FC0A3",
+        "camera": {
+          "center": [
+            101.64562826155549,
+            3.1040390179245954
+          ],
+          "zoom": 16.000139155641715,
+          "pitch": 54.99856045887882,
+          "bearing": -13.000000000000002,
+          "elevation": 41.54233320034108
+        },
+        "minute": 481.53611666666666,
+        "period": "am",
+        "roadEngine": "matsim",
+        "drawing": null,
+        "playing": true,
+        "selection": "rkl:KJ20",
+        "compare": false,
+        "map": {
+          "followed": {
+            "id": "rkl:KJ:shp_KJ_1:1:c87e06cb50@25920",
+            "mode": "rail",
+            "phase": "approaching stop",
+            "coordinates": [
+              101.64562826155549,
+              3.1040390179245954
+            ],
+            "screen": [
+              568.9999999983069,
+              369.9988439411062
+            ],
+            "projectedCenter": [
+              568.9999999983069,
+              375.49999999915343
+            ],
+            "viewport": [
+              1138,
+              751
+            ],
+            "safeFrame": true,
+            "source": "Scheduled \u00b7 2026-12-09",
+            "structure": "viaduct"
+          },
+          "elevationLock": null,
+          "centerElevation": 41.54233320034108,
+          "groundAtCenter": 41.54233320034108,
+          "lastRenderMs": 8880.89999999851,
+          "totalRenderedFrames": 482,
+          "glbAssets": {
+            "landmarks": "ready",
+            "fleet": "ready"
+          },
+          "windowStatus": "streamed",
+          "dynamicTileCount": 1,
+          "comparisonReference": null,
+          "loadedTiles": 130,
+          "qsimTraces": 125,
+          "activeActors": 15,
+          "displayedVehicles": 15,
+          "observedVehicles": 0,
+          "hasBuildings": true,
+          "scheduledPatterns": 320,
+          "renderSources": [
+            "MapLibre",
+            "Three.js",
+            "deck.gl"
+          ]
+        }
+      }
+    },
+    {
+      "seconds": 9.4265,
+      "event": "Elevated train at stop",
+      "view": {
+        "runId": "KV-AF1FEC4FC0A3",
+        "camera": {
+          "center": [
+            101.64524917441713,
+            3.1040940442442353
+          ],
+          "zoom": 17.45,
+          "pitch": 40,
+          "bearing": -13.000000000000002,
+          "elevation": 44.44632879445787
+        },
+        "minute": 481.83888333332834,
+        "period": "am",
+        "roadEngine": "matsim",
+        "drawing": null,
+        "playing": true,
+        "selection": "rkl:KJ20",
+        "compare": false,
+        "map": {
+          "followed": {
+            "id": "rkl:KJ:shp_KJ_1:1:c87e06cb50@25920",
+            "mode": "rail",
+            "phase": "boarding at stop",
+            "coordinates": [
+              101.64524917144638,
+              3.1040940446754544
+            ],
+            "screen": [
+              568.9992876193847,
+              363.70604807049625
+            ],
+            "projectedCenter": [
+              569.0000000067727,
+              375.5
+            ],
+            "viewport": [
+              1138,
+              751
+            ],
+            "safeFrame": true,
+            "source": "Scheduled \u00b7 2026-12-09",
+            "structure": "viaduct"
+          },
+          "elevationLock": null,
+          "centerElevation": 44.44632879445787,
+          "groundAtCenter": 44.44632879445787,
+          "lastRenderMs": 10690.89999999851,
+          "totalRenderedFrames": 586,
+          "glbAssets": {
+            "landmarks": "ready",
+            "fleet": "ready"
+          },
+          "windowStatus": "streamed",
+          "dynamicTileCount": 1,
+          "comparisonReference": null,
+          "loadedTiles": 91,
+          "qsimTraces": 125,
+          "activeActors": 4,
+          "displayedVehicles": 4,
+          "observedVehicles": 0,
+          "hasBuildings": true,
+          "scheduledPatterns": 320,
+          "renderSources": [
+            "MapLibre",
+            "Three.js",
+            "deck.gl"
+          ]
+        }
+      }
+    },
+    {
+      "seconds": 11.8275,
+      "event": "Elevated train departing",
+      "view": {
+        "runId": "KV-AF1FEC4FC0A3",
+        "camera": {
+          "center": [
+            101.64498909263986,
+            3.1041317963638964
+          ],
+          "zoom": 17.45,
+          "pitch": 40,
+          "bearing": -13.000000000000002,
+          "elevation": 45.442150716985196
+        },
+        "minute": 482.23886666665567,
+        "period": "am",
+        "roadEngine": "matsim",
+        "drawing": null,
+        "playing": true,
+        "selection": "rkl:KJ20",
+        "compare": false,
+        "map": {
+          "followed": {
+            "id": "rkl:KJ:shp_KJ_1:1:c87e06cb50@25920",
+            "mode": "rail",
+            "phase": "departing stop",
+            "coordinates": [
+              101.6449820688079,
+              3.1041328159068544
+            ],
+            "screen": [
+              567.316302615462,
+              363.1757507501015
+            ],
+            "projectedCenter": [
+              568.9999999932273,
+              375.5
+            ],
+            "viewport": [
+              1138,
+              751
+            ],
+            "safeFrame": true,
+            "source": "Scheduled \u00b7 2026-12-09",
+            "structure": "viaduct"
+          },
+          "elevationLock": null,
+          "centerElevation": 45.442150716985196,
+          "groundAtCenter": 45.442150716985196,
+          "lastRenderMs": 13091.5,
+          "totalRenderedFrames": 723,
+          "glbAssets": {
+            "landmarks": "ready",
+            "fleet": "ready"
+          },
+          "windowStatus": "streamed",
+          "dynamicTileCount": 1,
+          "comparisonReference": null,
+          "loadedTiles": 91,
+          "qsimTraces": 125,
+          "activeActors": 4,
+          "displayedVehicles": 4,
+          "observedVehicles": 0,
+          "hasBuildings": true,
+          "scheduledPatterns": 320,
+          "renderSources": [
+            "MapLibre",
+            "Three.js",
+            "deck.gl"
+          ]
+        }
+      }
+    },
+    {
+      "seconds": 13.6735,
+      "event": "Underground train approaching",
+      "view": {
+        "runId": "KV-AF1FEC4FC0A3",
+        "camera": {
+          "center": [
+            101.71358737939048,
+            3.1593905411763075
+          ],
+          "zoom": 16.013909558176422,
+          "pitch": 54.856108018864596,
+          "bearing": -13.000000000000002,
+          "elevation": 58.12055606828085
+        },
+        "minute": 483.35554999999977,
+        "period": "am",
+        "roadEngine": "matsim",
+        "drawing": null,
+        "playing": true,
+        "selection": "rkl:KJ10",
+        "compare": false,
+        "map": {
+          "followed": {
+            "id": "rkl:KJ:shp_KJ_1:1:c87e06cb50@27600",
+            "mode": "rail",
+            "phase": "approaching stop",
+            "coordinates": [
+              101.71358737939048,
+              3.1593905411763075
+            ],
+            "screen": [
+              568.9999999966137,
+              381.0014468407588
+            ],
+            "projectedCenter": [
+              568.9999999966137,
+              375.50000000253976
+            ],
+            "viewport": [
+              1138,
+              751
+            ],
+            "safeFrame": true,
+            "source": "Scheduled \u00b7 2026-12-09",
+            "structure": "tunnel"
+          },
+          "elevationLock": null,
+          "centerElevation": 58.12055606828085,
+          "groundAtCenter": 58.12055606828085,
+          "lastRenderMs": 14942.79999999702,
+          "totalRenderedFrames": 834,
+          "glbAssets": {
+            "landmarks": "ready",
+            "fleet": "ready"
+          },
+          "windowStatus": "streamed",
+          "dynamicTileCount": 2,
+          "comparisonReference": null,
+          "loadedTiles": 126,
+          "qsimTraces": 125,
+          "activeActors": 10,
+          "displayedVehicles": 10,
+          "observedVehicles": 0,
+          "hasBuildings": true,
+          "scheduledPatterns": 320,
+          "renderSources": [
+            "MapLibre",
+            "Three.js",
+            "deck.gl"
+          ]
+        }
+      }
+    },
+    {
+      "seconds": 15.4855,
+      "event": "Underground train at stop",
+      "view": {
+        "runId": "KV-AF1FEC4FC0A3",
+        "camera": {
+          "center": [
+            101.71326324453311,
+            3.159373011545124
+          ],
+          "zoom": 17.45,
+          "pitch": 30,
+          "bearing": -13.000000000000002,
+          "elevation": 51.130421483496825
+        },
+        "minute": 483.6555499999954,
+        "period": "am",
+        "roadEngine": "matsim",
+        "drawing": null,
+        "playing": true,
+        "selection": "rkl:KJ10",
+        "compare": false,
+        "map": {
+          "followed": {
+            "id": "rkl:KJ:shp_KJ_1:1:c87e06cb50@27600",
+            "mode": "rail",
+            "phase": "boarding at stop",
+            "coordinates": [
+              101.71326323626893,
+              3.159373011098186
+            ],
+            "screen": [
+              568.9979238516,
+              384.674217983726
+            ],
+            "projectedCenter": [
+              569.0000000135453,
+              375.49999999322733
+            ],
+            "viewport": [
+              1138,
+              751
+            ],
+            "safeFrame": true,
+            "source": "Scheduled \u00b7 2026-12-09",
+            "structure": "tunnel"
+          },
+          "elevationLock": null,
+          "centerElevation": 51.130421483496825,
+          "groundAtCenter": 51.130421483496825,
+          "lastRenderMs": 16740,
+          "totalRenderedFrames": 937,
+          "glbAssets": {
+            "landmarks": "ready",
+            "fleet": "ready"
+          },
+          "windowStatus": "streamed",
+          "dynamicTileCount": 1,
+          "comparisonReference": null,
+          "loadedTiles": 70,
+          "qsimTraces": 125,
+          "activeActors": 2,
+          "displayedVehicles": 2,
+          "observedVehicles": 0,
+          "hasBuildings": true,
+          "scheduledPatterns": 320,
+          "renderSources": [
+            "MapLibre",
+            "Three.js",
+            "deck.gl"
+          ]
+        }
+      }
+    },
+    {
+      "seconds": 17.8895,
+      "event": "Underground train departing",
+      "view": {
+        "runId": "KV-AF1FEC4FC0A3",
+        "camera": {
+          "center": [
+            101.7130634102,
+            3.1593622042466234
+          ],
+          "zoom": 17.45,
+          "pitch": 40,
+          "bearing": -13.000000000000002,
+          "elevation": 47.541219077331384
+        },
+        "minute": 484.0555333333223,
+        "period": "am",
+        "roadEngine": "matsim",
+        "drawing": null,
+        "playing": true,
+        "selection": "rkl:KJ10",
+        "compare": false,
+        "map": {
+          "followed": {
+            "id": "rkl:KJ:shp_KJ_1:1:c87e06cb50@27600",
+            "mode": "rail",
+            "phase": "departing stop",
+            "coordinates": [
+              101.71305799415205,
+              3.159361911339765
+            ],
+            "screen": [
+              567.6397451902026,
+              387.25443911112757
+            ],
+            "projectedCenter": [
+              568.9999999932273,
+              375.5
+            ],
+            "viewport": [
+              1138,
+              751
+            ],
+            "safeFrame": true,
+            "source": "Scheduled \u00b7 2026-12-09",
+            "structure": "tunnel"
+          },
+          "elevationLock": null,
+          "centerElevation": 47.541219077331384,
+          "groundAtCenter": 47.541219077331384,
+          "lastRenderMs": 19141.29999999702,
+          "totalRenderedFrames": 1072,
+          "glbAssets": {
+            "landmarks": "ready",
+            "fleet": "ready"
+          },
+          "windowStatus": "streamed",
+          "dynamicTileCount": 1,
+          "comparisonReference": null,
+          "loadedTiles": 94,
+          "qsimTraces": 125,
+          "activeActors": 2,
+          "displayedVehicles": 2,
+          "observedVehicles": 0,
+          "hasBuildings": true,
+          "scheduledPatterns": 320,
+          "renderSources": [
+            "MapLibre",
+            "Three.js",
+            "deck.gl"
+          ]
+        }
+      }
+    },
+    {
+      "seconds": 19.6835,
+      "event": "Station timetable and observed gate entries",
+      "view": {
+        "runId": "KV-AF1FEC4FC0A3",
+        "camera": {
+          "center": [
+            101.6866,
+            3.134600000000006
+          ],
+          "zoom": 16,
+          "pitch": 55.00000000000001,
+          "bearing": -13.000000000000002,
+          "elevation": 47.115271188421076
+        },
+        "minute": 484.35551666665106,
+        "period": "am",
+        "roadEngine": "matsim",
+        "drawing": null,
+        "playing": true,
+        "selection": "rkl:MR1",
+        "compare": false,
+        "map": {
+          "followed": null,
+          "elevationLock": null,
+          "centerElevation": 47.115271188421076,
+          "groundAtCenter": 57.74222889915109,
+          "lastRenderMs": 20941.79999999702,
+          "totalRenderedFrames": 1179,
+          "glbAssets": {
+            "landmarks": "ready",
+            "fleet": "ready"
+          },
+          "windowStatus": "streamed",
+          "dynamicTileCount": 2,
+          "comparisonReference": null,
+          "loadedTiles": 112,
+          "qsimTraces": 125,
+          "activeActors": 15,
+          "displayedVehicles": 15,
+          "observedVehicles": 0,
+          "hasBuildings": true,
+          "scheduledPatterns": 320,
+          "renderSources": [
+            "MapLibre",
+            "Three.js",
+            "deck.gl"
+          ]
+        }
+      }
+    },
+    {
+      "seconds": 21.4305,
+      "event": "End",
+      "view": {
+        "runId": "KV-AF1FEC4FC0A3",
+        "camera": {
+          "center": [
+            101.6866,
+            3.134600000000006
+          ],
+          "zoom": 16,
+          "pitch": 55.00000000000001,
+          "bearing": -13.000000000000002,
+          "elevation": 47.115271188421076
+        },
+        "minute": 484.6443999999801,
+        "period": "am",
+        "roadEngine": "matsim",
+        "drawing": null,
+        "playing": true,
+        "selection": "rkl:MR1",
+        "compare": false,
+        "map": {
+          "followed": null,
+          "elevationLock": null,
+          "centerElevation": 47.115271188421076,
+          "groundAtCenter": 57.74222889915109,
+          "lastRenderMs": 22674.29999999702,
+          "totalRenderedFrames": 1276,
+          "glbAssets": {
+            "landmarks": "ready",
+            "fleet": "ready"
+          },
+          "windowStatus": "streamed",
+          "dynamicTileCount": 2,
+          "comparisonReference": null,
+          "loadedTiles": 112,
+          "qsimTraces": 125,
+          "activeActors": 16,
+          "displayedVehicles": 16,
+          "observedVehicles": 0,
+          "hasBuildings": true,
+          "scheduledPatterns": 320,
+          "renderSources": [
+            "MapLibre",
+            "Three.js",
+            "deck.gl"
+          ]
+        }
+      }
+    }
+  ]
+}

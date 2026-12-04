@@ -1,0 +1,17 @@
+certifi==2026.11.20
+duckdb==2.0.1
+exactextract==0.3.0
+geopandas==1.2.1
+gtfs-realtime-bindings==3.0.0
+networkx==3.7
+numpy==2.5.5
+osmium==4.3.2
+osmnx==2.2.0
+pandas==3.1.2
+pyarrow==26.0.1
+pymupdf==2.2
+pyogrio==0.13.0
+pyproj==3.8.0
+rasterio==1.5.2
+scipy==1.18.1
+shapely==2.2.0

@@ -1,0 +1,2 @@
+person_id,origin,destination,period,purpose,mode,trips,units,date,source,weight
+sample-001,klang,kuala-lumpur,am,work,transit,1,person_journeys,2025-10-15,Illustrative diary,20

@@ -1,0 +1,8 @@
+[
+  {"id":"north-south-through","origin":"Hulu Selangor gateway","destination":"Negeri Sembilan gateway","entry":"selayang","exit":"sepang","purpose":"external through","shareOfResidents":0.0012},
+  {"id":"south-to-kl","origin":"Negeri Sembilan gateway","destination":"Kuala Lumpur","entry":"sepang","exit":"kuala-lumpur","purpose":"external incoming commuter","shareOfResidents":0.0016},
+  {"id":"kl-to-north","origin":"Kuala Lumpur","destination":"Hulu Selangor gateway","entry":"kuala-lumpur","exit":"selayang","purpose":"external outgoing commuter","shareOfResidents":0.0014},
+  {"id":"west-to-pj","origin":"Kuala Selangor gateway","destination":"Petaling Jaya","entry":"klang","exit":"petaling-jaya","purpose":"external incoming commuter","shareOfResidents":0.0010},
+  {"id":"airport-to-kl","origin":"KLIA terminals","destination":"Kuala Lumpur","entry":"sepang","exit":"kuala-lumpur","purpose":"airport passenger ground access","shareOfResidents":0.0019},
+  {"id":"kl-to-airport","origin":"Kuala Lumpur","destination":"KLIA terminals","entry":"kuala-lumpur","exit":"sepang","purpose":"airport passenger ground access","shareOfResidents":0.0019}
+]

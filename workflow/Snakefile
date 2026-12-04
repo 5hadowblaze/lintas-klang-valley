@@ -1,0 +1,37 @@
+import sys
+from pathlib import Path
+
+rule all:
+    input:
+        "public/diagnostics/r5-access.json",
+        "public/diagnostics/static-assignment.json",
+        "public/diagnostics/sumo-junction.json",
+        "public/diagnostics/validation.json",
+        "public/simwrapper/dashboard-1.yaml"
+
+models = sorted(str(p) for p in Path("model").rglob("*.py")) + sorted(str(p) for p in Path("model/derived").glob("*.json"))
+
+rule r5:
+    input: "engines/accessibility.py", "public/data/facilities.json", "public/data/network-20250101.osm.pbf", "public/data/zones.json", expand("sources/snapshots/{f}.zip",f=[p.stem for p in Path("sources/snapshots").glob("*.zip")])
+    output: "public/diagnostics/r5-access.json"
+    shell: "{sys.executable:q} engines/accessibility.py"
+
+rule static_road:
+    input: "engines/static_assignment.py", models
+    output: "public/diagnostics/static-assignment.json"
+    shell: "{sys.executable:q} engines/static_assignment.py"
+
+rule junction:
+    input: "engines/junction.py", "public/data/network-20250101.osm.pbf", models
+    output: "public/diagnostics/sumo-junction.json", "public/diagnostics/sumo-junction-replay.json"
+    shell: "{sys.executable:q} engines/junction.py"
+
+rule holdout:
+    input: "engines/validation.py", "public/data/rapidod-20251015.parquet", models
+    output: "public/diagnostics/validation.json"
+    shell: "{sys.executable:q} engines/validation.py"
+
+rule simwrapper:
+    input: "engines/simwrapper.py", models, "public/diagnostics/validation.json"
+    output: "public/simwrapper/dashboard-1.yaml","public/simwrapper/mode-share.csv","public/simwrapper/heldout.csv"
+    shell: "{sys.executable:q} engines/simwrapper.py"

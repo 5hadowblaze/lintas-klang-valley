@@ -1,0 +1,114 @@
+{
+  "engine": "Optuna 5.1.0 holdout diagnostic; SALib 1.6.0 Morris screening",
+  "runId": "KV-AF1FEC4FC0A3",
+  "units": "daily Rapid Rail gate trips per station pair, 2025-10-15",
+  "method": "Rail-primary and bike-to-transit zonal demand allocated by training-only station usage in the same zone. Crosswalk by normalized operator code and 2025 boundary; partial rail network. This conditional gate allocation is independent of the route-choice display.",
+  "totalPublishedRows": 16644,
+  "unmatchedRows": 4323,
+  "train": {
+    "rows": 9858,
+    "observedGateTrips": 455030,
+    "modelled": 430810.21,
+    "meanAbsoluteError": 56.366,
+    "meanBias": -2.457,
+    "rmse": 162.996
+  },
+  "holdout": {
+    "rows": 2463,
+    "observedGateTrips": 108307,
+    "modelled": 102139.46,
+    "meanAbsoluteError": 51.263,
+    "meanBias": -2.504,
+    "rmse": 130.645
+  },
+  "heldoutByOriginAuthority": {
+    "kuala-lumpur": {
+      "rows": 1409,
+      "observedGateTrips": 69916,
+      "modelled": 50364.98,
+      "meanAbsoluteError": 49.348,
+      "meanBias": -13.876,
+      "rmse": 104.241
+    },
+    "shah-alam": {
+      "rows": 55,
+      "observedGateTrips": 1974,
+      "modelled": 3237.52,
+      "meanAbsoluteError": 66.736,
+      "meanBias": 22.973,
+      "rmse": 122.709
+    },
+    "petaling-jaya": {
+      "rows": 249,
+      "observedGateTrips": 13767,
+      "modelled": 10342.47,
+      "meanAbsoluteError": 55.845,
+      "meanBias": -13.753,
+      "rmse": 122.36
+    },
+    "subang-jaya": {
+      "rows": 391,
+      "observedGateTrips": 11387,
+      "modelled": 8736.1,
+      "meanAbsoluteError": 26.434,
+      "meanBias": -6.78,
+      "rmse": 66.098
+    },
+    "selayang": {
+      "rows": 22,
+      "observedGateTrips": 472,
+      "modelled": 2181.26,
+      "meanAbsoluteError": 83.502,
+      "meanBias": 77.693,
+      "rmse": 115.635
+    },
+    "ampang-jaya": {
+      "rows": 152,
+      "observedGateTrips": 5160,
+      "modelled": 9508.6,
+      "meanAbsoluteError": 51.983,
+      "meanBias": 28.609,
+      "rmse": 93.13
+    },
+    "kajang": {
+      "rows": 185,
+      "observedGateTrips": 5631,
+      "modelled": 17768.54,
+      "meanAbsoluteError": 103.134,
+      "meanBias": 65.608,
+      "rmse": 319.216
+    }
+  },
+  "trainingTrials": 32,
+  "fittedExponent": 0.0007360232926851944,
+  "interpretation": "A positive bias means overprediction. A coarse zonal rail estimate and historical feed mismatch contribute to residuals. No car-driver or local walking OD is validated by these gate pairs.",
+  "sensitivity": {
+    "outcome": "regional vehicle-km / weekday",
+    "design": "Morris 8 trajectories, 4 levels; common seed 2025",
+    "inputs": {
+      "tripsPerResident": {
+        "range": [
+          1.8,
+          2.5
+        ],
+        "meanAbsoluteElementaryEffect": 59658702.4
+      },
+      "carOccupancy": {
+        "range": [
+          1.2,
+          1.7
+        ],
+        "meanAbsoluteElementaryEffect": 30115624.3
+      },
+      "taxiWaitMinutes": {
+        "range": [
+          4,
+          12
+        ],
+        "meanAbsoluteElementaryEffect": 126367.3
+      }
+    }
+  },
+  "roadCoverage": "MOT publishes all-vehicle annual ADT at named sites. Unknown direction and exact count locations prevent a like-for-like comparison to bundled directional corridor rates.",
+  "busCoverage": "KRI movement-only speeds exclude dwell. They cannot validate whole passenger door-to-door travel times. Import matching run endpoints, time intervals and observed running times for period residuals."
+}

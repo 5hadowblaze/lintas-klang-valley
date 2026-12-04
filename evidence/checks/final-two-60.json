@@ -1,0 +1,38 @@
+{
+  "run": "KV-E7D3D3B101A1",
+  "build": "6998ba4bb81584eaae3bd5f410b5da5a8b1e0d42",
+  "started": "2026-12-04T12:47:04.013Z",
+  "base": "http://127.0.0.1:8765",
+  "speed": 60,
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "devicePixelRatio": 1,
+  "errors": [],
+  "results": [
+    {
+      "mode": "freight",
+      "ticks": 333,
+      "states": {
+        "van / delivery": 237,
+        "van / loading": 96
+      },
+      "out": [],
+      "tagClipped": [],
+      "maxLag": 5.584872414231103e-8,
+      "wallSeconds": 27.73599999999851
+    },
+    {
+      "mode": "car",
+      "ticks": 610,
+      "states": {
+        "car / driver": 610
+      },
+      "out": [],
+      "tagClipped": [],
+      "maxLag": 5.786555712221757e-8,
+      "wallSeconds": 50.79969999999851
+    }
+  ]
+}

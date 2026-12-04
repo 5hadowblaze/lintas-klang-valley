@@ -1,0 +1,129 @@
+{
+  "pbf": {
+    "sha256": "d19af867db747db29afae780a3b56fb19cd4305e5a4d69b09a33f44315af1d1d",
+    "url": "https://download.geofabrik.de/asia/malaysia-singapore-brunei-250101.osm.pbf",
+    "bytes": 226757757
+  },
+  "worldpop": {
+    "sha256": "f690371b5a0f8e14f28d127494df5e6be83fd7bf5dd38310ab927fa6a5699bdb",
+    "url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2025/MYS/v1/100m/constrained/mys_pop_2025_CN_100m_R2025A_v1.tif",
+    "bytes": 29214789
+  },
+  "pop": {
+    "sha256": "456bca234306c740c523753c62630d409c8713c82cd94b596074a7ca3a024742",
+    "url": "https://storage.dosm.gov.my/population/population_district.parquet",
+    "bytes": 264746,
+    "bundled": "pop-456bca234306.parquet"
+  },
+  "hies": {
+    "sha256": "dc996ca2be80d3b856796d7684b60618178f1d7d2c7f9f49a99293574e87e227",
+    "url": "https://storage.dosm.gov.my/hies/hies_district.parquet",
+    "bytes": 11554,
+    "bundled": "hies-dc996ca2be80.parquet"
+  },
+  "district": {
+    "sha256": "3edb1022b2de371bba6b7afb9802b6fc6d747c86dbcc40abf2374a9134f3c561",
+    "url": "https://raw.githubusercontent.com/dosm-malaysia/data-open/21a78e98efd4cd9b022a27a1bf67d167076b7591/datasets/geodata/administrative_2_district.geojson",
+    "bytes": 947755,
+    "bundled": "district-3edb1022b2de.geojson"
+  },
+  "econpdf": {
+    "sha256": "db4ad6ba4b801f47a0030ff107688ad3fff8cd4dcc274aabb7e8bb0fdee11e23",
+    "url": "https://www.dosm.gov.my/uploads/release-content/file_20260304104309.pdf",
+    "bytes": 238138
+  },
+  "ownership": {
+    "sha256": "ff1e2fd64146da3f0daa2c3f6baa363e0e884398ec099b098dbfcaa0500b790d",
+    "url": "https://www.dosm.gov.my/uploads/release-content/file_20260330124951.pdf",
+    "bytes": 5158281
+  },
+  "mot25": {
+    "sha256": "7d6548cb69ee7729a2681570ea588612ec00988fc4dd8f428807018107eaf91f",
+    "url": "https://www.mot.gov.my/my/Statistik%20Tahunan%20Pengangkutan/STATISTIK%20PENGANGKUTAN%20MALAYSIA%202025.pdf",
+    "bytes": 16578835
+  },
+  "mot24": {
+    "sha256": "842d0ce98878c1786a9ab69ff9478eb30b2e003722858d37508282152998dced",
+    "url": "https://www.mot.gov.my/en/Statistik%20Tahunan%20Pengangkutan/Transport%20Statistics%20Malaysia%202024.pdf",
+    "bytes": 18439139
+  },
+  "rkl": {
+    "sha256": "07dc2483d9164a52e0e162ef1ba9aae44078a07faba161e2d3d6e48d39d015f1",
+    "url": "https://api.data.gov.my/gtfs-static/prasarana?category=rapid-rail-kl",
+    "bytes": 80964,
+    "bundled": "rkl-07dc2483d916.zip"
+  },
+  "bus": {
+    "sha256": "0c10c00b0f66ebc8183576dc89a1ec8c870403e47fa33f8f5be3557a69990c75",
+    "url": "https://api.data.gov.my/gtfs-static/prasarana?category=rapid-bus-kl",
+    "bytes": 1702662,
+    "bundled": "bus-0c10c00b0f66.zip"
+  },
+  "feeder": {
+    "sha256": "6fe6ce7a7a03383ce781f079c6f868e24f6cf6542efbd64097929e4fb134b151",
+    "url": "https://api.data.gov.my/gtfs-static/prasarana?category=rapid-bus-mrtfeeder",
+    "bytes": 2024358,
+    "bundled": "feeder-6fe6ce7a7a03.zip"
+  },
+  "ktmb": {
+    "sha256": "508e256d7069584345d5259d2b1dee8bc0043046cfc72748c176323c600495ef",
+    "url": "https://api.data.gov.my/gtfs-static/ktmb",
+    "bytes": 46842,
+    "bundled": "ktmb-508e256d7069.zip"
+  },
+  "rapidod": {
+    "sha256": "a7958dca7c749bdec8e6f8f6395977871f7e98df03591925f5501ed488df56ff",
+    "url": "https://storage.data.gov.my/transportation/rail/rapidrail_2025_daily.parquet",
+    "bytes": 5491753,
+    "bundled": "rapidod-a7958dca7c74.parquet"
+  },
+  "komuterod": {
+    "sha256": "ccd80449035a4051f483bde944b12023cefdf47c31790f534df59affd2990abe",
+    "url": "https://storage.data.gov.my/transportation/ktmb/komuter_2025.parquet",
+    "bytes": 2671881,
+    "bundled": "komuterod-ccd80449035a.parquet"
+  },
+  "headline": {
+    "sha256": "5f16f08fa85edaea2fd8b90ab61dfd6f51e2f4d2634d36514c50ff27822882af",
+    "url": "https://storage.data.gov.my/transportation/ridership_headline.parquet",
+    "bytes": 72351,
+    "bundled": "headline-5f16f08fa85e.parquet"
+  },
+  "kricity": {
+    "sha256": "0c9665e1df138c78bc23f4237e4a6509b423989f01787a2d2c199eaedac51298",
+    "url": "https://kri-public-data.s3.ap-southeast-1.amazonaws.com/GTFS/vehicle_positions/year%3D2025/vehicle_positions_202510.parquet",
+    "bytes": 155755571
+  },
+  "krifeeder": {
+    "sha256": "554fdfed46407518e8c50ca1dd4d82386f533acffaae72a8a29b4a3c78d55bb3",
+    "url": "https://kri-public-data.s3.ap-southeast-1.amazonaws.com/GTFS/vehicle_positions_feeder/year%3D2025/vehicle_positions_feeder_202510.parquet",
+    "bytes": 109453135
+  },
+  "jpj": {
+    "sha256": "8ce26f450a57cada889921881e5e6001da90612722a27cb5ba5d6c4218f04380",
+    "url": "https://storage.data.gov.my/transportation/vehicles_2025.parquet",
+    "bytes": 939224,
+    "bundled": "jpj-8ce26f450a57.parquet"
+  },
+  "jpjcars": {
+    "sha256": "bde5d31a7ed5121dcac2ec9920ae587e936cb579f71c79a1222ce62d6cae13d1",
+    "url": "https://storage.data.gov.my/transportation/cars_2025.parquet",
+    "bytes": 670447,
+    "bundled": "jpjcars-bde5d31a7ed5.parquet"
+  },
+  "dbkl": {
+    "sha256": "731dcb10eb48e4d51a50aa4e9a2dcfd0772cc6fd97ad3e902927fc665cb94f3d",
+    "url": "https://www.dbkl.gov.my/files/ringkasan-eksekutif-pitkl2040.pdf",
+    "bytes": 3655494
+  },
+  "jica": {
+    "sha256": "51dc0b59dfb5e5d67a51c100c19162e9ff84c5668786386b82c17e8d15982232",
+    "url": "https://openjicareport.jica.go.jp/pdf/11497500_03.pdf",
+    "bytes": 2134501
+  },
+  "napic": {
+    "sha256": "589b2e079417e123178b7a653622db56b12cda72ec4366405a83ad0619eb11e3",
+    "url": "https://napic.jpph.gov.my/storage/app/media/0-utama/document/data-siri-masa/2023/statistik-kediaman-mula-dibina-secara-bulanan-julai-2022-jun-2023.pptx",
+    "bytes": 49847
+  }
+}

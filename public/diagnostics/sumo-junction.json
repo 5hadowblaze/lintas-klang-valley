@@ -1,0 +1,48 @@
+{
+  "engine": "Eclipse SUMO 1.29.0",
+  "sourceType": "microscopic diagnostic",
+  "geography": "Jalan Wan Siew \u00d7 Jalan Kajang Raya, Kajang",
+  "sumoSignalId": "cluster_1496340531_4754536284_4754536289_4754536295",
+  "networkSnapshot": "2025-01-01",
+  "arms": [
+    "-1167870757",
+    "-136409661",
+    "1193668959",
+    "231677079#4"
+  ],
+  "limits": "Assumed 2.5% of incoming regional AM demand, equal approach shares and 50/25/25 straight/left/right turns. SUMO signal programme generated from OSM. Car demand changes in the bus-lane case. Local lanes and signal timing are fixed. These diagnostic arrivals are separate from regional flows.",
+  "baseline": {
+    "regionalRunId": "KV-AF1FEC4FC0A3",
+    "inputCorridors": [
+      "kuala-lumpur--kajang",
+      "ampang-jaya--kajang",
+      "putrajaya--kajang",
+      "sepang--kajang"
+    ],
+    "sumIncomingVehiclesPerHour": 50165.4617,
+    "boundaryShare": 0.025,
+    "vehiclesScheduled15min": 314,
+    "vehiclesFinished": 314,
+    "vehiclesUnfinishedOrUninserted": 0,
+    "meanTimeLossSeconds": 29.405,
+    "meanWaitingSeconds": 21.46,
+    "fcdSHA256": "774b2f8c553f6cb4daae50d7e605ddc9db17a2038cfee74e2c4501d8c285785d"
+  },
+  "bus_lane": {
+    "regionalRunId": "KV-D6F2E2AFFFAE",
+    "inputCorridors": [
+      "kuala-lumpur--kajang",
+      "ampang-jaya--kajang",
+      "putrajaya--kajang",
+      "sepang--kajang"
+    ],
+    "sumIncomingVehiclesPerHour": 40475.267400000004,
+    "boundaryShare": 0.025,
+    "vehiclesScheduled15min": 253,
+    "vehiclesFinished": 253,
+    "vehiclesUnfinishedOrUninserted": 0,
+    "meanTimeLossSeconds": 27.506,
+    "meanWaitingSeconds": 19.798,
+    "fcdSHA256": "4f0cffc73c29e5f5b569949837549628a68150ca62366ac5adb514b79b926d94"
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "version": "1",
+  "retrieved": "2026-12-04",
+  "crs": "EPSG:4326 source; Web Mercator tiles; local metre-based meshes",
+  "assets": {
+    "klang-valley.pmtiles": {
+      "bytes": 60537196,
+      "sha256": "435a88976980e206eebc62568196af433921d469d4b90fd9237b27023a75ffd3",
+      "publisher": "Protomaps / OSM contributors and Natural Earth",
+      "version": "Protomaps basemaps 4.11.6, 2025-06-02",
+      "url": "https://build.protomaps.com/20250602.pmtiles",
+      "licence": "ODbL produced work; Natural Earth public domain",
+      "zooms": [
+        0,
+        15
+      ],
+      "layers": "cartographic road/water/landuse layers; independent from the January routing graph"
+    },
+    "relief.pmtiles": {
+      "bytes": 7796851,
+      "sha256": "e081a4904560ce3fd6646e82524c1a0de3b9529121a8f44765bf48cdc6872390",
+      "publisher": "Mapterhorn",
+      "version": "snapshot retrieved 2026-12-04",
+      "url": "https://download.mapterhorn.com/planet.pmtiles",
+      "attribution": "https://mapterhorn.com/attribution/",
+      "licence": "source-specific permissive licences; Mapterhorn adds no licence",
+      "zooms": [
+        0,
+        11
+      ],
+      "units": "metres, Terrarium pixel encoding",
+      "limitations": "DSM elevations include surface features. Building base elevations use that resampled surface; no site-level adjustment or proof of surveyed vertical accuracy.",
+      "regionalSource": "Copernicus GLO-30 via OpenTopography and AWS Open Data, 30 m digital surface model",
+      "regionalSourceLicence": "COPERNICUS full, free and open licence",
+      "regionalSourceAttribution": "DLR e.V. 2010-2014, Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the European Union and ESA. All rights reserved.",
+      "sourceVerticalDatum": "EGM2008 orthometric heights (EPSG:3855) in the originating Copernicus DSM. No surveyed road deck or station floor levels.",
+      "sourceAcquisition": "TanDEM-X mainly 2011\u20132015, gap-fill may be older; GLO-30 access year 2025 per Mapterhorn feed.",
+      "sourceDefinition": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+      "coverageAudit": "At z12 all 66 tiles intersecting the reporting polygon identify glo30. The packaged z0\u201311 DEM is resampled and less detailed than the source."
+    },
+    "buildings.pmtiles": {
+      "bytes": 35097795,
+      "sha256": "e6d7acfeb6dc482a2e82e957a47ffbc6c347132b95979e8ba63e05bd07c53b5f",
+      "publisher": "Overture Maps Foundation",
+      "version": "2026-11-18.0, schema 2.0.0",
+      "url": "https://docs.overturemaps.org/guides/buildings/",
+      "licence": "Open Data Commons ODbL 1.0",
+      "zooms": [
+        13,
+        14
+      ],
+      "layers": "1,476,071 clipped footprints and parts. Low-rise roofs appear at z14. GERS IDs hashed to 52 bits. Full feature heights, source classifications and parent/part suppression in buildings.json."
+    },
+    "access.pmtiles": {
+      "bytes": 4281805,
+      "sha256": "3d359189105ef6cf4481bfbf952a35a192ce93e498de18d495f7eaed92f12676",
+      "publisher": "OSM contributors via Geofabrik",
+      "version": "2025-01-01",
+      "url": "https://download.geofabrik.de/asia/malaysia-singapore-brunei.html",
+      "licence": "ODbL 1.0",
+      "zooms": [
+        11,
+        15
+      ],
+      "layers": "Mapped walking and cycling infrastructure in the buffered region. Includes steps and unknown access tags."
+    },
+    "structures.geojson": {
+      "bytes": 301212,
+      "sha256": "c4354c4c7e78fe29e1a0b2fae66898735fe7b4a24b40a8134fce2f2dffc4d609",
+      "publisher": "OSM contributors via Geofabrik",
+      "version": "2025-01-01",
+      "url": "https://www.openstreetmap.org/copyright",
+      "licence": "ODbL 1.0",
+      "layers": "562 tagged elevated ways and 155 tunnel ways. Deck heights schematic +/- 8 m; planar proximity joins within ~25m and direction cosine >=0.72 may be ambiguous at adjacent tracks."
+    },
+    "feeder-streets.npz": {
+      "bytes": 15383730,
+      "sha256": "d2716fc2d1c4ee2a6e2963355939264837ad1f2ca59fa28c25fcd6ea1157033e",
+      "publisher": "OSM contributors via Geofabrik",
+      "version": "2025-01-01",
+      "licence": "ODbL 1.0",
+      "source": "public/data/network-20250101.osm.pbf",
+      "layers": "1,129,490 OSM vertices and 2,081,176 directed bus-permitted street edges for candidate feeder routing. Original OSM IDs retained. Conditional/turn, clearance and kerb permissions require local review."
+    },
+    "terrain-source-index.pmtiles": {
+      "bytes": 860,
+      "sha256": "27c230ddb712dc5b3b6f0efd386dc93c41b5513a22c19731630bbaf5123da6c5",
+      "publisher": "Mapterhorn",
+      "url": "https://download.mapterhorn.com/coverage-index.pmtiles",
+      "version": "2026-12-04 regional coverage extract",
+      "licence": "Publisher attribution metadata",
+      "bbox": [
+        101.2,
+        2.59,
+        101.98,
+        3.41
+      ],
+      "maxzoom": 12
+    },
+    "komuter.json": {
+      "bytes": 88419,
+      "sha256": "d3e33af7986b828ee0e44c3bf928c3c0d9213166287c398bb18f4f475b3d6685",
+      "publisher": "OSM contributors via Geofabrik and KTMB GTFS",
+      "version": "OSM 2025-01-01, GTFS weekday proxy 2026-12-09",
+      "licence": "ODbL 1.0 and CC BY 4.0",
+      "layers": "72 directional station pairs, 49 scheduled fragments from 18 Komuter patterns. Connected metre-gauge-compatible mainline paths; parallel track and platform inferred. Six internal station pairs disconnected by the matching threshold, plus out-of-area spans omitted."
+    },
+    "airport-rail.geojson": {
+      "bytes": 7430,
+      "sha256": "6fe2e566b7ed21e9e1e19e5aa9cc365e0e09e9ddf5c2110cfd1e207d3096ff4a",
+      "publisher": "OSM contributors via Geofabrik and regional model",
+      "version": "2025-01-01",
+      "licence": "ODbL 1.0",
+      "layers": "OpenStreetMap railway path; track direction unsurveyed"
+    },
+    "landmarks.glb": {
+      "bytes": 164728,
+      "sha256": "3525895b183e7f6c4083da6cc8c52a354eb7ebdd6fead83a19a0490099b0a5ad",
+      "publisher": "Lintas original procedural geometry",
+      "licence": "Project source licence",
+      "layers": "4 simplified landmark meshes representing Petronas Towers 1 and 2, KL Tower and Merdeka 118. Heights above locally sampled terrain. Geometry intentionally schematic."
+    },
+    "fleet.glb": {
+      "bytes": 114252,
+      "sha256": "e5793f0b329306cdb3b462be457ea8e84a57fe863f0548d8039f2f95f004e358",
+      "publisher": "Lintas original procedural geometry",
+      "licence": "Project source licence",
+      "layers": "9 reusable mesh profiles instanced by vehicle and active-mode class. City bus with windows, AC and wheels; 3-car articulated train; bicycle with rider; wheelchair. Dimensions assigned in metres; generic bodies, no operator liveries."
+    },
+    "regional-context.geojson": {
+      "bytes": 1403441,
+      "sha256": "4f3443f237fac47e3dfde8615798892eb577c1521504825337049dcc2bd2839d",
+      "publisher": "Protomaps / OpenStreetMap contributors and Natural Earth",
+      "version": "2025-06-02 regional z9 source",
+      "licence": "ODbL produced work; Natural Earth public domain",
+      "layers": "992 coarse land, water, landcover and principal road features retained beneath full-detail tiles for fast district flights. Geometry simplified to ~67 m in the source."
+    }
+  },
+  "reproduction": {
+    "basemap": "bash scripts/city_basemap.sh",
+    "overture": "python scripts/city_buildings.py --scratch /tmp/kl-buildings --boundary public/data/boundary.geojson",
+    "active_network": "python scripts/city_network.py",
+    "tools": {
+      "pmtiles": "go-pmtiles 1.31.2",
+      "tippecanoe": "felt/tippecanoe 2.79.0",
+      "overturemaps": "2.1.1",
+      "shapely": "2.2.0",
+      "pyarrow": "26.0.1",
+      "glTF Transform": "4.2.1, weld/dedup/prune"
+    },
+    "feeder_streets": "python scripts/city_feeder_graph.py",
+    "komuter": "python scripts/city_match_komuter.py",
+    "landmarks_and_fleet": "npm install --prefix scripts/city-tools && node scripts/city_landmarks.mjs",
+    "flight_context": "node scripts/city_context.mjs"
+  },
+  "fonts": {
+    "family": "Noto Sans Regular",
+    "licence": "SIL Open Font License 1.1, public/city/fonts/OFL.txt",
+    "source": "https://tiles.openfreemap.org/fonts/Noto%20Sans%20Regular/0-255.pbf"
+  },
+  "landmarks": {
+    "geometry": "Original simplified Three.js meshes compiled to a glTF Transform GLB, OSM 2025-06-02 top section centroids. Nominal heights Petronas 452 m, KL Tower 421 m, Merdeka 118 679 m.",
+    "references": [
+      "https://www.petronastwintowers.com.my/the-towers/design-structure/",
+      "https://www.investkl.gov.my/clients/asset_28B5D799-69B3-4BCB-B61B-D284619547A3/uploads/gkl_livelab_booklet_r6_wtj4zbco4.pdf"
+    ]
+  },
+  "projection": "MapLibre mercator camera shared by Three local-metre instancing and interleaved deck ArcLayer/ColumnLayer; debug projection is in CSS pixels relative to the map pane."
+}

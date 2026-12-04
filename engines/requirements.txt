@@ -1,0 +1,9 @@
+r5py==1.1.7
+aequilibrae==1.5.0
+pandas==2.3.3
+eclipse-sumo==1.29.0
+SALib==1.6.0
+optuna==5.1.0
+snakemake==9.13.1
+pyarrow==26.0.1
+pillow==13.0.0

@@ -1,0 +1,119 @@
+[
+  {
+    "movie": "01-region.mp4",
+    "build": "3b12dcea28c120029e9ad0ee5f41ad9aa8d7ec9d",
+    "runId": "KV-AF1FEC4FC0A3",
+    "durationSeconds": 9.68,
+    "size": [
+      1440,
+      900
+    ],
+    "followedSamples": 0,
+    "outsideSafeFrame": 0,
+    "capturedSourceFrames": 201
+  },
+  {
+    "movie": "02-transfers.mp4",
+    "build": "3b12dcea28c120029e9ad0ee5f41ad9aa8d7ec9d",
+    "runId": "KV-AF1FEC4FC0A3",
+    "durationSeconds": 18.04,
+    "size": [
+      1440,
+      900
+    ],
+    "followedSamples": 107,
+    "outsideSafeFrame": 0,
+    "capturedSourceFrames": 349
+  },
+  {
+    "movie": "03-riders.mp4",
+    "build": "3b12dcea28c120029e9ad0ee5f41ad9aa8d7ec9d",
+    "runId": "KV-AF1FEC4FC0A3",
+    "durationSeconds": 12.04,
+    "size": [
+      1440,
+      900
+    ],
+    "followedSamples": 71,
+    "outsideSafeFrame": 0,
+    "capturedSourceFrames": 226
+  },
+  {
+    "movie": "04-kerb.mp4",
+    "build": "3b12dcea28c120029e9ad0ee5f41ad9aa8d7ec9d",
+    "runId": "KV-AF1FEC4FC0A3",
+    "durationSeconds": 14.32,
+    "size": [
+      1440,
+      900
+    ],
+    "followedSamples": 84,
+    "outsideSafeFrame": 0,
+    "capturedSourceFrames": 281
+  },
+  {
+    "movie": "05-car.mp4",
+    "build": "3b12dcea28c120029e9ad0ee5f41ad9aa8d7ec9d",
+    "runId": "KV-AF1FEC4FC0A3",
+    "durationSeconds": 23.16,
+    "size": [
+      1440,
+      900
+    ],
+    "followedSamples": 138,
+    "outsideSafeFrame": 0,
+    "capturedSourceFrames": 453
+  },
+  {
+    "movie": "06-station.mp4",
+    "build": "3b12dcea28c120029e9ad0ee5f41ad9aa8d7ec9d",
+    "runId": "KV-AF1FEC4FC0A3",
+    "durationSeconds": 21.52,
+    "size": [
+      1440,
+      900
+    ],
+    "followedSamples": 78,
+    "outsideSafeFrame": 0,
+    "capturedSourceFrames": 436
+  },
+  {
+    "movie": "07-comparison.mp4",
+    "build": "3b12dcea28c120029e9ad0ee5f41ad9aa8d7ec9d",
+    "runId": "KV-AF1FEC4FC0A3",
+    "durationSeconds": 6.6,
+    "size": [
+      1440,
+      900
+    ],
+    "followedSamples": 0,
+    "outsideSafeFrame": 0,
+    "capturedSourceFrames": 136
+  },
+  {
+    "movie": "08-recovery.mp4",
+    "build": "3b12dcea28c120029e9ad0ee5f41ad9aa8d7ec9d",
+    "runId": "KV-AF1FEC4FC0A3",
+    "durationSeconds": 11.56,
+    "size": [
+      1440,
+      900
+    ],
+    "followedSamples": 19,
+    "outsideSafeFrame": 0,
+    "capturedSourceFrames": 241
+  },
+  {
+    "movie": "09-portrait.mp4",
+    "build": "3b12dcea28c120029e9ad0ee5f41ad9aa8d7ec9d",
+    "runId": "KV-AF1FEC4FC0A3",
+    "durationSeconds": 6.04,
+    "size": [
+      420,
+      800
+    ],
+    "followedSamples": 0,
+    "outsideSafeFrame": 0,
+    "capturedSourceFrames": 138
+  }
+]

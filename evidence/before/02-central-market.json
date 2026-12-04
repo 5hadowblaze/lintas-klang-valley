@@ -1,0 +1,1060 @@
+{
+  "name": "02-transfers",
+  "series": "release",
+  "build": "60f7df271089a81167937220bb0f0dd9644de478",
+  "base": "http://127.0.0.1:8765",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "devicePixelRatio": 1,
+  "clock": "Asia/Kuala_Lumpur",
+  "date": "2025-10-15",
+  "seed": 2025,
+  "runId": "KV-E7D3D3B101A1",
+  "events": [
+    {
+      "seconds": 0.0195,
+      "event": "Map and model ready",
+      "view": {
+        "runId": "KV-E7D3D3B101A1",
+        "camera": {
+          "center": [
+            101.581,
+            3.016
+          ],
+          "zoom": 9.073668539503464,
+          "pitch": 32,
+          "bearing": -13.000000000000002,
+          "elevation": 17.688110054852284
+        },
+        "minute": 480.00554999999986,
+        "period": "am",
+        "roadEngine": "matsim",
+        "drawing": null,
+        "playing": true,
+        "compare": false,
+        "map": {
+          "followed": null,
+          "elevationLock": null,
+          "centerElevation": 17.688110054852284,
+          "groundAtCenter": 17.688110054852284,
+          "lastRenderMs": 1432.8000000044703,
+          "totalRenderedFrames": 40,
+          "glbAssets": {
+            "landmarks": "idle",
+            "fleet": "idle"
+          },
+          "windowStatus": "streamed",
+          "dynamicTileCount": 4,
+          "comparisonReference": null,
+          "loadedTiles": 127,
+          "qsimTraces": 125,
+          "activeActors": 236,
+          "displayedVehicles": 0,
+          "observedVehicles": 0,
+          "hasBuildings": true,
+          "scheduledPatterns": 320,
+          "renderSources": [
+            "MapLibre",
+            "Three.js",
+            "deck.gl"
+          ]
+        }
+      }
+    },
+    {
+      "seconds": 1.7865,
+      "event": "Follow traveller from home",
+      "view": {
+        "runId": "KV-E7D3D3B101A1",
+        "camera": {
+          "center": [
+            101.6384168306578,
+            3.1045096176998848
+          ],
+          "zoom": 19.45,
+          "pitch": 45,
+          "bearing": -13.000000000000002,
+          "elevation": 34.94512489050929
+        },
+        "minute": 480.2666666666628,
+        "period": "am",
+        "roadEngine": "matsim",
+        "drawing": null,
+        "playing": true,
+        "journeyId": "J-F3D24326EC",
+        "compare": false,
+        "map": {
+          "followed": {
+            "id": "J-F3D24326EC",
+            "mode": "walk",
+            "phase": "access",
+            "coordinates": [
+              101.63841853757239,
+              3.104509833145328
+            ],
+            "screen": [
+              570.743730132965,
+              375.62030435176723
+            ],
+            "projectedCenter": [
+              569,
+              375.4999999729094
+            ],
+            "viewport": [
+              1138,
+              751
+            ],
+            "safeFrame": true,
+            "source": "Modelled",
+            "structure": null
+          },
+          "elevationLock": null,
+          "centerElevation": 34.94512489050929,
+          "groundAtCenter": 34.94512489050929,
+          "lastRenderMs": 3269.2000000029802,
+          "totalRenderedFrames": 130,
+          "glbAssets": {
+            "landmarks": "idle",
+            "fleet": "ready"
+          },
+          "windowStatus": "streamed",
+          "dynamicTileCount": 1,
+          "comparisonReference": null,
+          "loadedTiles": 63,
+          "qsimTraces": 125,
+          "activeActors": 1,
+          "displayedVehicles": 1,
+          "observedVehicles": 0,
+          "hasBuildings": true,
+          "scheduledPatterns": 320,
+          "renderSources": [
+            "MapLibre",
+            "Three.js",
+            "deck.gl"
+          ]
+        }
+      }
+    },
+    {
+      "seconds": 3.2785,
+      "event": "At feeder boarding point",
+      "view": {
+        "runId": "KV-E7D3D3B101A1",
+        "camera": {
+          "center": [
+            101.6401088717572,
+            3.1031827943698724
+          ],
+          "zoom": 19.45,
+          "pitch": 45,
+          "bearing": -13.000000000000002,
+          "elevation": 31.805524154216982
+        },
+        "minute": 485.7968500000029,
+        "period": "am",
+        "roadEngine": "matsim",
+        "drawing": null,
+        "playing": true,
+        "journeyId": "J-F3D24326EC",
+        "compare": false,
+        "map": {
+          "followed": {
+            "id": "J-F3D24326EC",
+            "mode": "walk",
+            "phase": "access",
+            "coordinates": [
+              101.6401088717572,
+              3.1031827943698724
+            ],
+            "screen": [
+              568.9999999729093,
+              375.50000001354533
+            ],
+            "projectedCenter": [
+              568.9999999729093,
+              375.50000001354533
+            ],
+            "viewport": [
+              1138,
+              751
+            ],
+            "safeFrame": true,
+            "source": "Modelled",
+            "structure": null
+          },
+          "elevationLock": null,
+          "centerElevation": 31.805524154216982,
+          "groundAtCenter": 31.805524154216982,
+          "lastRenderMs": 4803.39999999851,
+          "totalRenderedFrames": 219,
+          "glbAssets": {
+            "landmarks": "idle",
+            "fleet": "ready"
+          },
+          "windowStatus": "streamed",
+          "dynamicTileCount": 1,
+          "comparisonReference": null,
+          "loadedTiles": 63,
+          "qsimTraces": 125,
+          "activeActors": 1,
+          "displayedVehicles": 1,
+          "observedVehicles": 0,
+          "hasBuildings": true,
+          "scheduledPatterns": 320,
+          "renderSources": [
+            "MapLibre",
+            "Three.js",
+            "deck.gl"
+          ]
+        }
+      }
+    },
+    {
+      "seconds": 7.6415,
+      "event": "Board feeder",
+      "view": {
+        "runId": "KV-E7D3D3B101A1",
+        "camera": {
+          "center": [
+            101.64014355145763,
+            3.1031759832398778
+          ],
+          "zoom": 19.25,
+          "pitch": 45,
+          "bearing": -13.000000000000002,
+          "elevation": 31.845260128262453
+        },
+        "minute": 503.2632500000259,
+        "period": "am",
+        "roadEngine": "matsim",
+        "drawing": null,
+        "playing": true,
+        "journeyId": "J-F3D24326EC",
+        "compare": false,
+        "map": {
+          "followed": {
+            "id": "J-F3D24326EC",
+            "mode": "bus",
+            "phase": "passenger",
+            "coordinates": [
+              101.64014291684946,
+              3.103180540058644
+            ],
+            "screen": [
+              569.3610164494362,
+              372.7798625080973
+            ],
+            "projectedCenter": [
+              569,
+              375.4999999729094
+            ],
+            "viewport": [
+              1138,
+              751
+            ],
+            "safeFrame": true,
+            "source": "Modelled \u00b7 GTFS stop-time proxy",
+            "structure": null
+          },
+          "elevationLock": null,
+          "centerElevation": 31.845260128262453,
+          "groundAtCenter": 31.845260128262453,
+          "lastRenderMs": 9165.89999999851,
+          "totalRenderedFrames": 450,
+          "glbAssets": {
+            "landmarks": "idle",
+            "fleet": "ready"
+          },
+          "windowStatus": "streamed",
+          "dynamicTileCount": 1,
+          "comparisonReference": null,
+          "loadedTiles": 63,
+          "qsimTraces": 125,
+          "activeActors": 1,
+          "displayedVehicles": 1,
+          "observedVehicles": 0,
+          "hasBuildings": true,
+          "scheduledPatterns": 320,
+          "renderSources": [
+            "MapLibre",
+            "Three.js",
+            "deck.gl"
+          ]
+        }
+      }
+    },
+    {
+      "seconds": 8.2415,
+      "event": "Transfer walk",
+      "view": {
+        "runId": "KV-E7D3D3B101A1",
+        "camera": {
+          "center": [
+            101.64497515847009,
+            3.1038680962692347
+          ],
+          "zoom": 18.45,
+          "pitch": 45,
+          "bearing": -13.000000000000002,
+          "elevation": 45.05308217981194
+        },
+        "minute": 505.66325000002917,
+        "period": "am",
+        "roadEngine": "matsim",
+        "drawing": null,
+        "playing": true,
+        "journeyId": "J-F3D24326EC",
+        "compare": false,
+        "map": {
+          "followed": {
+            "id": "J-F3D24326EC",
+            "mode": "walk",
+            "phase": "station transfer",
+            "coordinates": [
+              101.64497515847009,
+              3.1038680962692347
+            ],
+            "screen": [
+              569,
+              375.49999998645467
+            ],
+            "projectedCenter": [
+              569,
+              375.49999998645467
+            ],
+            "viewport": [
+              1138,
+              751
+            ],
+            "safeFrame": true,
+            "source": "Modelled \u00b7 schematic station access",
+            "structure": null
+          },
+          "elevationLock": null,
+          "centerElevation": 45.05308217981194,
+          "groundAtCenter": 45.05308217981194,
+          "lastRenderMs": 9765.89999999851,
+          "totalRenderedFrames": 486,
+          "glbAssets": {
+            "landmarks": "idle",
+            "fleet": "ready"
+          },
+          "windowStatus": "streamed",
+          "dynamicTileCount": 1,
+          "comparisonReference": null,
+          "loadedTiles": 91,
+          "qsimTraces": 125,
+          "activeActors": 4,
+          "displayedVehicles": 4,
+          "observedVehicles": 0,
+          "hasBuildings": true,
+          "scheduledPatterns": 320,
+          "renderSources": [
+            "MapLibre",
+            "Three.js",
+            "deck.gl"
+          ]
+        }
+      }
+    },
+    {
+      "seconds": 9.1525,
+      "event": "Board train",
+      "view": {
+        "runId": "KV-E7D3D3B101A1",
+        "camera": {
+          "center": [
+            101.64524816608424,
+            3.1040859766918736
+          ],
+          "zoom": 19.25,
+          "pitch": 42.5,
+          "bearing": -13.000000000000002,
+          "elevation": 44.44718573382467
+        },
+        "minute": 509.2632500000341,
+        "period": "am",
+        "roadEngine": "matsim",
+        "drawing": null,
+        "playing": true,
+        "journeyId": "J-F3D24326EC",
+        "compare": false,
+        "map": {
+          "followed": {
+            "id": "J-F3D24326EC",
+            "mode": "rail",
+            "phase": "passenger",
+            "coordinates": [
+              101.64524824424153,
+              3.1040859657233435
+            ],
+            "screen": [
+              569.0653383865375,
+              332.35745792615427
+            ],
+            "projectedCenter": [
+              568.9999999729093,
+              375.5000000270906
+            ],
+            "viewport": [
+              1138,
+              751
+            ],
+            "safeFrame": true,
+            "source": "Modelled \u00b7 GTFS stop-time proxy",
+            "structure": "viaduct"
+          },
+          "elevationLock": null,
+          "centerElevation": 44.44718573382467,
+          "groundAtCenter": 44.44718573382467,
+          "lastRenderMs": 10673.60000000149,
+          "totalRenderedFrames": 540,
+          "glbAssets": {
+            "landmarks": "idle",
+            "fleet": "ready"
+          },
+          "windowStatus": "streamed",
+          "dynamicTileCount": 1,
+          "comparisonReference": null,
+          "loadedTiles": 89,
+          "qsimTraces": 125,
+          "activeActors": 2,
+          "displayedVehicles": 2,
+          "observedVehicles": 0,
+          "hasBuildings": true,
+          "scheduledPatterns": 320,
+          "renderSources": [
+            "MapLibre",
+            "Three.js",
+            "deck.gl"
+          ]
+        }
+      }
+    },
+    {
+      "seconds": 13.4165,
+      "event": "Alight and walk",
+      "view": {
+        "runId": "KV-E7D3D3B101A1",
+        "camera": {
+          "center": [
+            101.69531167071189,
+            3.142440942968211
+          ],
+          "zoom": 17.45,
+          "pitch": 30,
+          "bearing": -13.000000000000002,
+          "elevation": 30.23420786986473
+        },
+        "minute": 526.3288500000567,
+        "period": "am",
+        "roadEngine": "matsim",
+        "drawing": null,
+        "playing": true,
+        "journeyId": "J-F3D24326EC",
+        "compare": false,
+        "map": {
+          "followed": {
+            "id": "J-F3D24326EC",
+            "mode": "rail",
+            "phase": "passenger",
+            "coordinates": [
+              101.69531167071189,
+              3.142440942968211
+            ],
+            "screen": [
+              569.0000000135453,
+              366.3257868372189
+            ],
+            "projectedCenter": [
+              569.0000000135453,
+              375.5
+            ],
+            "viewport": [
+              1138,
+              751
+            ],
+            "safeFrame": true,
+            "source": "Modelled \u00b7 GTFS stop-time proxy",
+            "structure": "viaduct"
+          },
+          "elevationLock": null,
+          "centerElevation": 30.23420786986473,
+          "groundAtCenter": 30.23420786986473,
+          "lastRenderMs": 14933.60000000149,
+          "totalRenderedFrames": 796,
+          "glbAssets": {
+            "landmarks": "idle",
+            "fleet": "ready"
+          },
+          "windowStatus": "streamed",
+          "dynamicTileCount": 1,
+          "comparisonReference": null,
+          "loadedTiles": 82,
+          "qsimTraces": 125,
+          "activeActors": 4,
+          "displayedVehicles": 4,
+          "observedVehicles": 0,
+          "hasBuildings": true,
+          "scheduledPatterns": 320,
+          "renderSources": [
+            "MapLibre",
+            "Three.js",
+            "deck.gl"
+          ]
+        }
+      }
+    },
+    {
+      "seconds": 15.6915,
+      "event": "Destination",
+      "view": {
+        "runId": "KV-E7D3D3B101A1",
+        "camera": {
+          "center": [
+            101.6953,
+            3.1478
+          ],
+          "zoom": 19.45,
+          "pitch": 45,
+          "bearing": -13.000000000000002,
+          "elevation": 42.65487972462513
+        },
+        "minute": 535.4616500000684,
+        "period": "am",
+        "roadEngine": "matsim",
+        "drawing": null,
+        "playing": true,
+        "journeyId": "J-F3D24326EC",
+        "compare": false,
+        "map": {
+          "followed": {
+            "id": "J-F3D24326EC",
+            "mode": "walk",
+            "phase": "arrived",
+            "coordinates": [
+              101.6953,
+              3.1478
+            ],
+            "screen": [
+              569.0000000541812,
+              375.5
+            ],
+            "projectedCenter": [
+              569.0000000541812,
+              375.5
+            ],
+            "viewport": [
+              1138,
+              751
+            ],
+            "safeFrame": true,
+            "source": "Modelled",
+            "structure": null
+          },
+          "elevationLock": null,
+          "centerElevation": 42.65487972462513,
+          "groundAtCenter": 42.65487972462513,
+          "lastRenderMs": 17215.80000000447,
+          "totalRenderedFrames": 930,
+          "glbAssets": {
+            "landmarks": "idle",
+            "fleet": "ready"
+          },
+          "windowStatus": "streamed",
+          "dynamicTileCount": 1,
+          "comparisonReference": null,
+          "loadedTiles": 80,
+          "qsimTraces": 125,
+          "activeActors": 1,
+          "displayedVehicles": 1,
+          "observedVehicles": 0,
+          "hasBuildings": true,
+          "scheduledPatterns": 320,
+          "renderSources": [
+            "MapLibre",
+            "Three.js",
+            "deck.gl"
+          ]
+        }
+      }
+    },
+    {
+      "seconds": 18.2725,
+      "event": "Step-free request and mapped limitations",
+      "view": {
+        "runId": "KV-E7D3D3B101A1",
+        "camera": {
+          "center": [
+            101.63978401261915,
+            3.103295999288075
+          ],
+          "zoom": 19.45,
+          "pitch": 45,
+          "bearing": -13.000000000000002,
+          "elevation": 32.4886402747361
+        },
+        "minute": 486.600000000009,
+        "period": "am",
+        "roadEngine": "matsim",
+        "drawing": null,
+        "playing": true,
+        "journeyId": "J-F3D24326EC",
+        "compare": false,
+        "map": {
+          "followed": {
+            "id": "J-F3D24326EC",
+            "mode": "wheelchair",
+            "phase": "access",
+            "coordinates": [
+              101.63978401261915,
+              3.103295999288075
+            ],
+            "screen": [
+              569.0000000270907,
+              375.50000001354533
+            ],
+            "projectedCenter": [
+              569.0000000270907,
+              375.50000001354533
+            ],
+            "viewport": [
+              1138,
+              751
+            ],
+            "safeFrame": true,
+            "source": "Modelled",
+            "structure": null
+          },
+          "elevationLock": null,
+          "centerElevation": 32.4886402747361,
+          "groundAtCenter": 32.4886402747361,
+          "lastRenderMs": 19801,
+          "totalRenderedFrames": 1077,
+          "glbAssets": {
+            "landmarks": "idle",
+            "fleet": "ready"
+          },
+          "windowStatus": "streamed",
+          "dynamicTileCount": 1,
+          "comparisonReference": null,
+          "loadedTiles": 63,
+          "qsimTraces": 125,
+          "activeActors": 1,
+          "displayedVehicles": 1,
+          "observedVehicles": 0,
+          "hasBuildings": true,
+          "scheduledPatterns": 320,
+          "renderSources": [
+            "MapLibre",
+            "Three.js",
+            "deck.gl"
+          ]
+        }
+      }
+    },
+    {
+      "seconds": 18.3605,
+      "event": "End",
+      "view": {
+        "runId": "KV-E7D3D3B101A1",
+        "camera": {
+          "center": [
+            101.63985464040572,
+            3.1032210784583993
+          ],
+          "zoom": 19.45,
+          "pitch": 45,
+          "bearing": -13.000000000000002,
+          "elevation": 32.51429001032375
+        },
+        "minute": 486.9336000000094,
+        "period": "am",
+        "roadEngine": "matsim",
+        "drawing": null,
+        "playing": true,
+        "journeyId": "J-F3D24326EC",
+        "compare": false,
+        "map": {
+          "followed": {
+            "id": "J-F3D24326EC",
+            "mode": "wheelchair",
+            "phase": "access",
+            "coordinates": [
+              101.63985464040572,
+              3.1032210784583993
+            ],
+            "screen": [
+              569,
+              375.49999998645467
+            ],
+            "projectedCenter": [
+              569,
+              375.49999998645467
+            ],
+            "viewport": [
+              1138,
+              751
+            ],
+            "safeFrame": true,
+            "source": "Modelled",
+            "structure": null
+          },
+          "elevationLock": null,
+          "centerElevation": 32.51429001032375,
+          "groundAtCenter": 32.51429001032375,
+          "lastRenderMs": 19887.20000000298,
+          "totalRenderedFrames": 1082,
+          "glbAssets": {
+            "landmarks": "idle",
+            "fleet": "ready"
+          },
+          "windowStatus": "streamed",
+          "dynamicTileCount": 1,
+          "comparisonReference": null,
+          "loadedTiles": 63,
+          "qsimTraces": 125,
+          "activeActors": 1,
+          "displayedVehicles": 1,
+          "observedVehicles": 0,
+          "hasBuildings": true,
+          "scheduledPatterns": 320,
+          "renderSources": [
+            "MapLibre",
+            "Three.js",
+            "deck.gl"
+          ]
+        }
+      }
+    }
+  ],
+  "errors": [],
+  "issue": null,
+  "capture": "Clocked composited viewport screenshots, encoded at 25 fps. Source frame times retained. The mobile resize is shown over the previous desktop view.",
+  "capturedSourceFrames": 320,
+  "sourceFrameTimesMs": [
+    0,
+    44,
+    111,
+    193,
+    310,
+    457,
+    582,
+    698,
+    786,
+    839,
+    886,
+    940,
+    1000,
+    1056,
+    1108,
+    1160,
+    1208,
+    1255,
+    1299,
+    1348,
+    1398,
+    1454,
+    1518,
+    1578,
+    1636,
+    1690,
+    1747,
+    1807,
+    1855,
+    1907,
+    1966,
+    2025,
+    2089,
+    2155,
+    2223,
+    2291,
+    2355,
+    2422,
+    2504,
+    2610,
+    2694,
+    2760,
+    2826,
+    2876,
+    2926,
+    2980,
+    3037,
+    3093,
+    3160,
+    3227,
+    3295,
+    3359,
+    3418,
+    3475,
+    3524,
+    3574,
+    3623,
+    3671,
+    3722,
+    3775,
+    3822,
+    3872,
+    3925,
+    3976,
+    4025,
+    4074,
+    4124,
+    4175,
+    4227,
+    4285,
+    4342,
+    4393,
+    4442,
+    4492,
+    4548,
+    4606,
+    4658,
+    4713,
+    4772,
+    4825,
+    4877,
+    4935,
+    4991,
+    5042,
+    5092,
+    5141,
+    5192,
+    5241,
+    5290,
+    5338,
+    5387,
+    5441,
+    5488,
+    5538,
+    5591,
+    5642,
+    5701,
+    5759,
+    5818,
+    5874,
+    5925,
+    5975,
+    6024,
+    6075,
+    6124,
+    6174,
+    6225,
+    6279,
+    6335,
+    6389,
+    6442,
+    6483,
+    6536,
+    6588,
+    6638,
+    6692,
+    6733,
+    6786,
+    6832,
+    6883,
+    6934,
+    6984,
+    7039,
+    7083,
+    7134,
+    7184,
+    7238,
+    7290,
+    7336,
+    7384,
+    7438,
+    7491,
+    7540,
+    7583,
+    7638,
+    7701,
+    7760,
+    7822,
+    7889,
+    7962,
+    8038,
+    8105,
+    8171,
+    8239,
+    8313,
+    8375,
+    8426,
+    8476,
+    8525,
+    8583,
+    8643,
+    8710,
+    8775,
+    8824,
+    8883,
+    8943,
+    9001,
+    9057,
+    9108,
+    9164,
+    9222,
+    9293,
+    9361,
+    9429,
+    9491,
+    9543,
+    9603,
+    9669,
+    9724,
+    9775,
+    9825,
+    9875,
+    9925,
+    9976,
+    10025,
+    10074,
+    10125,
+    10175,
+    10224,
+    10275,
+    10324,
+    10375,
+    10425,
+    10471,
+    10517,
+    10568,
+    10618,
+    10667,
+    10713,
+    10751,
+    10805,
+    10860,
+    10909,
+    10957,
+    11008,
+    11058,
+    11108,
+    11158,
+    11207,
+    11257,
+    11307,
+    11358,
+    11409,
+    11457,
+    11508,
+    11561,
+    11619,
+    11674,
+    11724,
+    11775,
+    11827,
+    11884,
+    11941,
+    11991,
+    12041,
+    12093,
+    12143,
+    12192,
+    12242,
+    12292,
+    12342,
+    12395,
+    12454,
+    12508,
+    12558,
+    12608,
+    12658,
+    12707,
+    12759,
+    12819,
+    12885,
+    12942,
+    12992,
+    13042,
+    13092,
+    13141,
+    13193,
+    13242,
+    13292,
+    13342,
+    13392,
+    13443,
+    13497,
+    13579,
+    13659,
+    13708,
+    13777,
+    13852,
+    13908,
+    13963,
+    14022,
+    14083,
+    14149,
+    14213,
+    14273,
+    14342,
+    14407,
+    14462,
+    14532,
+    14611,
+    14674,
+    14727,
+    14799,
+    14873,
+    14934,
+    14993,
+    15055,
+    15136,
+    15219,
+    15287,
+    15354,
+    15429,
+    15496,
+    15551,
+    15606,
+    15657,
+    15707,
+    15758,
+    15808,
+    15856,
+    15907,
+    15955,
+    15998,
+    16044,
+    16104,
+    16167,
+    16217,
+    16267,
+    16320,
+    16375,
+    16429,
+    16482,
+    16538,
+    16589,
+    16667,
+    16759,
+    16827,
+    16889,
+    16951,
+    17011,
+    17064,
+    17116,
+    17179,
+    17245,
+    17307,
+    17372,
+    17444,
+    17513,
+    17582,
+    17655,
+    17718,
+    17776,
+    17837,
+    17907,
+    17978,
+    18042,
+    18105,
+    18173,
+    18248,
+    18360
+  ],
+  "video": "02-central-market.mp4"
+}

@@ -1,0 +1,229 @@
+{
+  "runId": "KV-AF1FEC4FC0A3-NDD79F7B3",
+  "parentRunId": "KV-AF1FEC4FC0A3",
+  "engine": "MATSim 2025.0 QSim",
+  "sample": 0.0005,
+  "roadPlans": 5499,
+  "roadArrivals": 5499,
+  "transit": {
+    "source": "Agency GTFS proxy weekday, 2026-12-09",
+    "patterns": 326,
+    "servicesByFeed": {
+      "rkl": 2165,
+      "bus": 5876,
+      "feeder": 3443,
+      "ktmb": 169
+    },
+    "passengerPlans": 1627,
+    "byDemandMode": {
+      "bus": 1071,
+      "transit": 464,
+      "bike_transit": 92
+    },
+    "capacity": {
+      "rkl": {
+        "assumedFullCapacity": 700,
+        "simulatedSeats": 1
+      },
+      "ktmb": {
+        "assumedFullCapacity": 650,
+        "simulatedSeats": 1
+      },
+      "bus": {
+        "assumedFullCapacity": 65,
+        "simulatedSeats": 1
+      },
+      "feeder": {
+        "assumedFullCapacity": 50,
+        "simulatedSeats": 1
+      }
+    },
+    "skipped": {
+      "fewerThanTwoStops": 2
+    },
+    "editedSupply": {},
+    "notes": "Transit runs in separate schedule-aligned interstop links. On-street congestion feedback is approximated by bus-priority time changes. A minimum of one integer passenger space per trip limits crowding inference at small samples. Passenger origins and destinations are sampled near available stops.",
+    "operatedTrips": 11653,
+    "passengersWithBoarding": 1264,
+    "boardings": 3088,
+    "alightings": 3088,
+    "transfers": 1824,
+    "maximumSampledVehicleLoad": 1,
+    "completedPassengerPlans": 1561,
+    "deferredPassengerPlans": 66,
+    "stuckPassengerPlans": 0,
+    "personJourneysUnit": "unexpanded native passenger sample",
+    "recovery": {
+      "decision": "After an unsuccessful native boarding, replay the completed stages on fixed supply; wait 20\u201335 minutes, then walk up to 2.2 km or use a priced ride within an assumed RM18/35/70 budget. Defer unaffordable destinations.",
+      "persons": 145,
+      "dispositions": {
+        "ride": 78,
+        "deferred": 66,
+        "walk": 1
+      },
+      "attempts": 1,
+      "estimatedRideFaresRM": 1649.29,
+      "examples": [
+        {
+          "personId": "ptp-03e35dd2b926cb",
+          "atStop": "p162s11",
+          "intendedAlight": "p162s37",
+          "waitStartMinute": 1051.45,
+          "waitLimitMinutes": 25,
+          "mode": "ride",
+          "distanceKm": 13.008,
+          "estimatedFareRM": 19.76,
+          "driverVehicleId": "rf-ptp-03e35dd2b926cb-1",
+          "incomeAssumption": "middle",
+          "attempt": 1
+        },
+        {
+          "personId": "ptp-08986c72959b28",
+          "atStop": "p161s8",
+          "intendedAlight": "p161s39",
+          "waitStartMinute": 1181.433,
+          "waitLimitMinutes": 35,
+          "mode": "deferred",
+          "distanceKm": 0,
+          "estimatedFareRM": 0,
+          "driverVehicleId": null,
+          "incomeAssumption": "low",
+          "attempt": 1
+        },
+        {
+          "personId": "ptp-090d8d80d6863c",
+          "atStop": "p190s21",
+          "intendedAlight": "p190s22",
+          "waitStartMinute": 1221.783,
+          "waitLimitMinutes": 25,
+          "mode": "ride",
+          "distanceKm": 21.069,
+          "estimatedFareRM": 29.84,
+          "driverVehicleId": "rf-ptp-090d8d80d6863c-1",
+          "incomeAssumption": "middle",
+          "attempt": 1
+        },
+        {
+          "personId": "ptp-09a81eb69ec912",
+          "atStop": "p146s33",
+          "intendedAlight": "p146s46",
+          "waitStartMinute": 1263.833,
+          "waitLimitMinutes": 25,
+          "mode": "ride",
+          "distanceKm": 6.795,
+          "estimatedFareRM": 11.99,
+          "driverVehicleId": "rf-ptp-09a81eb69ec912-1",
+          "incomeAssumption": "middle",
+          "attempt": 1
+        },
+        {
+          "personId": "ptp-0bda28eb92cf5d",
+          "atStop": "p321s0",
+          "intendedAlight": "p321s3",
+          "waitStartMinute": 488.783,
+          "waitLimitMinutes": 20,
+          "mode": "ride",
+          "distanceKm": 13.979,
+          "estimatedFareRM": 20.97,
+          "driverVehicleId": "rf-ptp-0bda28eb92cf5d-1",
+          "incomeAssumption": "high",
+          "attempt": 1
+        },
+        {
+          "personId": "ptp-0ccaef0465bdac",
+          "atStop": "p313s6",
+          "intendedAlight": "p313s10",
+          "waitStartMinute": 636.917,
+          "waitLimitMinutes": 25,
+          "mode": "deferred",
+          "distanceKm": 0,
+          "estimatedFareRM": 0,
+          "driverVehicleId": null,
+          "incomeAssumption": "middle",
+          "attempt": 1
+        },
+        {
+          "personId": "ptp-1030f7647767e5",
+          "atStop": "p161s8",
+          "intendedAlight": "p161s20",
+          "waitStartMinute": 1141.533,
+          "waitLimitMinutes": 20,
+          "mode": "ride",
+          "distanceKm": 18.151,
+          "estimatedFareRM": 26.19,
+          "driverVehicleId": "rf-ptp-1030f7647767e5-1",
+          "incomeAssumption": "high",
+          "attempt": 1
+        },
+        {
+          "personId": "ptp-1105aa8149dd1c",
+          "atStop": "p168s0",
+          "intendedAlight": "p168s30",
+          "waitStartMinute": 1097.667,
+          "waitLimitMinutes": 35,
+          "mode": "ride",
+          "distanceKm": 9.969,
+          "estimatedFareRM": 15.96,
+          "driverVehicleId": "rf-ptp-1105aa8149dd1c-1",
+          "incomeAssumption": "low",
+          "attempt": 1
+        },
+        {
+          "personId": "ptp-11ade486c8b717",
+          "atStop": "p20s1",
+          "intendedAlight": "p20s6",
+          "waitStartMinute": 1364.6,
+          "waitLimitMinutes": 35,
+          "mode": "ride",
+          "distanceKm": 2.216,
+          "estimatedFareRM": 6.27,
+          "driverVehicleId": "rf-ptp-11ade486c8b717-1",
+          "incomeAssumption": "low",
+          "attempt": 1
+        },
+        {
+          "personId": "ptp-11f379d10c9e51",
+          "atStop": "p161s8",
+          "intendedAlight": "p161s29",
+          "waitStartMinute": 1401.533,
+          "waitLimitMinutes": 35,
+          "mode": "deferred",
+          "distanceKm": 0,
+          "estimatedFareRM": 0,
+          "driverVehicleId": null,
+          "incomeAssumption": "low",
+          "attempt": 1
+        },
+        {
+          "personId": "ptp-12293d2c007298",
+          "atStop": "p96s25",
+          "intendedAlight": "p96s28",
+          "waitStartMinute": 1115.25,
+          "waitLimitMinutes": 20,
+          "mode": "ride",
+          "distanceKm": 32.685,
+          "estimatedFareRM": 44.36,
+          "driverVehicleId": "rf-ptp-12293d2c007298-1",
+          "incomeAssumption": "high",
+          "attempt": 1
+        },
+        {
+          "personId": "ptp-13cbf47a2f98d7",
+          "atStop": "p48s21",
+          "intendedAlight": "p48s25",
+          "waitStartMinute": 1342.517,
+          "waitLimitMinutes": 35,
+          "mode": "walk",
+          "distanceKm": 1.971,
+          "estimatedFareRM": 0,
+          "driverVehicleId": null,
+          "incomeAssumption": "low",
+          "attempt": 1
+        }
+      ],
+      "evidence": "attempt-N/recovery.json and retained initial output events",
+      "limitation": "Recovery ride duration is an estimated door-to-door time. Linked native taxi drivers contribute road movements independently."
+    }
+  },
+  "eventHash": "9f43c0dffd439826c506d958a0d10f0bec3ce94d7f2c4941bc8a154fe9dee00c"
+}

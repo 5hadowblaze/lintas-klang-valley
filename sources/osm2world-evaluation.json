@@ -1,0 +1,24 @@
+{
+  "engine": "OSM2World 0.4.0",
+  "engineUrl": "https://osm2world.org/download/files/0.4.0/OSM2World-0.4.0-bin.zip",
+  "jarSha256": "2126c90017ff91a0beac3d68e0b933f139f6e38ec83cdc064a8cb7f84dd9a50e",
+  "input": "kl-sentral-streets.osm",
+  "inputSha256": "7cd2ef7908d26a08efec17d5ffc3b152686ca71161cca3081f1fde5506ef6ab1",
+  "snapshot": "2025-01-01 Geofabrik; OpenStreetMap contributors, ODbL 1.0",
+  "extent": [
+    101.6857,
+    3.1324,
+    101.6867,
+    3.1334
+  ],
+  "geometry": "KL Sentral station vicinity, complete ways crossing extract bounds may extend beyond this extent",
+  "format": "glTF 2.0 binary",
+  "bytes": 39424684,
+  "meshCount": 42,
+  "nodes": 43,
+  "materials": 2,
+  "warnings": 48,
+  "geometryErrors": 1,
+  "result": "A single small complete-way area produces a large detailed mesh. The converter reports incomplete wall tops and empty geometry for individual objects. Keep the urban rendering on regional tiles and reuse compact station/landmark meshes. This diagnostic excludes style textures and is not a surveyed height reference.",
+  "verify": "python scripts/ingest_osm2world.py PATH_TO_UNPACKED_OSM2WORLD --java PATH_TO_JAVA_21"
+}

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Static map verification</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:13px system-ui;color:#263b35;background:#f8f6ee}
+header{height:50px;display:flex;align-items:center;gap:8px;padding:4px 10px}main{height:calc(100dvh - 50px)}button{font:inherit}
+</style></head><body>
+<header><b>Klang Valley</b><button id="kl">KLCC</button><button id="bus">Bus</button><button id="route">Draw</button><button id="finish">Finish</button></header>
+<main id="map"></main>
+<script type="module">
+import 'maplibre-gl/dist/maplibre-gl.css';
+import {createCity} from '../src/map/city.js';
+import {drawStreet} from '../src/map/street-drawing.js';
+const byId=id=>document.getElementById(id);
+async function openMap(){
+  const city=await createCity(byId('map'),{onDraw:g=>window.drawn=g,onDrawError:e=>window.drawError=e});
+  window.city=city;window.drawStreet=drawStreet;
+  city.setTime(480);city.setLayer('rail',true);await city.ready;
+  byId('kl').onclick=()=>city.flyTo([101.7114,3.1574],15.5);
+  byId('bus').onclick=()=>{
+    city.setLayer('bus',true);const call=city.stopReplay('bus:1000165',480);
+    city.setTime(call.arrivalMinute+.001);city.followStopReplay(call);
+  };
+  byId('route').onclick=()=>{city.setCamera({center:[101.6864,3.1333],zoom:15.5,pitch:0,bearing:0});city.setDrawing('street');};
+  byId('finish').onclick=()=>city.finishDrawing();
+  document.body.dataset.ready='true';
+}
+openMap().catch(e=>{document.body.dataset.error=e.message;});
+</script></body></html>

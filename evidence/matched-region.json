@@ -1,0 +1,13 @@
+{
+  "anchor": "Orbit",
+  "offsetsSeconds": [
+    1.921,
+    1.57
+  ],
+  "leftBuild": "7287699f8e4d09996a11d76c1a6602b22b70db22",
+  "rightBuild": "3b12dcea28c120029e9ad0ee5f41ad9aa8d7ec9d",
+  "sourceVideos": [
+    "before/01-region.webm",
+    "verified/01-region.mp4"
+  ]
+}

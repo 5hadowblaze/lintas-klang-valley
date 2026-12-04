@@ -1,0 +1,19 @@
+{
+  "tripsPerResident": 2.15,
+  "carOccupancy": 1.35,
+  "motorcycleOccupancy": 1.12,
+  "taxiEmptyRatio": 0.34,
+  "taxiWaitMinutes": 7,
+  "feederHeadway": 20,
+  "railHeadway": 8,
+  "jobsPerResident": 0.46,
+  "peoplePerDwelling": 3.6,
+  "annualPopulationGrowth": 0.012,
+  "annualJobGrowth": 0.012,
+  "carAvailability": 0.73,
+  "motorcycleAvailability": 0.58,
+  "freightTonnesPerResident": 0.014,
+  "routeIterations": 4,
+  "seed": 2025,
+  "destinationDecayKm": 12.5
+}

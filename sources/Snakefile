@@ -1,0 +1,31 @@
+import sys
+from pathlib import Path
+
+# The full model/diagnostics DAG is in workflow/Snakefile. This offline
+# branch rebuilds the two public tables that have completely bundled inputs.
+source_out = config.get("out", ".cache/source-proof")
+raw_cache = config.get("cache", ".cache/raw")
+python = sys.executable
+feeds = sorted(str(p) for p in Path("sources/snapshots").glob("*.zip"))
+vehicles = sorted(str(p) for p in Path("sources/snapshots").glob("jpj*.parquet"))
+
+rule all:
+    input: source_out + "/departures.json", source_out + "/contextual-controls.json"
+
+rule geography:
+    input: "public/data/boundary.geojson"
+    output: source_out + "/boundary.geojson"
+    run:
+        import shutil
+        Path(output[0]).parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(input[0],output[0])
+
+rule transit:
+    input: feeds, source_out+"/boundary.geojson", "sources/inputs.lock.json", "scripts/ingest_transit.py", "scripts/ingest.py"
+    output: source_out+"/departures.json"
+    shell: "{python:q} scripts/ingest.py --cache {raw_cache:q} --out {source_out:q} transit"
+
+rule registrations:
+    input: vehicles, "sources/inputs.lock.json", "scripts/ingest_context.py", "scripts/ingest.py"
+    output: source_out+"/contextual-controls.json"
+    shell: "{python:q} scripts/ingest.py --cache {raw_cache:q} --out {source_out:q} context"

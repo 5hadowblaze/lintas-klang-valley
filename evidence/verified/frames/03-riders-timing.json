@@ -1,0 +1,382 @@
+{
+  "durationSeconds": 12.04,
+  "captureFrameRate": "25/1",
+  "wholeShotSampleSeconds": [
+    0.0,
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    5.0,
+    6.0,
+    7.0,
+    8.0,
+    9.0,
+    10.0,
+    11.0,
+    12.0,
+    11.959999999999999
+  ],
+  "eventFrameSeconds": [
+    1.744,
+    1.784,
+    1.824,
+    1.8639999999999999,
+    5.288,
+    5.328,
+    5.368,
+    5.408,
+    7.018,
+    7.058,
+    7.098,
+    7.138
+  ],
+  "log": [
+    {
+      "seconds": 0.024,
+      "event": "Map and model ready",
+      "view": {
+        "runId": "KV-AF1FEC4FC0A3",
+        "camera": {
+          "center": [
+            101.581,
+            3.016
+          ],
+          "zoom": 9.073668539503464,
+          "pitch": 32,
+          "bearing": -13.000000000000002,
+          "elevation": 17.688110054852284
+        },
+        "minute": 480.0083333333332,
+        "period": "am",
+        "roadEngine": "matsim",
+        "drawing": null,
+        "playing": true,
+        "compare": false,
+        "map": {
+          "followed": null,
+          "elevationLock": null,
+          "centerElevation": 17.688110054852284,
+          "groundAtCenter": 17.688110054852284,
+          "lastRenderMs": 1272.7000000029802,
+          "totalRenderedFrames": 39,
+          "glbAssets": {
+            "landmarks": "idle",
+            "fleet": "idle"
+          },
+          "windowStatus": "streamed",
+          "dynamicTileCount": 4,
+          "comparisonReference": null,
+          "loadedTiles": 127,
+          "qsimTraces": 125,
+          "activeActors": 236,
+          "displayedVehicles": 0,
+          "observedVehicles": 0,
+          "hasBuildings": true,
+          "scheduledPatterns": 320,
+          "renderSources": [
+            "MapLibre",
+            "Three.js",
+            "deck.gl"
+          ]
+        }
+      }
+    },
+    {
+      "seconds": 1.744,
+      "event": "Cyclist starting",
+      "view": {
+        "runId": "KV-AF1FEC4FC0A3",
+        "camera": {
+          "center": [
+            101.64424819109983,
+            3.1059468161844768
+          ],
+          "zoom": 19.45,
+          "pitch": 45,
+          "bearing": -13.000000000000002,
+          "elevation": 37.382939467382215
+        },
+        "minute": 480.26388333332943,
+        "period": "am",
+        "roadEngine": "matsim",
+        "drawing": null,
+        "playing": true,
+        "journeyId": "J-B76A5F3BFA",
+        "compare": false,
+        "map": {
+          "followed": {
+            "id": "J-B76A5F3BFA",
+            "mode": "cycle",
+            "phase": "traveller",
+            "coordinates": [
+              101.64425092739147,
+              3.1059481214731535
+            ],
+            "screen": [
+              572.0142411855564,
+              374.93257855672266
+            ],
+            "projectedCenter": [
+              569.0000000270907,
+              375.49999998645467
+            ],
+            "viewport": [
+              1138,
+              751
+            ],
+            "safeFrame": true,
+            "source": "Modelled",
+            "structure": null
+          },
+          "elevationLock": null,
+          "centerElevation": 37.382939467382215,
+          "groundAtCenter": 37.382939467382215,
+          "lastRenderMs": 3071.5,
+          "totalRenderedFrames": 128,
+          "glbAssets": {
+            "landmarks": "idle",
+            "fleet": "ready"
+          },
+          "windowStatus": "streamed",
+          "dynamicTileCount": 1,
+          "comparisonReference": null,
+          "loadedTiles": 58,
+          "qsimTraces": 125,
+          "activeActors": 1,
+          "displayedVehicles": 1,
+          "observedVehicles": 0,
+          "hasBuildings": true,
+          "scheduledPatterns": 320,
+          "renderSources": [
+            "MapLibre",
+            "Three.js",
+            "deck.gl"
+          ]
+        }
+      }
+    },
+    {
+      "seconds": 5.288,
+      "event": "Cycle crossing",
+      "view": {
+        "runId": "KV-AF1FEC4FC0A3",
+        "camera": {
+          "center": [
+            101.6474047636024,
+            3.1099807626672606
+          ],
+          "zoom": 19.45,
+          "pitch": 45,
+          "bearing": -13.000000000000002,
+          "elevation": 55.452166925242636
+        },
+        "minute": 483.7720166666704,
+        "period": "am",
+        "roadEngine": "matsim",
+        "drawing": null,
+        "playing": true,
+        "journeyId": "J-B76A5F3BFA",
+        "compare": false,
+        "map": {
+          "followed": {
+            "id": "J-B76A5F3BFA",
+            "mode": "cycle",
+            "phase": "traveller",
+            "coordinates": [
+              101.6474047636024,
+              3.1099807626672606
+            ],
+            "screen": [
+              569,
+              375.5000000270906
+            ],
+            "projectedCenter": [
+              569,
+              375.5000000270906
+            ],
+            "viewport": [
+              1138,
+              751
+            ],
+            "safeFrame": true,
+            "source": "Modelled",
+            "structure": null
+          },
+          "elevationLock": null,
+          "centerElevation": 55.452166925242636,
+          "groundAtCenter": 55.452166925242636,
+          "lastRenderMs": 6622.89999999851,
+          "totalRenderedFrames": 341,
+          "glbAssets": {
+            "landmarks": "idle",
+            "fleet": "ready"
+          },
+          "windowStatus": "streamed",
+          "dynamicTileCount": 1,
+          "comparisonReference": null,
+          "loadedTiles": 81,
+          "qsimTraces": 125,
+          "activeActors": 1,
+          "displayedVehicles": 1,
+          "observedVehicles": 0,
+          "hasBuildings": true,
+          "scheduledPatterns": 320,
+          "renderSources": [
+            "MapLibre",
+            "Three.js",
+            "deck.gl"
+          ]
+        }
+      }
+    },
+    {
+      "seconds": 7.018,
+      "event": "Motorcycle",
+      "view": {
+        "runId": "KV-AF1FEC4FC0A3",
+        "camera": {
+          "center": [
+            101.75504295011999,
+            3.155286849139828
+          ],
+          "zoom": 18.5,
+          "pitch": 45,
+          "bearing": -13.000000000000002,
+          "elevation": 55.876626397982875
+        },
+        "minute": 481.5832000000041,
+        "period": "am",
+        "roadEngine": "matsim",
+        "drawing": null,
+        "playing": true,
+        "journeyId": "J-CD8DF58E51",
+        "compare": false,
+        "map": {
+          "followed": {
+            "id": "J-CD8DF58E51",
+            "mode": "motorcycle",
+            "phase": "rider",
+            "coordinates": [
+              101.75504295011999,
+              3.155286849139828
+            ],
+            "screen": [
+              568.9999999729093,
+              375.49999997968206
+            ],
+            "projectedCenter": [
+              568.9999999729093,
+              375.49999997968206
+            ],
+            "viewport": [
+              1138,
+              751
+            ],
+            "safeFrame": true,
+            "source": "Modelled",
+            "structure": null
+          },
+          "elevationLock": null,
+          "centerElevation": 55.876626397982875,
+          "groundAtCenter": 55.876626397982875,
+          "lastRenderMs": 8357.79999999702,
+          "totalRenderedFrames": 445,
+          "glbAssets": {
+            "landmarks": "idle",
+            "fleet": "ready"
+          },
+          "windowStatus": "streamed",
+          "dynamicTileCount": 1,
+          "comparisonReference": null,
+          "loadedTiles": 113,
+          "qsimTraces": 125,
+          "activeActors": 2,
+          "displayedVehicles": 2,
+          "observedVehicles": 0,
+          "hasBuildings": true,
+          "scheduledPatterns": 320,
+          "renderSources": [
+            "MapLibre",
+            "Three.js",
+            "deck.gl"
+          ]
+        }
+      }
+    },
+    {
+      "seconds": 11.916,
+      "event": "End",
+      "view": {
+        "runId": "KV-AF1FEC4FC0A3",
+        "camera": {
+          "center": [
+            101.72334097561128,
+            3.1643273269640293
+          ],
+          "zoom": 18.5,
+          "pitch": 45,
+          "bearing": -13.000000000000002,
+          "elevation": 39.24519559141481
+        },
+        "minute": 486.4830000000147,
+        "period": "am",
+        "roadEngine": "matsim",
+        "drawing": null,
+        "playing": true,
+        "journeyId": "J-CD8DF58E51",
+        "compare": false,
+        "map": {
+          "followed": {
+            "id": "J-CD8DF58E51",
+            "mode": "motorcycle",
+            "phase": "rider",
+            "coordinates": [
+              101.72334097561128,
+              3.1643273269640293
+            ],
+            "screen": [
+              568.9999999729093,
+              375.49999999322733
+            ],
+            "projectedCenter": [
+              568.9999999729093,
+              375.49999999322733
+            ],
+            "viewport": [
+              1138,
+              751
+            ],
+            "safeFrame": true,
+            "source": "Modelled",
+            "structure": null
+          },
+          "elevationLock": null,
+          "centerElevation": 39.24519559141481,
+          "groundAtCenter": 39.24519559141481,
+          "lastRenderMs": 13258.79999999702,
+          "totalRenderedFrames": 739,
+          "glbAssets": {
+            "landmarks": "idle",
+            "fleet": "ready"
+          },
+          "windowStatus": "streamed",
+          "dynamicTileCount": 1,
+          "comparisonReference": null,
+          "loadedTiles": 65,
+          "qsimTraces": 125,
+          "activeActors": 3,
+          "displayedVehicles": 3,
+          "observedVehicles": 0,
+          "hasBuildings": true,
+          "scheduledPatterns": 320,
+          "renderSources": [
+            "MapLibre",
+            "Three.js",
+            "deck.gl"
+          ]
+        }
+      }
+    }
+  ]
+}

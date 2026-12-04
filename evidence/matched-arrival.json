@@ -1,0 +1,14 @@
+{
+  "anchor": "Destination",
+  "matchedArrivalSeconds": 1.75,
+  "offsetsSeconds": [
+    13.9415,
+    13.451
+  ],
+  "leftBuild": "60f7df271089a81167937220bb0f0dd9644de478",
+  "rightBuild": "3b12dcea28c120029e9ad0ee5f41ad9aa8d7ec9d",
+  "sourceVideos": [
+    "before/02-central-market.mp4",
+    "verified/02-transfers.mp4"
+  ]
+}

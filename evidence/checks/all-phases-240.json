@@ -1,0 +1,92 @@
+{
+  "run": "KV-E7D3D3B101A1",
+  "build": "07a6db9c8e04d93d1e27a502d7e16699c686653c",
+  "started": "2026-12-04T12:44:49.443Z",
+  "base": "http://127.0.0.1:8765",
+  "speed": 240,
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "devicePixelRatio": 1,
+  "errors": [],
+  "results": [
+    {
+      "mode": "transit",
+      "ticks": 166,
+      "states": {
+        "walk / access": 18,
+        "walk / waiting": 58,
+        "bus / passenger": 7,
+        "walk / station transfer": 5,
+        "rail / passenger": 46,
+        "rail / station dwell": 5,
+        "walk / egress": 27
+      },
+      "out": [],
+      "tagClipped": [],
+      "maxLag": 35.75184323051377,
+      "wallSeconds": 13.80669999999553
+    },
+    {
+      "mode": "cycle",
+      "ticks": 34,
+      "states": {
+        "cycle / traveller": 34
+      },
+      "out": [],
+      "tagClipped": [],
+      "maxLag": 6.057646442825177e-8,
+      "wallSeconds": 2.7591999999955297
+    },
+    {
+      "mode": "motorcycle",
+      "ticks": 38,
+      "states": {
+        "motorcycle / rider": 37,
+        "motorcycle / arrived": 1
+      },
+      "out": [],
+      "tagClipped": [],
+      "maxLag": 5.418121418188093e-8,
+      "wallSeconds": 3.09179999999702
+    },
+    {
+      "mode": "taxi",
+      "ticks": 112,
+      "states": {
+        "taxi / empty approach": 21,
+        "taxi / occupied": 82,
+        "taxi / empty reposition": 9
+      },
+      "out": [],
+      "tagClipped": [],
+      "maxLag": 4.543229747887337e-8,
+      "wallSeconds": 9.327799999998511
+    },
+    {
+      "mode": "freight",
+      "ticks": 84,
+      "states": {
+        "van / delivery": 60,
+        "van / loading": 23,
+        "van / arrived": 1
+      },
+      "out": [],
+      "tagClipped": [],
+      "maxLag": 4.336617732432276e-8,
+      "wallSeconds": 6.925500000001492
+    },
+    {
+      "mode": "car",
+      "ticks": 153,
+      "states": {
+        "car / driver": 153
+      },
+      "out": [],
+      "tagClipped": [],
+      "maxLag": 5.584872414231103e-8,
+      "wallSeconds": 12.68360000000149
+    }
+  ]
+}

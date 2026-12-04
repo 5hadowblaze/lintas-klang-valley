@@ -1,0 +1,1259 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osm version="0.6" generator="osmium/1.19.1">
+  <node id="264476974" version="6" timestamp="2024-10-15T18:34:02Z" lat="3.1331695" lon="101.687579"/>
+  <node id="264476978" version="5" timestamp="2018-05-28T02:38:38Z" lat="3.1330549" lon="101.6874529"/>
+  <node id="665673358" version="4" timestamp="2024-05-22T09:05:15Z" lat="3.1340463" lon="101.6875214"/>
+  <node id="665673361" version="3" timestamp="2019-12-11T03:28:51Z" lat="3.1330178" lon="101.6857336"/>
+  <node id="1514642677" version="4" timestamp="2018-07-02T04:07:22Z" lat="3.1332323" lon="101.6856174">
+    <tag k="highway" v="traffic_signals"/>
+  </node>
+  <node id="1585293894" version="3" timestamp="2019-12-11T03:28:51Z" lat="3.1331678" lon="101.6857041"/>
+  <node id="1585293895" version="4" timestamp="2019-12-11T03:28:51Z" lat="3.1333218" lon="101.6861828"/>
+  <node id="1585293899" version="4" timestamp="2019-12-11T03:28:51Z" lat="3.1331384" lon="101.6858134"/>
+  <node id="1585293913" version="4" timestamp="2018-07-02T04:07:22Z" lat="3.1335648" lon="101.6866088"/>
+  <node id="1993266972" version="4" timestamp="2018-05-28T05:10:29Z" lat="3.1322841" lon="101.6850526"/>
+  <node id="1993266974" version="3" timestamp="2019-12-11T03:28:51Z" lat="3.1328203" lon="101.6855894"/>
+  <node id="1993266976" version="3" timestamp="2020-09-06T09:29:54Z" lat="3.1332356" lon="101.6858408"/>
+  <node id="1993266977" version="3" timestamp="2020-09-06T09:29:54Z" lat="3.133206" lon="101.6858983"/>
+  <node id="1993266979" version="5" timestamp="2023-10-27T09:30:21Z" lat="3.1333513" lon="101.6857655">
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="1993266981" version="1" timestamp="2012-11-02T05:31:38Z" lat="3.1333965" lon="101.6862516"/>
+  <node id="1993266983" version="2" timestamp="2018-07-02T04:07:22Z" lat="3.1334316" lon="101.6863694"/>
+  <node id="1993266988" version="2" timestamp="2017-11-14T14:32:03Z" lat="3.1340902" lon="101.6853386"/>
+  <node id="1993266995" version="3" timestamp="2017-11-14T14:32:03Z" lat="3.1342078" lon="101.6851193"/>
+  <node id="2631061802" version="5" timestamp="2018-05-30T01:51:43Z" lat="3.1340914" lon="101.6875196"/>
+  <node id="2631061803" version="5" timestamp="2018-05-30T01:51:43Z" lat="3.1332232" lon="101.6859097"/>
+  <node id="3915668313" version="4" timestamp="2020-05-13T02:46:51Z" lat="3.1334949" lon="101.685711"/>
+  <node id="3915671166" version="2" timestamp="2020-05-13T02:46:51Z" lat="3.1333963" lon="101.6858518"/>
+  <node id="3915671167" version="1" timestamp="2015-12-29T03:18:14Z" lat="3.1331947" lon="101.6854655"/>
+  <node id="3915673098" version="2" timestamp="2020-05-13T02:46:51Z" lat="3.1335309" lon="101.6857801"/>
+  <node id="3917677732" version="3" timestamp="2023-10-27T09:30:21Z" lat="3.1332664" lon="101.6856029">
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="4321143289" version="5" timestamp="2018-09-18T09:38:26Z" lat="3.1331724" lon="101.6870108"/>
+  <node id="4619829502" version="6" timestamp="2023-06-07T03:32:52Z" lat="3.1329651" lon="101.6860698">
+    <tag k="addr:city" v="Kuala Lumpur"/>
+    <tag k="addr:housenumber" v="5"/>
+    <tag k="addr:postcode" v="50470"/>
+    <tag k="addr:street" v="Jalan Stesen Sentral 5"/>
+    <tag k="brand" v="Aloft"/>
+    <tag k="brand:wikidata" v="Q4734166"/>
+    <tag k="brand:wikipedia" v="en:Aloft Hotels"/>
+    <tag k="internet_access" v="wlan"/>
+    <tag k="internet_access:fee" v="no"/>
+    <tag k="name" v="Aloft Kuala Lumpur Sentral"/>
+    <tag k="name:en" v="Aloft Kuala Lumpur Sentral"/>
+    <tag k="phone" v="+603 2723 1188"/>
+    <tag k="rooms" v="482"/>
+    <tag k="stars" v="4"/>
+    <tag k="tourism" v="hotel"/>
+    <tag k="website" v="http://www.aloftkualalumpursentral.com/"/>
+  </node>
+  <node id="4619829503" version="2" timestamp="2018-05-28T02:38:39Z" lat="3.1329314" lon="101.6858903"/>
+  <node id="4619829504" version="3" timestamp="2018-05-28T02:38:39Z" lat="3.1329313" lon="101.6858082"/>
+  <node id="4619851007" version="3" timestamp="2023-10-27T09:30:21Z" lat="3.1338094" lon="101.6854938">
+    <tag k="bus" v="yes"/>
+    <tag k="highway" v="bus_stop"/>
+    <tag k="name" v="Plusliner bus stop"/>
+    <tag k="public_transport" v="platform"/>
+  </node>
+  <node id="4621576345" version="2" timestamp="2018-05-30T04:18:38Z" lat="3.1328371" lon="101.6857184"/>
+  <node id="4621576346" version="2" timestamp="2018-05-30T04:18:38Z" lat="3.1319547" lon="101.6865134"/>
+  <node id="4621576347" version="2" timestamp="2018-05-30T04:18:38Z" lat="3.131805" lon="101.6863468"/>
+  <node id="4621576350" version="2" timestamp="2018-05-30T04:18:38Z" lat="3.1326913" lon="101.6855561"/>
+  <node id="4621576362" version="2" timestamp="2018-05-28T02:38:39Z" lat="3.1327826" lon="101.6863584"/>
+  <node id="4621577698" version="2" timestamp="2018-05-28T02:38:39Z" lat="3.1329132" lon="101.6863239"/>
+  <node id="4715746212" version="2" timestamp="2018-05-28T02:38:38Z" lat="3.1333332" lon="101.6862588"/>
+  <node id="4715746213" version="2" timestamp="2018-05-28T02:38:38Z" lat="3.1335473" lon="101.6866491"/>
+  <node id="4715746214" version="4" timestamp="2018-05-30T01:51:43Z" lat="3.1336271" lon="101.6866595"/>
+  <node id="4715746215" version="4" timestamp="2018-05-30T01:51:43Z" lat="3.1337039" lon="101.6868014"/>
+  <node id="4768666799" version="3" timestamp="2019-12-11T03:28:51Z" lat="3.1331471" lon="101.6857611"/>
+  <node id="4768666811" version="2" timestamp="2017-11-14T14:32:03Z" lat="3.1341618" lon="101.6852326"/>
+  <node id="4768669137" version="4" timestamp="2018-09-18T09:38:26Z" lat="3.1330368" lon="101.6868588"/>
+  <node id="4768669139" version="3" timestamp="2023-01-12T09:24:01Z" lat="3.1329901" lon="101.6865072">
+    <tag k="amenity" v="parking_entrance"/>
+  </node>
+  <node id="4768669140" version="2" timestamp="2018-05-28T02:38:38Z" lat="3.1329737" lon="101.6864945"/>
+  <node id="4768669141" version="3" timestamp="2020-02-28T15:53:54Z" lat="3.1323492" lon="101.6870727"/>
+  <node id="5226511575" version="4" timestamp="2018-05-30T01:51:43Z" lat="3.1343967" lon="101.6873543"/>
+  <node id="5226511579" version="4" timestamp="2018-05-30T01:51:43Z" lat="3.1335289" lon="101.6857446"/>
+  <node id="5413264841" version="4" timestamp="2021-05-28T20:31:30Z" lat="3.1330968" lon="101.6865425">
+    <tag k="branch" v="NU Sentral"/>
+    <tag k="brand" v="Parkson"/>
+    <tag k="brand:en" v="Parkson"/>
+    <tag k="brand:wikidata" v="Q835145"/>
+    <tag k="brand:wikipedia" v="en:Parkson"/>
+    <tag k="brand:zh" v="百盛"/>
+    <tag k="name" v="Parkson"/>
+    <tag k="name:en" v="Parkson"/>
+    <tag k="name:zh" v="百盛"/>
+    <tag k="shop" v="department_store"/>
+  </node>
+  <node id="5646710324" version="1" timestamp="2018-05-28T02:38:34Z" lat="3.1330102" lon="101.6862309"/>
+  <node id="5646710325" version="1" timestamp="2018-05-28T02:38:34Z" lat="3.13301" lon="101.6858382"/>
+  <node id="5646710326" version="1" timestamp="2018-05-28T02:38:34Z" lat="3.1330099" lon="101.6858081"/>
+  <node id="5646710327" version="1" timestamp="2018-05-28T02:38:34Z" lat="3.1329133" lon="101.6862306"/>
+  <node id="5646710328" version="1" timestamp="2018-05-28T02:38:34Z" lat="3.1329016" lon="101.6860449"/>
+  <node id="5646710329" version="1" timestamp="2018-05-28T02:38:34Z" lat="3.132902" lon="101.6862309"/>
+  <node id="5646710330" version="1" timestamp="2018-05-28T02:38:34Z" lat="3.1328726" lon="101.686045"/>
+  <node id="5646710331" version="1" timestamp="2018-05-28T02:38:34Z" lat="3.1328725" lon="101.6859838"/>
+  <node id="5646710332" version="1" timestamp="2018-05-28T02:38:34Z" lat="3.1329013" lon="101.6859838"/>
+  <node id="5646710333" version="1" timestamp="2018-05-28T02:38:34Z" lat="3.1330317" lon="101.6863105"/>
+  <node id="5646710334" version="1" timestamp="2018-05-28T02:38:34Z" lat="3.1329935" lon="101.6863241"/>
+  <node id="5646710335" version="1" timestamp="2018-05-28T02:38:34Z" lat="3.1329936" lon="101.6863104"/>
+  <node id="5646710336" version="1" timestamp="2018-05-28T02:38:34Z" lat="3.1330104" lon="101.6862009"/>
+  <node id="5646710337" version="1" timestamp="2018-05-28T02:38:34Z" lat="3.133037" lon="101.685919"/>
+  <node id="5646710338" version="1" timestamp="2018-05-28T02:38:34Z" lat="3.133037" lon="101.6859693"/>
+  <node id="5646710339" version="1" timestamp="2018-05-28T02:38:34Z" lat="3.1330973" lon="101.6859692"/>
+  <node id="5646710340" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.1331186" lon="101.6860802"/>
+  <node id="5646710341" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.1330318" lon="101.6862868"/>
+  <node id="5646710342" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.1331182" lon="101.6862536"/>
+  <node id="5646710343" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.1330318" lon="101.6862309"/>
+  <node id="5646710344" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.133037" lon="101.6859404"/>
+  <node id="5646710345" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.1330102" lon="101.6859404"/>
+  <node id="5646710346" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.1330474" lon="101.6858381"/>
+  <node id="5646710347" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.1330475" lon="101.685919"/>
+  <node id="5646710348" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.1330974" lon="101.6860802"/>
+  <node id="5646710349" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.1330975" lon="101.6862008"/>
+  <node id="5646710350" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.1330595" lon="101.6862008"/>
+  <node id="5646710351" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.1330596" lon="101.6862534"/>
+  <node id="5646710352" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.1330459" lon="101.6862868"/>
+  <node id="5646710353" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.1330596" lon="101.6862868"/>
+  <node id="5646710354" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.1325766" lon="101.6861284"/>
+  <node id="5646710355" version="2" timestamp="2018-05-30T03:47:11Z" lat="3.1323808" lon="101.6863095"/>
+  <node id="5646710356" version="2" timestamp="2018-05-30T03:47:11Z" lat="3.1326771" lon="101.686633"/>
+  <node id="5646710357" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.1324237" lon="101.6863561"/>
+  <node id="5646710358" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.132636" lon="101.6865882"/>
+  <node id="5646710359" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.1324053" lon="101.6863731"/>
+  <node id="5646710360" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.1326178" lon="101.686605"/>
+  <node id="5646710361" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.1327806" lon="101.6865369"/>
+  <node id="5646710362" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.1328081" lon="101.6863907"/>
+  <node id="5646710363" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.1328209" lon="101.6864298"/>
+  <node id="5646710364" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.1328197" lon="101.6864709"/>
+  <node id="5646710365" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.1328044" lon="101.6865091"/>
+  <node id="5646710366" version="2" timestamp="2018-05-30T03:47:11Z" lat="3.1323121" lon="101.686373"/>
+  <node id="5646710367" version="2" timestamp="2018-05-30T03:47:11Z" lat="3.1321588" lon="101.6865149"/>
+  <node id="5646710368" version="2" timestamp="2018-05-30T03:47:11Z" lat="3.1324582" lon="101.6868367"/>
+  <node id="5646710369" version="2" timestamp="2018-05-30T03:47:11Z" lat="3.1326112" lon="101.6866944"/>
+  <node id="5646710370" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.1324719" lon="101.6864463"/>
+  <node id="5646710371" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.1324597" lon="101.6864576"/>
+  <node id="5646710372" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.1324524" lon="101.6864503"/>
+  <node id="5646710373" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.1324167" lon="101.6864854"/>
+  <node id="5646710374" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.1325131" lon="101.686589"/>
+  <node id="5646710375" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.1325484" lon="101.6865573"/>
+  <node id="5646710376" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.1325415" lon="101.6865498"/>
+  <node id="5646710377" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.1325556" lon="101.6865368"/>
+  <node id="5646710380" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.133231" lon="101.686315"/>
+  <node id="5646710381" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.1330786" lon="101.6862534"/>
+  <node id="5646710382" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.1329555" lon="101.686324"/>
+  <node id="5646710383" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.1328203" lon="101.6864512"/>
+  <node id="5646710384" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.1327818" lon="101.6865355"/>
+  <node id="5646710385" version="2" timestamp="2018-05-30T03:47:11Z" lat="3.1327044" lon="101.6866076"/>
+  <node id="5646710386" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.1327279" lon="101.6866323"/>
+  <node id="5646710387" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.1330164" lon="101.6863602"/>
+  <node id="5646710388" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.1331361" lon="101.6863754"/>
+  <node id="5646710389" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.1331193" lon="101.6862944"/>
+  <node id="5646710390" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.1330778" lon="101.6863496"/>
+  <node id="5646710391" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.1331596" lon="101.6863542"/>
+  <node id="5646710395" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.1331107" lon="101.6863594"/>
+  <node id="5646710396" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.1330462" lon="101.6863496"/>
+  <node id="5646710397" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.1329011" lon="101.6858903"/>
+  <node id="5646710398" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.1326033" lon="101.6861582"/>
+  <node id="5646710399" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.1328625" lon="101.6859893"/>
+  <node id="5646710400" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.132778" lon="101.6860663"/>
+  <node id="5646710401" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.1328215" lon="101.6859444"/>
+  <node id="5646710402" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.1327381" lon="101.6860226"/>
+  <node id="5646710403" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.1328304" lon="101.6859539"/>
+  <node id="5646710404" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.1327454" lon="101.6860304"/>
+  <node id="5646710405" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.1330943" lon="101.6863532"/>
+  <node id="5646710406" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.1330613" lon="101.6863485"/>
+  <node id="5646710407" version="1" timestamp="2018-05-28T02:38:35Z" lat="3.1330317" lon="101.6863531"/>
+  <node id="5646710408" version="1" timestamp="2018-05-28T02:38:36Z" lat="3.1331236" lon="101.6863665"/>
+  <node id="5646710412" version="1" timestamp="2018-05-28T02:38:36Z" lat="3.1331585" lon="101.6863078"/>
+  <node id="5646710414" version="1" timestamp="2018-05-28T02:38:36Z" lat="3.1332096" lon="101.6863144"/>
+  <node id="5646710415" version="1" timestamp="2018-05-28T02:38:36Z" lat="3.1327826" lon="101.6865808"/>
+  <node id="5646710416" version="1" timestamp="2018-05-28T02:38:36Z" lat="3.1328421" lon="101.6866448"/>
+  <node id="5646710419" version="1" timestamp="2018-05-28T02:38:36Z" lat="3.1336468" lon="101.6868306"/>
+  <node id="5646710420" version="1" timestamp="2018-05-28T02:38:36Z" lat="3.1335698" lon="101.6866901"/>
+  <node id="5646710521" version="1" timestamp="2018-05-28T02:38:36Z" lat="3.1332878" lon="101.6871376"/>
+  <node id="5646710525" version="2" timestamp="2018-05-28T02:57:23Z" lat="3.1337768" lon="101.6876791"/>
+  <node id="5646710526" version="2" timestamp="2018-05-28T02:57:23Z" lat="3.1339943" lon="101.6874759"/>
+  <node id="5646710527" version="1" timestamp="2018-05-28T02:38:36Z" lat="3.1329663" lon="101.6869232"/>
+  <node id="5646710528" version="1" timestamp="2018-05-28T02:38:36Z" lat="3.1331263" lon="101.687099"/>
+  <node id="5646710529" version="1" timestamp="2018-05-28T02:38:36Z" lat="3.1331954" lon="101.687036"/>
+  <node id="5646710530" version="1" timestamp="2018-05-28T02:38:36Z" lat="3.1333067" lon="101.6871584"/>
+  <node id="5646710531" version="1" timestamp="2018-05-28T02:38:36Z" lat="3.1332373" lon="101.6872219"/>
+  <node id="5646710532" version="1" timestamp="2018-05-28T02:38:36Z" lat="3.1335314" lon="101.6875447"/>
+  <node id="5646710533" version="1" timestamp="2018-05-28T02:38:36Z" lat="3.1335977" lon="101.6874841"/>
+  <node id="5646710534" version="2" timestamp="2018-05-28T02:57:23Z" lat="3.1337543" lon="101.6876546"/>
+  <node id="5646710535" version="2" timestamp="2018-05-28T02:57:23Z" lat="3.1336865" lon="101.6877175"/>
+  <node id="5646710536" version="2" timestamp="2018-05-28T02:57:23Z" lat="3.1336531" lon="101.6876814"/>
+  <node id="5646710537" version="2" timestamp="2018-05-28T02:57:23Z" lat="3.1334765" lon="101.6878452"/>
+  <node id="5646710538" version="1" timestamp="2018-05-28T02:38:36Z" lat="3.1331393" lon="101.687472"/>
+  <node id="5646710539" version="1" timestamp="2018-05-28T02:38:36Z" lat="3.1332039" lon="101.6874129"/>
+  <node id="5646710540" version="1" timestamp="2018-05-28T02:38:36Z" lat="3.1331112" lon="101.6873112"/>
+  <node id="5646710541" version="1" timestamp="2018-05-28T02:38:36Z" lat="3.1330466" lon="101.6873702"/>
+  <node id="5646710542" version="1" timestamp="2018-05-28T02:38:36Z" lat="3.1327589" lon="101.6870538"/>
+  <node id="5646710543" version="1" timestamp="2018-05-28T02:38:36Z" lat="3.1328767" lon="101.6869456"/>
+  <node id="5646710544" version="1" timestamp="2018-05-28T02:38:36Z" lat="3.1327407" lon="101.6867971"/>
+  <node id="5646710545" version="1" timestamp="2018-05-28T02:38:36Z" lat="3.1325855" lon="101.6869398"/>
+  <node id="5646710546" version="1" timestamp="2018-05-28T02:38:36Z" lat="3.1325544" lon="101.6869059"/>
+  <node id="5646710547" version="1" timestamp="2018-05-28T02:38:36Z" lat="3.1330361" lon="101.6873586"/>
+  <node id="5646710548" version="1" timestamp="2018-05-28T02:38:36Z" lat="3.1329994" lon="101.6873922"/>
+  <node id="5646710549" version="1" timestamp="2018-05-28T02:38:36Z" lat="3.13315" lon="101.6874837"/>
+  <node id="5646710550" version="2" timestamp="2024-02-14T12:31:30Z" lat="3.1328458" lon="101.6872243">
+    <tag k="entrance" v="yes"/>
+  </node>
+  <node id="5646710551" version="1" timestamp="2018-05-28T02:38:36Z" lat="3.1328827" lon="101.6871899"/>
+  <node id="5646710552" version="1" timestamp="2018-05-28T02:38:36Z" lat="3.1327214" lon="101.6870883"/>
+  <node id="5646710553" version="2" timestamp="2024-10-15T18:34:02Z" lat="3.1332086" lon="101.6875481"/>
+  <node id="5646710554" version="2" timestamp="2018-05-28T02:57:23Z" lat="3.133397" lon="101.6878278"/>
+  <node id="5646710555" version="2" timestamp="2018-05-28T02:57:23Z" lat="3.133431" lon="101.687796"/>
+  <node id="5646710556" version="1" timestamp="2018-05-28T02:38:36Z" lat="3.1331136" lon="101.6875172"/>
+  <node id="5646710557" version="1" timestamp="2018-05-28T02:38:36Z" lat="3.1331195" lon="101.6875118"/>
+  <node id="5646710558" version="2" timestamp="2024-10-15T18:34:02Z" lat="3.1331753" lon="101.6875738"/>
+  <node id="5646731917" version="1" timestamp="2018-05-28T02:57:22Z" lat="3.1339396" lon="101.6875268"/>
+  <node id="5646731918" version="1" timestamp="2018-05-28T02:57:22Z" lat="3.1334036" lon="101.6878215"/>
+  <node id="5646731919" version="1" timestamp="2018-05-28T02:57:22Z" lat="3.1334854" lon="101.68791"/>
+  <node id="5646731920" version="1" timestamp="2018-05-28T02:57:22Z" lat="3.1335226" lon="101.6878755"/>
+  <node id="5646732021" version="1" timestamp="2018-05-28T02:57:22Z" lat="3.1335422" lon="101.6878967"/>
+  <node id="5646966048" version="3" timestamp="2018-05-30T01:51:43Z" lat="3.1340222" lon="101.6866609"/>
+  <node id="5650659474" version="1" timestamp="2018-05-30T01:51:41Z" lat="3.1344182" lon="101.6873983"/>
+  <node id="5650659475" version="1" timestamp="2018-05-30T01:51:41Z" lat="3.1351115" lon="101.687035"/>
+  <node id="5650659476" version="2" timestamp="2019-12-10T08:08:45Z" lat="3.1347682" lon="101.6858192"/>
+  <node id="5650659478" version="2" timestamp="2019-12-10T08:08:45Z" lat="3.1350202" lon="101.6862926"/>
+  <node id="5650659481" version="1" timestamp="2018-05-30T01:51:42Z" lat="3.1351207" lon="101.6869705"/>
+  <node id="5650659482" version="1" timestamp="2018-05-30T01:51:42Z" lat="3.1350865" lon="101.6869893"/>
+  <node id="5650659487" version="2" timestamp="2019-12-10T08:08:45Z" lat="3.1344639" lon="101.6852505"/>
+  <node id="5650659488" version="1" timestamp="2018-05-30T01:51:42Z" lat="3.134217" lon="101.6853837"/>
+  <node id="5650659491" version="1" timestamp="2018-05-30T01:51:42Z" lat="3.1353428" lon="101.6868499"/>
+  <node id="5650659500" version="1" timestamp="2018-05-30T01:51:42Z" lat="3.1339091" lon="101.6864503"/>
+  <node id="5650659501" version="1" timestamp="2018-05-30T01:51:42Z" lat="3.1335067" lon="101.6857063"/>
+  <node id="5650659502" version="1" timestamp="2018-05-30T01:51:42Z" lat="3.1341937" lon="101.6853397"/>
+  <node id="5650787692" version="1" timestamp="2018-05-30T04:18:37Z" lat="3.132312" lon="101.6858979"/>
+  <node id="5650787693" version="1" timestamp="2018-05-30T04:18:37Z" lat="3.1322285" lon="101.6858049"/>
+  <node id="5650787694" version="1" timestamp="2018-05-30T04:18:37Z" lat="3.1318824" lon="101.6861167"/>
+  <node id="5650787695" version="1" timestamp="2018-05-30T04:18:37Z" lat="3.131962" lon="101.6862053"/>
+  <node id="5735844782" version="1" timestamp="2018-07-03T07:51:13Z" lat="3.1324303" lon="101.6857075"/>
+  <node id="5735844783" version="1" timestamp="2018-07-03T07:51:13Z" lat="3.1321792" lon="101.6854529"/>
+  <node id="5735844784" version="1" timestamp="2018-07-03T07:51:13Z" lat="3.1323184" lon="101.6858114"/>
+  <node id="5735844785" version="1" timestamp="2018-07-03T07:51:13Z" lat="3.1320541" lon="101.6855425"/>
+  <node id="5735844786" version="1" timestamp="2018-07-03T07:51:13Z" lat="3.1321969" lon="101.6859243"/>
+  <node id="5735844787" version="1" timestamp="2018-07-03T07:51:13Z" lat="3.1325431" lon="101.6856028"/>
+  <node id="5735844788" version="1" timestamp="2018-07-03T07:51:13Z" lat="3.1325405" lon="101.6855733"/>
+  <node id="5735844789" version="1" timestamp="2018-07-03T07:51:13Z" lat="3.1323316" lon="101.6853279"/>
+  <node id="5735844790" version="1" timestamp="2018-07-03T07:51:13Z" lat="3.1319312" lon="101.6856444"/>
+  <node id="5910643043" version="1" timestamp="2018-09-17T01:14:23Z" lat="3.133719" lon="101.6860975"/>
+  <node id="5910643046" version="1" timestamp="2018-09-17T01:14:23Z" lat="3.133814" lon="101.6862739"/>
+  <node id="5910643047" version="1" timestamp="2018-09-17T01:14:23Z" lat="3.1337665" lon="101.6861857"/>
+  <node id="5910643048" version="1" timestamp="2018-09-17T01:14:23Z" lat="3.1337428" lon="101.6861416"/>
+  <node id="6148809827" version="1" timestamp="2018-12-20T02:17:25Z" lat="3.132443" lon="101.6869855"/>
+  <node id="6324418185" version="5" timestamp="2023-10-08T07:32:16Z" lat="3.1332558" lon="101.6866541">
+    <tag k="addr:unit" v="01A"/>
+    <tag k="amenity" v="restaurant"/>
+    <tag k="cuisine" v="japanese"/>
+    <tag k="level" v="5"/>
+    <tag k="name" v="Sushi Zanmai"/>
+    <tag k="name:en" v="Sushi Zanmai"/>
+    <tag k="name:zh" v="寿司三昧"/>
+    <tag k="name:zh-Hans" v="寿司三昧"/>
+    <tag k="name:zh-Hant" v="壽司三昧"/>
+    <tag k="opening_hours" v="Mo-Su 11:00-22:00"/>
+    <tag k="website" v="https://www.supersushi.com.my"/>
+  </node>
+  <node id="7045493653" version="3" timestamp="2024-03-21T06:20:48Z" lat="3.1331516" lon="101.687547">
+    <tag k="entrance" v="main"/>
+  </node>
+  <node id="7046007298" version="1" timestamp="2019-12-10T08:08:45Z" lat="3.1328287" lon="101.6866301"/>
+  <node id="7046007299" version="1" timestamp="2019-12-10T08:08:45Z" lat="3.1335348" lon="101.6864882"/>
+  <node id="7046007300" version="1" timestamp="2019-12-10T08:08:45Z" lat="3.133832" lon="101.6855317"/>
+  <node id="7046007302" version="2" timestamp="2019-12-12T09:52:04Z" lat="3.1336022" lon="101.6866726"/>
+  <node id="7048186162" version="1" timestamp="2019-12-11T03:28:51Z" lat="3.1331625" lon="101.6859119"/>
+  <node id="7048186163" version="1" timestamp="2019-12-11T03:28:51Z" lat="3.1331397" lon="101.6858576"/>
+  <node id="7048186164" version="2" timestamp="2024-05-22T09:05:15Z" lat="3.132968" lon="101.6856977"/>
+  <node id="7048186165" version="2" timestamp="2024-05-22T09:05:15Z" lat="3.1329157" lon="101.6856609"/>
+  <node id="7048186166" version="1" timestamp="2019-12-11T03:28:51Z" lat="3.132671" lon="101.685456"/>
+  <node id="7242802259" version="2" timestamp="2020-05-15T11:44:38Z" lat="3.1350518" lon="101.6863472"/>
+  <node id="7242802262" version="2" timestamp="2020-05-15T11:44:38Z" lat="3.1351176" lon="101.6864609"/>
+  <node id="7516357222" version="1" timestamp="2020-05-14T04:12:05Z" lat="3.1339701" lon="101.6865638"/>
+  <node id="9582207916" version="2" timestamp="2024-05-22T09:05:15Z" lat="3.1333604" lon="101.6862944"/>
+  <node id="9582220417" version="1" timestamp="2022-03-16T06:01:12Z" lat="3.1328558" lon="101.6864846"/>
+  <node id="9582220418" version="1" timestamp="2022-03-16T06:01:12Z" lat="3.1330673" lon="101.6862962"/>
+  <node id="9583924419" version="1" timestamp="2022-03-16T21:53:54Z" lat="3.1331974" lon="101.6862189"/>
+  <node id="10264091622" version="1" timestamp="2022-12-15T03:06:00Z" lat="3.1333075" lon="101.6861585"/>
+  <node id="10264091623" version="1" timestamp="2022-12-15T03:06:00Z" lat="3.1331896" lon="101.685958"/>
+  <node id="10542582094" version="1" timestamp="2023-01-12T09:24:01Z" lat="3.1325029" lon="101.6869303"/>
+  <node id="10576468010" version="1" timestamp="2023-01-23T11:42:05Z" lat="3.1330595" lon="101.6862008"/>
+  <node id="10576468011" version="1" timestamp="2023-01-23T11:42:05Z" lat="3.1330975" lon="101.6862008"/>
+  <node id="10576468012" version="1" timestamp="2023-01-23T11:42:05Z" lat="3.1330974" lon="101.6860802"/>
+  <node id="10576468013" version="1" timestamp="2023-01-23T11:42:05Z" lat="3.1330102" lon="101.6859404"/>
+  <node id="10576468014" version="1" timestamp="2023-01-23T11:42:05Z" lat="3.133037" lon="101.6859404"/>
+  <node id="10576468015" version="1" timestamp="2023-01-23T11:42:05Z" lat="3.1330973" lon="101.6859692"/>
+  <node id="10576468016" version="1" timestamp="2023-01-23T11:42:05Z" lat="3.133037" lon="101.6859693"/>
+  <node id="10576468017" version="1" timestamp="2023-01-23T11:42:05Z" lat="3.1330104" lon="101.6862009"/>
+  <node id="10722554405" version="2" timestamp="2023-10-08T07:32:16Z" lat="3.1326225" lon="101.6863705">
+    <tag k="name" v="ServCorp"/>
+    <tag k="name:en" v="ServCorp"/>
+    <tag k="office" v="company"/>
+  </node>
+  <node id="10960875752" version="1" timestamp="2023-06-07T03:32:52Z" lat="3.1334587" lon="101.686418">
+    <tag k="bus" v="yes"/>
+    <tag k="name" v="Bus to Airport RM15.00"/>
+    <tag k="name:en" v="Bus to Airport RM15.00"/>
+    <tag k="public_transport" v="stop_position"/>
+  </node>
+  <node id="11292459138" version="2" timestamp="2024-05-22T09:05:15Z" lat="3.1337133" lon="101.6869361"/>
+  <node id="11292459140" version="1" timestamp="2023-10-27T05:41:03Z" lat="3.1337288" lon="101.6868102"/>
+  <node id="11292459141" version="1" timestamp="2023-10-27T05:41:03Z" lat="3.133248" lon="101.6859204"/>
+  <node id="11292459142" version="2" timestamp="2024-03-21T06:20:48Z" lat="3.1341365" lon="101.6875113"/>
+  <node id="11292459143" version="1" timestamp="2023-10-27T05:41:03Z" lat="3.1337121" lon="101.6867776"/>
+  <node id="11292459145" version="1" timestamp="2023-10-27T05:41:03Z" lat="3.1348002" lon="101.6871491"/>
+  <node id="11292459146" version="1" timestamp="2023-10-27T05:41:03Z" lat="3.1349293" lon="101.6870836"/>
+  <node id="11292459147" version="1" timestamp="2023-10-27T05:41:03Z" lat="3.1348211" lon="101.6871872"/>
+  <node id="11292459148" version="1" timestamp="2023-10-27T05:41:03Z" lat="3.1351953" lon="101.6870868"/>
+  <node id="11292788119" version="1" timestamp="2023-10-27T09:30:21Z" lat="3.1336761" lon="101.6856146"/>
+  <node id="11296619694" version="2" timestamp="2023-10-29T03:55:26Z" lat="3.1332783" lon="101.6864811">
+    <tag k="branch" v="NU Sentral Mall"/>
+    <tag k="brand" v="MR.DIY"/>
+    <tag k="brand:wikidata" v="Q105044323"/>
+    <tag k="level" v="6"/>
+    <tag k="name" v="MR.DIY"/>
+    <tag k="shop" v="doityourself"/>
+  </node>
+  <node id="11629450069" version="1" timestamp="2024-02-16T04:50:19Z" lat="3.1331666" lon="101.6864925">
+    <tag k="name" v="Decathlon"/>
+    <tag k="shop" v="sports"/>
+  </node>
+  <node id="11819119696" version="1" timestamp="2024-04-15T14:27:05Z" lat="3.1333476" lon="101.6865763">
+    <tag k="brand" v="Nitori"/>
+    <tag k="brand:en" v="Nitori"/>
+    <tag k="brand:ja" v="ニトリ"/>
+    <tag k="brand:wikidata" v="Q10801453"/>
+    <tag k="level" v="4"/>
+    <tag k="name" v="Nitori"/>
+    <tag k="name:en" v="Nitori"/>
+    <tag k="name:ja" v="ニトリ"/>
+    <tag k="shop" v="furniture"/>
+  </node>
+  <node id="11924026394" version="1" timestamp="2024-05-22T03:00:02Z" lat="3.1323037" lon="101.6850362"/>
+  <node id="11924026395" version="2" timestamp="2024-05-22T09:05:15Z" lat="3.1331653" lon="101.6859442"/>
+  <node id="11924026397" version="1" timestamp="2024-05-22T03:00:02Z" lat="3.1322511" lon="101.6850087"/>
+  <node id="11924026398" version="2" timestamp="2024-05-22T09:05:15Z" lat="3.1334307" lon="101.6863908"/>
+  <node id="11924026399" version="2" timestamp="2024-05-22T09:05:15Z" lat="3.1330262" lon="101.6857156"/>
+  <node id="11924026400" version="2" timestamp="2024-05-22T09:05:15Z" lat="3.1329595" lon="101.6856638"/>
+  <node id="11924026401" version="2" timestamp="2024-05-22T09:05:15Z" lat="3.1327731" lon="101.6855276"/>
+  <node id="11924026403" version="2" timestamp="2024-05-22T09:05:15Z" lat="3.1324653" lon="101.6851984"/>
+  <node id="11924026404" version="1" timestamp="2024-05-22T03:00:02Z" lat="3.1331051" lon="101.6858369"/>
+  <node id="11924026406" version="1" timestamp="2024-05-22T03:00:02Z" lat="3.1332746" lon="101.6861293"/>
+  <node id="11924026409" version="2" timestamp="2024-05-22T09:05:15Z" lat="3.1337263" lon="101.686929"/>
+  <node id="11924026410" version="1" timestamp="2024-05-22T03:00:02Z" lat="3.13284" lon="101.6855811"/>
+  <node id="11924026416" version="1" timestamp="2024-05-22T03:00:02Z" lat="3.133062" lon="101.6857642"/>
+  <node id="11925140806" version="1" timestamp="2024-05-22T09:05:15Z" lat="3.1330476" lon="101.6857711"/>
+  <node id="11925140807" version="1" timestamp="2024-05-22T09:05:15Z" lat="3.1331611" lon="101.6859626"/>
+  <node id="11925140814" version="1" timestamp="2024-05-22T09:05:15Z" lat="3.132281" lon="101.6850221"/>
+  <way id="145078939" version="11" timestamp="2023-06-07T03:32:52Z">
+    <nd ref="1514642677"/>
+    <nd ref="1585293894"/>
+    <nd ref="4768666799"/>
+    <nd ref="1585293899"/>
+    <nd ref="7048186163"/>
+    <nd ref="7048186162"/>
+    <nd ref="10264091623"/>
+    <nd ref="10264091622"/>
+    <nd ref="1585293895"/>
+    <nd ref="1993266983"/>
+    <nd ref="10960875752"/>
+    <nd ref="1585293913"/>
+    <nd ref="7046007302"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="name" v="Jalan Stesen Sentral"/>
+    <tag k="name:ms" v="Jalan Stesen Sentral"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="150677378" version="17" timestamp="2019-02-14T15:05:52Z">
+    <nd ref="4768669137"/>
+    <nd ref="4321143289"/>
+    <nd ref="4715746213"/>
+    <nd ref="4715746212"/>
+    <nd ref="5646710380"/>
+    <nd ref="5646710391"/>
+    <nd ref="5646710388"/>
+    <nd ref="4768669139"/>
+    <nd ref="5646710416"/>
+    <nd ref="4768669137"/>
+    <tag k="building:levels" v="7"/>
+    <tag k="building:part" v="yes"/>
+  </way>
+  <way id="188705050" version="7" timestamp="2023-06-07T03:32:52Z">
+    <nd ref="1993266995"/>
+    <nd ref="4768666811"/>
+    <nd ref="1993266988"/>
+    <nd ref="4619851007"/>
+    <nd ref="1993266979"/>
+    <nd ref="1993266976"/>
+    <nd ref="1993266977"/>
+    <nd ref="1993266981"/>
+    <nd ref="1993266983"/>
+    <tag k="highway" v="service"/>
+    <tag k="name" v="ERL Departure"/>
+    <tag k="name:en" v="ERL Departure"/>
+    <tag k="oneway" v="yes"/>
+  </way>
+  <way id="467550538" version="3" timestamp="2021-01-01T15:10:43Z">
+    <nd ref="4621576345"/>
+    <nd ref="4621576346"/>
+    <nd ref="4621576347"/>
+    <nd ref="5650787695"/>
+    <nd ref="5650787694"/>
+    <nd ref="5650787693"/>
+    <nd ref="5650787692"/>
+    <nd ref="4621576350"/>
+    <nd ref="4621576345"/>
+    <tag k="building" v="yes"/>
+    <tag k="layer" v="1"/>
+  </way>
+  <way id="467550541" version="5" timestamp="2023-10-08T07:32:16Z">
+    <nd ref="5646710367"/>
+    <nd ref="5646710368"/>
+    <nd ref="5646710369"/>
+    <nd ref="5646710374"/>
+    <nd ref="5646710373"/>
+    <nd ref="5646710366"/>
+    <nd ref="5646710367"/>
+    <tag k="building" v="office"/>
+    <tag k="building:levels" v="25"/>
+    <tag k="name" v="Menara Allianz Sentral"/>
+    <tag k="name:ms" v="Menara Allianz Sentral"/>
+  </way>
+  <way id="467550542" version="5" timestamp="2022-12-04T09:25:35Z">
+    <nd ref="5646710355"/>
+    <nd ref="5646710357"/>
+    <nd ref="5646710359"/>
+    <nd ref="5646710370"/>
+    <nd ref="5646710377"/>
+    <nd ref="5646710360"/>
+    <nd ref="5646710358"/>
+    <nd ref="5646710356"/>
+    <nd ref="5646710385"/>
+    <nd ref="5646710361"/>
+    <nd ref="5646710384"/>
+    <nd ref="5646710365"/>
+    <nd ref="5646710364"/>
+    <nd ref="5646710383"/>
+    <nd ref="5646710363"/>
+    <nd ref="5646710362"/>
+    <nd ref="4621576362"/>
+    <nd ref="5646710398"/>
+    <nd ref="5646710354"/>
+    <nd ref="5646710355"/>
+    <tag k="building" v="office"/>
+    <tag k="building:levels" v="25"/>
+    <tag k="name" v="NU Tower 2"/>
+  </way>
+  <way id="467550547" version="3" timestamp="2018-09-08T09:10:24Z">
+    <nd ref="5646710326"/>
+    <nd ref="4619829504"/>
+    <nd ref="4619829503"/>
+    <nd ref="5646710397"/>
+    <nd ref="5646710332"/>
+    <nd ref="5646710331"/>
+    <nd ref="5646710330"/>
+    <nd ref="5646710328"/>
+    <nd ref="5646710329"/>
+    <nd ref="5646710327"/>
+    <nd ref="4621577698"/>
+    <nd ref="5646710382"/>
+    <nd ref="5646710334"/>
+    <nd ref="5646710335"/>
+    <nd ref="5646710333"/>
+    <nd ref="5646710341"/>
+    <nd ref="5646710343"/>
+    <nd ref="5646710324"/>
+    <nd ref="5646710345"/>
+    <nd ref="5646710326"/>
+    <tag k="building" v="yes"/>
+    <tag k="building:levels" v="25"/>
+  </way>
+  <way id="467849567" version="9" timestamp="2024-05-22T09:05:15Z">
+    <nd ref="1993266972"/>
+    <nd ref="7048186166"/>
+    <nd ref="1993266974"/>
+    <nd ref="7048186165"/>
+    <nd ref="7048186164"/>
+    <nd ref="665673361"/>
+    <nd ref="11925140806"/>
+    <nd ref="11925140807"/>
+    <nd ref="9582207916"/>
+    <nd ref="11292459138"/>
+    <nd ref="665673358"/>
+    <tag k="highway" v="unclassified"/>
+    <tag k="layer" v="-1"/>
+    <tag k="motor_vehicle" v="no"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="psv" v="yes"/>
+    <tag k="tunnel" v="yes"/>
+  </way>
+  <way id="484132585" version="5" timestamp="2023-01-12T09:24:01Z">
+    <nd ref="4768669139"/>
+    <nd ref="4768669140"/>
+    <nd ref="7046007298"/>
+    <tag k="highway" v="service"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="tunnel" v="building_passage"/>
+  </way>
+  <way id="591453818" version="4" timestamp="2023-01-23T11:42:05Z">
+    <nd ref="10576468015"/>
+    <nd ref="10576468016"/>
+    <nd ref="10576468014"/>
+    <nd ref="10576468013"/>
+    <nd ref="10576468017"/>
+    <nd ref="10576468010"/>
+    <nd ref="10576468011"/>
+    <nd ref="10576468012"/>
+    <nd ref="10576468015"/>
+    <tag k="leisure" v="swimming_pool"/>
+    <tag k="level" v="23"/>
+  </way>
+  <way id="591453819" version="3" timestamp="2021-09-14T21:26:11Z">
+    <nd ref="5646710350"/>
+    <nd ref="5646710351"/>
+    <nd ref="5646710353"/>
+    <nd ref="5646710352"/>
+    <nd ref="5646710341"/>
+    <nd ref="5646710343"/>
+    <nd ref="5646710324"/>
+    <nd ref="5646710336"/>
+    <nd ref="5646710350"/>
+    <tag k="building" v="yes"/>
+    <tag k="building:levels" v="23"/>
+  </way>
+  <way id="591453820" version="2" timestamp="2018-09-08T09:10:24Z">
+    <nd ref="5646710346"/>
+    <nd ref="5646710347"/>
+    <nd ref="5646710337"/>
+    <nd ref="5646710344"/>
+    <nd ref="5646710345"/>
+    <nd ref="5646710325"/>
+    <nd ref="5646710346"/>
+    <tag k="building" v="yes"/>
+    <tag k="building:levels" v="23"/>
+  </way>
+  <way id="591453821" version="2" timestamp="2022-02-01T16:15:22Z">
+    <nd ref="5646710348"/>
+    <nd ref="5646710340"/>
+    <nd ref="5646710342"/>
+    <nd ref="5646710381"/>
+    <nd ref="5646710351"/>
+    <nd ref="5646710350"/>
+    <nd ref="5646710349"/>
+    <nd ref="5646710348"/>
+    <tag k="building" v="roof"/>
+    <tag k="layer" v="1"/>
+  </way>
+  <way id="591453822" version="2" timestamp="2018-09-08T09:10:24Z">
+    <nd ref="5646710370"/>
+    <nd ref="5646710371"/>
+    <nd ref="5646710372"/>
+    <nd ref="5646710373"/>
+    <nd ref="5646710374"/>
+    <nd ref="5646710375"/>
+    <nd ref="5646710376"/>
+    <nd ref="5646710377"/>
+    <nd ref="5646710370"/>
+    <tag k="building" v="yes"/>
+    <tag k="building:levels" v="5"/>
+  </way>
+  <way id="591453823" version="4" timestamp="2022-02-01T16:15:22Z">
+    <nd ref="5646710380"/>
+    <nd ref="5646710414"/>
+    <nd ref="5646710412"/>
+    <nd ref="5646710389"/>
+    <nd ref="5646710381"/>
+    <nd ref="5646710351"/>
+    <nd ref="5646710353"/>
+    <nd ref="5646710341"/>
+    <nd ref="5646710333"/>
+    <nd ref="5646710335"/>
+    <nd ref="5646710334"/>
+    <nd ref="5646710382"/>
+    <nd ref="5646710383"/>
+    <nd ref="5646710364"/>
+    <nd ref="5646710365"/>
+    <nd ref="5646710384"/>
+    <nd ref="5646710385"/>
+    <nd ref="5646710386"/>
+    <nd ref="5646710415"/>
+    <nd ref="5646710387"/>
+    <nd ref="5646710407"/>
+    <nd ref="5646710396"/>
+    <nd ref="5646710406"/>
+    <nd ref="5646710390"/>
+    <nd ref="5646710405"/>
+    <nd ref="5646710395"/>
+    <nd ref="5646710408"/>
+    <nd ref="5646710388"/>
+    <nd ref="5646710391"/>
+    <nd ref="5646710380"/>
+    <tag k="building" v="roof"/>
+    <tag k="layer" v="1"/>
+  </way>
+  <way id="591453824" version="3" timestamp="2022-12-04T09:25:35Z">
+    <nd ref="5646710397"/>
+    <nd ref="5646710403"/>
+    <nd ref="5646710399"/>
+    <nd ref="5646710400"/>
+    <nd ref="5646710404"/>
+    <nd ref="5646710398"/>
+    <nd ref="4621576362"/>
+    <nd ref="5646710362"/>
+    <nd ref="5646710363"/>
+    <nd ref="5646710383"/>
+    <nd ref="5646710382"/>
+    <nd ref="4621577698"/>
+    <nd ref="5646710327"/>
+    <nd ref="5646710329"/>
+    <nd ref="5646710328"/>
+    <nd ref="5646710330"/>
+    <nd ref="5646710331"/>
+    <nd ref="5646710332"/>
+    <nd ref="5646710397"/>
+    <tag k="building" v="office"/>
+    <tag k="building:levels" v="5"/>
+  </way>
+  <way id="591453825" version="2" timestamp="2022-02-01T16:15:22Z">
+    <nd ref="5646710399"/>
+    <nd ref="5646710403"/>
+    <nd ref="5646710401"/>
+    <nd ref="5646710402"/>
+    <nd ref="5646710404"/>
+    <nd ref="5646710400"/>
+    <nd ref="5646710399"/>
+    <tag k="building" v="roof"/>
+    <tag k="layer" v="1"/>
+  </way>
+  <way id="591453826" version="4" timestamp="2022-02-01T16:15:22Z">
+    <nd ref="5646710415"/>
+    <nd ref="7046007298"/>
+    <nd ref="5646710416"/>
+    <nd ref="4768669139"/>
+    <nd ref="5646710388"/>
+    <nd ref="5646710408"/>
+    <nd ref="5646710395"/>
+    <nd ref="5646710405"/>
+    <nd ref="5646710390"/>
+    <nd ref="5646710406"/>
+    <nd ref="5646710396"/>
+    <nd ref="5646710407"/>
+    <nd ref="5646710387"/>
+    <nd ref="5646710415"/>
+    <tag k="building" v="roof"/>
+    <tag k="layer" v="1"/>
+  </way>
+  <way id="591453828" version="3" timestamp="2019-02-14T15:05:51Z">
+    <nd ref="4768669137"/>
+    <nd ref="5646710527"/>
+    <nd ref="5646710528"/>
+    <nd ref="5646710529"/>
+    <nd ref="5646710521"/>
+    <nd ref="5646710530"/>
+    <nd ref="5646710531"/>
+    <nd ref="5646710532"/>
+    <nd ref="5646710533"/>
+    <nd ref="5646710534"/>
+    <nd ref="5646710535"/>
+    <nd ref="5646710536"/>
+    <nd ref="5646710537"/>
+    <nd ref="5646710555"/>
+    <nd ref="5646710553"/>
+    <nd ref="5646710549"/>
+    <nd ref="5646710538"/>
+    <nd ref="5646710539"/>
+    <nd ref="5646710540"/>
+    <nd ref="5646710541"/>
+    <nd ref="5646710547"/>
+    <nd ref="5646710551"/>
+    <nd ref="5646710542"/>
+    <nd ref="5646710543"/>
+    <nd ref="5646710544"/>
+    <nd ref="5646710545"/>
+    <nd ref="5646710546"/>
+    <nd ref="5646710416"/>
+    <nd ref="4768669137"/>
+    <tag k="building:levels" v="7"/>
+    <tag k="building:part" v="yes"/>
+  </way>
+  <way id="591928846" version="9" timestamp="2020-05-15T11:44:38Z">
+    <nd ref="5226511579"/>
+    <nd ref="5910643043"/>
+    <nd ref="5910643048"/>
+    <nd ref="5910643047"/>
+    <nd ref="5910643046"/>
+    <nd ref="5650659500"/>
+    <nd ref="7516357222"/>
+    <nd ref="5646966048"/>
+    <nd ref="5226511575"/>
+    <nd ref="2631061802"/>
+    <nd ref="4715746215"/>
+    <nd ref="4715746214"/>
+    <nd ref="7046007299"/>
+    <nd ref="2631061803"/>
+    <nd ref="5226511579"/>
+    <tag k="building:levels" v="6"/>
+    <tag k="building:part" v="yes"/>
+  </way>
+  <way id="591939811" version="2" timestamp="2018-09-08T09:10:24Z">
+    <nd ref="5646710370"/>
+    <nd ref="5646710359"/>
+    <nd ref="5646710357"/>
+    <nd ref="5646710355"/>
+    <nd ref="5646710366"/>
+    <nd ref="5646710373"/>
+    <nd ref="5646710372"/>
+    <nd ref="5646710371"/>
+    <nd ref="5646710370"/>
+    <tag k="building" v="yes"/>
+    <tag k="building:levels" v="5"/>
+  </way>
+  <way id="591939812" version="2" timestamp="2018-09-08T09:10:24Z">
+    <nd ref="5646710356"/>
+    <nd ref="5646710358"/>
+    <nd ref="5646710360"/>
+    <nd ref="5646710377"/>
+    <nd ref="5646710376"/>
+    <nd ref="5646710375"/>
+    <nd ref="5646710374"/>
+    <nd ref="5646710369"/>
+    <nd ref="5646710356"/>
+    <tag k="building" v="yes"/>
+    <tag k="building:levels" v="5"/>
+  </way>
+  <way id="604512695" version="1" timestamp="2018-07-03T07:51:13Z">
+    <nd ref="5735844783"/>
+    <nd ref="5735844782"/>
+    <tag k="highway" v="service"/>
+    <tag k="oneway" v="yes"/>
+  </way>
+  <way id="604512698" version="1" timestamp="2018-07-03T07:51:13Z">
+    <nd ref="5735844790"/>
+    <nd ref="5735844785"/>
+    <nd ref="5735844783"/>
+    <nd ref="5735844789"/>
+    <nd ref="5735844788"/>
+    <nd ref="5735844787"/>
+    <nd ref="5735844782"/>
+    <nd ref="5735844784"/>
+    <nd ref="5735844786"/>
+    <tag k="highway" v="service"/>
+    <tag k="oneway" v="yes"/>
+  </way>
+  <way id="638688527" version="9" timestamp="2024-02-04T11:52:57Z">
+    <nd ref="2631061803"/>
+    <nd ref="5226511579"/>
+    <nd ref="5650659501"/>
+    <nd ref="7046007300"/>
+    <nd ref="5650659502"/>
+    <nd ref="5650659488"/>
+    <nd ref="5650659487"/>
+    <nd ref="5650659476"/>
+    <nd ref="5650659478"/>
+    <nd ref="7242802259"/>
+    <nd ref="7242802262"/>
+    <nd ref="5650659491"/>
+    <nd ref="5650659481"/>
+    <nd ref="5650659482"/>
+    <nd ref="5650659475"/>
+    <nd ref="11292459147"/>
+    <nd ref="5650659474"/>
+    <nd ref="5226511575"/>
+    <nd ref="2631061802"/>
+    <nd ref="4715746215"/>
+    <nd ref="4715746214"/>
+    <nd ref="7046007299"/>
+    <nd ref="2631061803"/>
+    <tag k="addr:city" v="Kuala Lumpur"/>
+    <tag k="building" v="train_station"/>
+    <tag k="building:roof" v="metal"/>
+    <tag k="full_name" v="Kuala Lumpur Sentral"/>
+    <tag k="iata" v="XKL"/>
+    <tag k="layer" v="1"/>
+    <tag k="name" v="KL Sentral"/>
+    <tag k="name:en" v="KL Sentral"/>
+    <tag k="name:ja" v="KLセントラル"/>
+    <tag k="name:ko" v="KL 센트랄"/>
+    <tag k="name:ms" v="KL Sentral"/>
+    <tag k="name:ta" v="கோலாலம்பூர் நடுவண் தொடருந்து நிலையம்"/>
+    <tag k="name:th" v="สถานีรถไฟเซ็นทรัลกัวลาลัมเปอร์"/>
+    <tag k="name:zh" v="吉隆坡中央"/>
+    <tag k="network" v="KTM Intercity;KLIA Transit;KLIA Ekspres;Kelana Jaya Line"/>
+    <tag k="not:brand:wikidata" v="Q215657"/>
+    <tag k="operator" v="KTM"/>
+    <tag k="public_transport" v="station"/>
+    <tag k="railway" v="station"/>
+    <tag k="ref" v="KA01;KJ15;ERL"/>
+    <tag k="train" v="yes"/>
+    <tag k="website" v="http://www.klsentral.com.my"/>
+    <tag k="wheelchair" v="yes"/>
+    <tag k="wikidata" v="Q801042"/>
+    <tag k="wikipedia" v="en:Kuala Lumpur Sentral railway station"/>
+  </way>
+  <way id="670478935" version="5" timestamp="2023-04-21T15:47:49Z">
+    <nd ref="4715746212"/>
+    <nd ref="4715746213"/>
+    <nd ref="5646710420"/>
+    <nd ref="5646710419"/>
+    <nd ref="5646710526"/>
+    <nd ref="5646731917"/>
+    <nd ref="5646710525"/>
+    <nd ref="5646732021"/>
+    <nd ref="5646731920"/>
+    <nd ref="5646731919"/>
+    <nd ref="5646731918"/>
+    <nd ref="5646710554"/>
+    <nd ref="264476974"/>
+    <nd ref="5646710558"/>
+    <nd ref="7045493653"/>
+    <nd ref="5646710557"/>
+    <nd ref="5646710556"/>
+    <nd ref="264476978"/>
+    <nd ref="5646710548"/>
+    <nd ref="5646710550"/>
+    <nd ref="5646710552"/>
+    <nd ref="5646710545"/>
+    <nd ref="5646710546"/>
+    <nd ref="5646710416"/>
+    <nd ref="4768669139"/>
+    <nd ref="5646710388"/>
+    <nd ref="5646710391"/>
+    <nd ref="5646710380"/>
+    <nd ref="4715746212"/>
+    <tag k="addr:city" v="Kuala Lumpur"/>
+    <tag k="addr:housenumber" v="201"/>
+    <tag k="addr:postcode" v="50470"/>
+    <tag k="addr:street" v="Jalan Tun Sambanthan"/>
+    <tag k="building" v="retail"/>
+    <tag k="name" v="Nu Sentral"/>
+    <tag k="name:zh" v="新中央购物广场"/>
+    <tag k="shop" v="mall"/>
+    <tag k="website" v="https://www.nusentral.com/"/>
+  </way>
+  <way id="754190226" version="3" timestamp="2023-01-12T09:24:01Z">
+    <nd ref="7046007298"/>
+    <nd ref="10542582094"/>
+    <nd ref="6148809827"/>
+    <nd ref="4768669141"/>
+    <tag k="highway" v="service"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="983399815" version="1" timestamp="2021-09-14T21:26:11Z">
+    <nd ref="5646710345"/>
+    <nd ref="5646710344"/>
+    <nd ref="5646710338"/>
+    <nd ref="5646710339"/>
+    <nd ref="5646710348"/>
+    <nd ref="5646710349"/>
+    <nd ref="5646710350"/>
+    <nd ref="5646710336"/>
+    <nd ref="5646710345"/>
+    <tag k="building" v="yes"/>
+    <tag k="building:levels" v="23"/>
+  </way>
+  <way id="1040727568" version="3" timestamp="2022-12-15T03:06:00Z">
+    <nd ref="10264091622"/>
+    <nd ref="9583924419"/>
+    <nd ref="9582220418"/>
+    <nd ref="9582220417"/>
+    <tag k="highway" v="service"/>
+  </way>
+  <way id="1122199468" version="1" timestamp="2022-12-15T03:06:00Z">
+    <nd ref="9583924419"/>
+    <nd ref="10264091623"/>
+    <tag k="highway" v="service"/>
+  </way>
+  <way id="1218683471" version="1" timestamp="2023-10-27T05:41:03Z">
+    <nd ref="3915671166"/>
+    <nd ref="11292459141"/>
+    <nd ref="11292459143"/>
+    <nd ref="11292459140"/>
+    <nd ref="11292459142"/>
+    <nd ref="11292459145"/>
+    <nd ref="11292459146"/>
+    <nd ref="11292459148"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1218683473" version="2" timestamp="2023-10-27T09:30:21Z">
+    <nd ref="7046007300"/>
+    <nd ref="11292788119"/>
+    <nd ref="3915668313"/>
+    <nd ref="3915673098"/>
+    <nd ref="3915671166"/>
+    <tag k="covered" v="shelter"/>
+    <tag k="highway" v="footway"/>
+    <tag k="lit" v="yes"/>
+    <tag k="motor_vehicle" v="no"/>
+    <tag k="name" v="1 Sentral to KL Sentral Glass-Sheltered Pedestrian Corridor"/>
+    <tag k="name:en" v="1 Sentral to KL Sentral Glass-Sheltered Pedestrian Corridor"/>
+    <tag k="surface" v="paved"/>
+  </way>
+  <way id="1218683474" version="1" timestamp="2023-10-27T05:41:03Z">
+    <nd ref="3915671166"/>
+    <nd ref="1993266979"/>
+    <nd ref="3917677732"/>
+    <nd ref="3915671167"/>
+    <tag k="button_operated" v="yes"/>
+    <tag k="covered" v="shelter"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing:markings" v="zebra"/>
+    <tag k="footway" v="crossing"/>
+    <tag k="highway" v="footway"/>
+    <tag k="lit" v="yes"/>
+    <tag k="motor_vehicle" v="no"/>
+    <tag k="name" v="1 Sentral to KL Sentral Glass-Sheltered Pedestrian Corridor"/>
+    <tag k="name:en" v="1 Sentral to KL Sentral Glass-Sheltered Pedestrian Corridor"/>
+    <tag k="surface" v="paved"/>
+    <tag k="traffic_calming" v="table"/>
+  </way>
+  <way id="1285409185" version="2" timestamp="2024-05-22T09:05:15Z">
+    <nd ref="11924026409"/>
+    <nd ref="11924026398"/>
+    <nd ref="11924026406"/>
+    <nd ref="11924026395"/>
+    <nd ref="11924026404"/>
+    <nd ref="11924026416"/>
+    <nd ref="11924026399"/>
+    <nd ref="11924026400"/>
+    <nd ref="11924026410"/>
+    <nd ref="11924026401"/>
+    <nd ref="11924026403"/>
+    <nd ref="11924026394"/>
+    <nd ref="11925140814"/>
+    <nd ref="11924026397"/>
+    <tag k="highway" v="footway"/>
+    <tag k="layer" v="-1"/>
+    <tag k="tunnel" v="yes"/>
+  </way>
+  <relation id="11117854" version="50" timestamp="2024-12-26T02:38:30Z">
+    <member type="node" ref="7537317501" role="platform"/>
+    <member type="node" ref="7944551718" role="platform"/>
+    <member type="node" ref="5151089421" role="platform"/>
+    <member type="node" ref="5151049921" role="platform"/>
+    <member type="node" ref="5151040022" role="platform"/>
+    <member type="node" ref="5151040023" role="platform"/>
+    <member type="node" ref="5151040024" role="platform"/>
+    <member type="node" ref="5151013624" role="platform"/>
+    <member type="node" ref="5151092521" role="platform"/>
+    <member type="node" ref="5151093822" role="platform"/>
+    <member type="node" ref="5151098121" role="platform"/>
+    <member type="node" ref="5151092523" role="platform"/>
+    <member type="node" ref="7537317504" role="platform"/>
+    <member type="node" ref="7537317503" role="platform"/>
+    <member type="node" ref="7537317502" role="platform"/>
+    <member type="node" ref="5151098922" role=""/>
+    <member type="way" ref="708742103" role=""/>
+    <member type="way" ref="772269534" role=""/>
+    <member type="way" ref="772269533" role=""/>
+    <member type="way" ref="772269532" role=""/>
+    <member type="way" ref="772270865" role=""/>
+    <member type="way" ref="772270864" role=""/>
+    <member type="way" ref="698411996" role=""/>
+    <member type="way" ref="1108989095" role=""/>
+    <member type="way" ref="772270862" role=""/>
+    <member type="way" ref="772270861" role=""/>
+    <member type="way" ref="772270860" role=""/>
+    <member type="way" ref="1180372752" role=""/>
+    <member type="way" ref="318470205" role=""/>
+    <member type="way" ref="1180372751" role=""/>
+    <member type="way" ref="805998056" role=""/>
+    <member type="way" ref="403472569" role=""/>
+    <member type="way" ref="806052207" role=""/>
+    <member type="way" ref="772226462" role=""/>
+    <member type="way" ref="771708749" role=""/>
+    <member type="way" ref="771711955" role=""/>
+    <member type="way" ref="772224335" role=""/>
+    <member type="way" ref="135399102" role=""/>
+    <member type="way" ref="771739059" role=""/>
+    <member type="way" ref="771741313" role=""/>
+    <member type="way" ref="998717369" role=""/>
+    <member type="way" ref="771745372" role=""/>
+    <member type="way" ref="771754621" role=""/>
+    <member type="way" ref="771731732" role=""/>
+    <member type="way" ref="24577037" role=""/>
+    <member type="way" ref="1159554013" role=""/>
+    <member type="way" ref="1159554012" role=""/>
+    <member type="way" ref="1159554011" role=""/>
+    <member type="way" ref="135488882" role=""/>
+    <member type="way" ref="771693400" role=""/>
+    <member type="way" ref="318479147" role=""/>
+    <member type="way" ref="771713165" role=""/>
+    <member type="way" ref="23768625" role=""/>
+    <member type="way" ref="771733887" role=""/>
+    <member type="way" ref="137365968" role=""/>
+    <member type="way" ref="771733886" role=""/>
+    <member type="way" ref="137365655" role=""/>
+    <member type="way" ref="771733885" role=""/>
+    <member type="way" ref="23768623" role=""/>
+    <member type="way" ref="1248817876" role=""/>
+    <member type="way" ref="436112288" role=""/>
+    <member type="way" ref="24570781" role=""/>
+    <member type="way" ref="137366600" role=""/>
+    <member type="way" ref="137366599" role=""/>
+    <member type="way" ref="779984896" role=""/>
+    <member type="way" ref="52322024" role=""/>
+    <member type="way" ref="779971580" role=""/>
+    <member type="way" ref="504412183" role=""/>
+    <member type="way" ref="504412185" role=""/>
+    <member type="way" ref="779971578" role=""/>
+    <member type="way" ref="780614972" role=""/>
+    <member type="way" ref="656394645" role=""/>
+    <member type="way" ref="780614970" role=""/>
+    <member type="way" ref="484132599" role=""/>
+    <member type="way" ref="780614969" role=""/>
+    <member type="way" ref="778382784" role=""/>
+    <member type="way" ref="779941882" role=""/>
+    <member type="way" ref="918690635" role=""/>
+    <member type="way" ref="779941878" role=""/>
+    <member type="way" ref="1334954603" role=""/>
+    <member type="way" ref="466003301" role=""/>
+    <member type="way" ref="484180105" role=""/>
+    <member type="way" ref="779934632" role=""/>
+    <member type="way" ref="484132601" role=""/>
+    <member type="way" ref="779999539" role=""/>
+    <member type="way" ref="779938992" role=""/>
+    <member type="way" ref="656378571" role=""/>
+    <member type="way" ref="779938988" role=""/>
+    <member type="way" ref="1334954597" role=""/>
+    <member type="way" ref="1334954600" role=""/>
+    <member type="way" ref="779938985" role=""/>
+    <member type="way" ref="1334954602" role=""/>
+    <member type="way" ref="39906370" role=""/>
+    <member type="way" ref="188705044" role=""/>
+    <member type="way" ref="188705045" role=""/>
+    <member type="way" ref="779938984" role=""/>
+    <member type="way" ref="806052206" role=""/>
+    <member type="way" ref="145077566" role=""/>
+    <member type="way" ref="170073734" role=""/>
+    <member type="way" ref="484132579" role=""/>
+    <member type="way" ref="145078939" role=""/>
+    <member type="way" ref="754190229" role=""/>
+    <member type="way" ref="754190230" role=""/>
+    <member type="way" ref="778097553" role=""/>
+    <member type="way" ref="188704049" role=""/>
+    <member type="way" ref="436312099" role=""/>
+    <member type="way" ref="436312099" role=""/>
+    <member type="way" ref="188704049" role=""/>
+    <member type="way" ref="778097553" role=""/>
+    <member type="way" ref="754190230" role=""/>
+    <member type="way" ref="754190229" role=""/>
+    <member type="way" ref="145078939" role=""/>
+    <member type="way" ref="484132579" role=""/>
+    <member type="way" ref="806052205" role=""/>
+    <member type="way" ref="436312101" role=""/>
+    <member type="way" ref="145078933" role=""/>
+    <member type="way" ref="436312100" role=""/>
+    <member type="way" ref="776871994" role=""/>
+    <member type="way" ref="188705048" role=""/>
+    <member type="way" ref="776871993" role=""/>
+    <member type="way" ref="436312097" role=""/>
+    <member type="way" ref="52322095" role=""/>
+    <member type="way" ref="604088039" role=""/>
+    <member type="way" ref="484132578" role=""/>
+    <member type="way" ref="52322086" role=""/>
+    <member type="way" ref="776875346" role=""/>
+    <member type="way" ref="258714835" role=""/>
+    <member type="way" ref="258714828" role=""/>
+    <member type="way" ref="776875345" role=""/>
+    <member type="way" ref="776877115" role=""/>
+    <member type="way" ref="777103621" role=""/>
+    <member type="way" ref="777103620" role=""/>
+    <member type="way" ref="52322081" role=""/>
+    <member type="way" ref="776583408" role=""/>
+    <member type="way" ref="778068421" role=""/>
+    <member type="way" ref="778068420" role=""/>
+    <member type="way" ref="776583407" role=""/>
+    <member type="way" ref="778072010" role=""/>
+    <member type="way" ref="776583406" role=""/>
+    <member type="way" ref="776583405" role=""/>
+    <member type="way" ref="776584821" role=""/>
+    <member type="way" ref="776584820" role=""/>
+    <member type="way" ref="776584818" role=""/>
+    <member type="way" ref="776584819" role=""/>
+    <member type="way" ref="776585259" role=""/>
+    <member type="way" ref="776585258" role=""/>
+    <member type="way" ref="776844282" role=""/>
+    <member type="way" ref="1164348417" role=""/>
+    <member type="way" ref="778063085" role=""/>
+    <member type="way" ref="778096412" role=""/>
+    <member type="way" ref="777821673" role=""/>
+    <member type="way" ref="777821672" role=""/>
+    <member type="way" ref="406977199" role=""/>
+    <member type="way" ref="304497893" role=""/>
+    <member type="way" ref="304497892" role=""/>
+    <member type="way" ref="406977195" role=""/>
+    <member type="way" ref="406977196" role=""/>
+    <member type="way" ref="406977197" role=""/>
+    <member type="way" ref="778112132" role=""/>
+    <member type="way" ref="777159259" role=""/>
+    <member type="way" ref="52289656" role=""/>
+    <member type="way" ref="1195381853" role=""/>
+    <member type="way" ref="806052202" role=""/>
+    <member type="way" ref="919021750" role=""/>
+    <member type="way" ref="52289613" role=""/>
+    <member type="way" ref="52289607" role=""/>
+    <member type="way" ref="777145742" role=""/>
+    <member type="way" ref="52289606" role=""/>
+    <member type="way" ref="24577648" role=""/>
+    <member type="way" ref="777145740" role=""/>
+    <member type="way" ref="1175233392" role=""/>
+    <member type="way" ref="777834783" role=""/>
+    <member type="way" ref="472468181" role=""/>
+    <member type="way" ref="776871394" role=""/>
+    <member type="way" ref="804684601" role=""/>
+    <member type="way" ref="806052201" role=""/>
+    <member type="way" ref="169064485" role=""/>
+    <member type="way" ref="777146747" role=""/>
+    <member type="way" ref="777146746" role=""/>
+    <member type="way" ref="169064487" role=""/>
+    <member type="way" ref="777146744" role=""/>
+    <member type="way" ref="472468173" role=""/>
+    <member type="way" ref="507674160" role=""/>
+    <member type="way" ref="507674157" role=""/>
+    <member type="way" ref="507674159" role=""/>
+    <member type="way" ref="169064496" role=""/>
+    <member type="way" ref="472468170" role=""/>
+    <member type="way" ref="732544735" role=""/>
+    <member type="way" ref="805998061" role=""/>
+    <member type="way" ref="732544734" role=""/>
+    <member type="way" ref="472493969" role=""/>
+    <member type="way" ref="776850916" role=""/>
+    <member type="way" ref="408995072" role=""/>
+    <member type="way" ref="776850915" role=""/>
+    <member type="way" ref="295108317" role=""/>
+    <member type="way" ref="24577289" role=""/>
+    <member type="way" ref="1194763782" role=""/>
+    <member type="way" ref="603264973" role=""/>
+    <member type="way" ref="661711958" role=""/>
+    <member type="way" ref="603264976" role=""/>
+    <member type="way" ref="138175461" role=""/>
+    <member type="way" ref="776292727" role=""/>
+    <member type="way" ref="138175466" role=""/>
+    <member type="way" ref="290640535" role=""/>
+    <member type="way" ref="1219974365" role=""/>
+    <member type="way" ref="778110312" role=""/>
+    <member type="way" ref="24577647" role=""/>
+    <member type="way" ref="138175471" role=""/>
+    <member type="way" ref="776584049" role=""/>
+    <member type="way" ref="138175470" role=""/>
+    <member type="way" ref="502729742" role=""/>
+    <member type="way" ref="1160086673" role=""/>
+    <member type="way" ref="653314135" role=""/>
+    <member type="way" ref="1159318786" role=""/>
+    <member type="way" ref="1159318788" role=""/>
+    <member type="way" ref="1159318785" role=""/>
+    <member type="way" ref="1159318783" role=""/>
+    <member type="way" ref="1159318784" role=""/>
+    <member type="way" ref="778090032" role=""/>
+    <member type="way" ref="318479145" role=""/>
+    <member type="way" ref="436246815" role=""/>
+    <member type="way" ref="918464089" role=""/>
+    <member type="way" ref="653317861" role=""/>
+    <member type="way" ref="778100210" role=""/>
+    <member type="way" ref="615058102" role=""/>
+    <member type="way" ref="785107041" role=""/>
+    <member type="way" ref="504228986" role=""/>
+    <member type="way" ref="1334953151" role=""/>
+    <member type="way" ref="1334953150" role=""/>
+    <member type="way" ref="1334953147" role=""/>
+    <member type="way" ref="1334953146" role=""/>
+    <member type="way" ref="774858239" role=""/>
+    <member type="way" ref="774858238" role=""/>
+    <member type="way" ref="504228990" role=""/>
+    <member type="way" ref="774860037" role=""/>
+    <member type="way" ref="135248727" role=""/>
+    <member type="way" ref="777180676" role=""/>
+    <member type="way" ref="436312110" role=""/>
+    <member type="way" ref="436312111" role=""/>
+    <member type="way" ref="777183390" role=""/>
+    <member type="way" ref="779939395" role=""/>
+    <member type="way" ref="777825384" role=""/>
+    <member type="way" ref="778119974" role=""/>
+    <member type="way" ref="777825383" role=""/>
+    <member type="way" ref="777825382" role=""/>
+    <member type="way" ref="778032048" role=""/>
+    <member type="way" ref="244258389" role=""/>
+    <member type="way" ref="1161278195" role=""/>
+    <member type="way" ref="1161278198" role=""/>
+    <member type="way" ref="778367360" role=""/>
+    <member type="way" ref="602817859" role=""/>
+    <member type="way" ref="528219336" role=""/>
+    <member type="way" ref="753188815" role=""/>
+    <member type="way" ref="805998058" role=""/>
+    <member type="way" ref="1324560326" role=""/>
+    <member type="way" ref="778357746" role=""/>
+    <member type="way" ref="778357747" role=""/>
+    <member type="way" ref="805998057" role=""/>
+    <member type="way" ref="778387803" role=""/>
+    <member type="way" ref="25864323" role=""/>
+    <member type="way" ref="783142239" role=""/>
+    <member type="way" ref="1191314317" role=""/>
+    <member type="way" ref="164030048" role=""/>
+    <member type="way" ref="164030050" role=""/>
+    <member type="way" ref="771995603" role=""/>
+    <member type="way" ref="771995604" role=""/>
+    <member type="way" ref="491675487" role=""/>
+    <member type="way" ref="491675488" role=""/>
+    <member type="way" ref="436434061" role=""/>
+    <member type="way" ref="778706304" role=""/>
+    <member type="way" ref="977460123" role=""/>
+    <member type="way" ref="135510589" role=""/>
+    <member type="way" ref="755081028" role=""/>
+    <member type="way" ref="755081029" role=""/>
+    <member type="way" ref="770428967" role=""/>
+    <member type="way" ref="772537515" role=""/>
+    <member type="way" ref="1300412145" role=""/>
+    <member type="way" ref="436312122" role=""/>
+    <member type="way" ref="772537516" role=""/>
+    <member type="way" ref="1113253997" role=""/>
+    <member type="way" ref="1113253995" role=""/>
+    <member type="way" ref="1113253996" role=""/>
+    <member type="way" ref="436198226" role=""/>
+    <member type="way" ref="1346301542" role=""/>
+    <member type="way" ref="1221658420" role=""/>
+    <member type="way" ref="605458574" role=""/>
+    <member type="way" ref="23766096" role=""/>
+    <member type="way" ref="759495995" role=""/>
+    <member type="way" ref="771985339" role=""/>
+    <member type="way" ref="771989747" role=""/>
+    <member type="way" ref="1230751739" role=""/>
+    <member type="way" ref="771714666" role=""/>
+    <member type="way" ref="771989746" role=""/>
+    <member type="way" ref="145661249" role=""/>
+    <member type="way" ref="771729344" role=""/>
+    <member type="way" ref="771728989" role=""/>
+    <member type="way" ref="771997963" role=""/>
+    <member type="way" ref="616849240" role=""/>
+    <member type="way" ref="1179663426" role=""/>
+    <member type="way" ref="1179663404" role=""/>
+    <member type="way" ref="278000391" role=""/>
+    <member type="way" ref="252085334" role=""/>
+    <member type="way" ref="754779356" role=""/>
+    <tag k="colour" v="blue"/>
+    <tag k="fixme" v="There are 2 routes for Hop-on Hop-off bus since 2023-08-17. Needs to be updated. Please see https://www.myhoponhopoff.com/kl/#tourmap"/>
+    <tag k="from" v="Bukit Bintang"/>
+    <tag k="name" v="Hop-on Hop-off Bus"/>
+    <tag k="network" v="Hop-on Hop-off Bus"/>
+    <tag k="operator" v="Elang Wah"/>
+    <tag k="public_transport:version" v="2"/>
+    <tag k="ref" v="HOP"/>
+    <tag k="roundtrip" v="yes"/>
+    <tag k="route" v="bus"/>
+    <tag k="to" v="National Palace"/>
+    <tag k="type" v="route"/>
+    <tag k="via" v="Lake Garden"/>
+    <tag k="website" v="https://myhoponhopoff.com/kl/"/>
+  </relation>
+</osm>

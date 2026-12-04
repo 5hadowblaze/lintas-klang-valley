@@ -1,0 +1,766 @@
+{
+  "release": "2026-12-04",
+  "dataAttribution": "See public/data/sources.json and public/city/manifest.json for source-specific data, font, texture, mesh and map attribution terms.",
+  "packages": [
+    {
+      "id": "local",
+      "stage": "Local conventions and geography",
+      "reproduceCommand": "python scripts/ingest.py transit",
+      "alternative": "Original operator ZIPs and independent namespace-qualified station/route dictionaries replace copying a third-party station database."
+    },
+    {
+      "id": "networks",
+      "stage": "Roads, buildings and networks",
+      "reproduceCommand": "python scripts/ingest.py geography network audit --download",
+      "alternative": "Original node IDs maintain topology in the routing PBF. Overture display IDs have a separate provenance from OSM way IDs."
+    },
+    {
+      "id": "spatial",
+      "stage": "Population and spatial evidence",
+      "reproduceCommand": "python scripts/ingest.py geography audit --download",
+      "alternative": "Run fresh stages against the locked large inputs or read the retained typed GeoParquet and independent checks offline."
+    },
+    {
+      "id": "households",
+      "stage": "Households and travel diaries",
+      "reproduceCommand": "python -m unittest discover -s tests -p model_regression.py",
+      "alternative": "The KL travel-demand adapter generates household/person/tour and vehicle-movement tables. A contemporary household diary, destination microdata and locally estimated behavioural coefficients remain missing."
+    },
+    {
+      "id": "assignment",
+      "stage": "Car OD, congestion and microscopic detail",
+      "reproduceCommand": "python scripts/model_job.py --scenario scenarios/kajang-priority.json --work .cache/jobs/kajang",
+      "alternative": "Static AequilibraE and local junction SUMO serve as separate diagnostics. MATSim and analytical preview results keep their own units, scope and run IDs."
+    },
+    {
+      "id": "transit",
+      "stage": "Transit ingestion and routing",
+      "reproduceCommand": "python scripts/ingest.py transit",
+      "alternative": "The local GTFS-to-MATSim converter preserves stop and route IDs plus proxy calendar, excludes later openings, and records unverified feeder and rail geometries."
+    },
+    {
+      "id": "housing",
+      "stage": "City growth and model diagnostics",
+      "reproduceCommand": "python engines/silo/run.py --install && python engines/silo/check.py public/diagnostics/silo-growth.json",
+      "alternative": "The annual KL event adapter uses the published SILO engine for four housing cases. UrbanSim is an evaluated alternative; parcel history, hedonic rents and real vacancy panels are missing."
+    },
+    {
+      "id": "tiles",
+      "stage": "Tile and model production",
+      "reproduceCommand": "bash scripts/city_basemap.sh",
+      "alternative": "Use the published Protomaps archive for the base; reproduce local extracts and build application-specific PMTiles with Tippecanoe. Optional evaluation meshes stay separate from map geometry."
+    },
+    {
+      "id": "city",
+      "stage": "Interactive map and 3D scene",
+      "reproduceCommand": "npm ci && npm run build",
+      "alternative": "The route editor uses native MapLibre clicks, directed street snapping and Turf geometry tests. TerraDraw was reviewed as another GeoJSON editing component."
+    },
+    {
+      "id": "visual",
+      "stage": "Vehicle visual references",
+      "reproduceCommand": "node scripts/capture.mjs",
+      "alternative": "These references supply camera, mode and interpolation design examples. KL items use own geometry, service clocks, evidence tags and movement sources. No foreign-city assets copied."
+    },
+    {
+      "id": "service",
+      "stage": "Orchestration and scenario service",
+      "reproduceCommand": "snakemake -s workflow/Snakefile --cores 2",
+      "alternative": "Python command-line stages support offline preparation without a scheduler. Native engine jobs use explicit inputs, output paths and status/error reporting."
+    },
+    {
+      "id": "qa",
+      "stage": "Calibration and QA",
+      "reproduceCommand": "python -m pytest tests && node scripts/verify_ui.mjs",
+      "alternative": "Use cross-zone gate holdout diagnostics for gates and separate sensitivity/coverage reports for coarse all-vehicle counts. Browser visual review is needed in addition to numerical tests."
+    }
+  ],
+  "repositories": [
+    {
+      "repository": "https://github.com/likrentai/klmobility",
+      "attribution": "likrentai/klmobility",
+      "version": "bad484b6fdd98d50a548a3513a0b49e3d132720c",
+      "license": "No repository licence declared; reference only",
+      "stage": "local",
+      "role": "design reference",
+      "capability": "Station aliases and historic catchment/OD analysis inspected. Original data.gov.my files supply the executable dictionaries.",
+      "files": [
+        "public/data/stations.geojson",
+        "public/data/route-inventory.json"
+      ],
+      "verifyCommand": "python scripts/ingest_reuse_check.py --repo likrentai/klmobility"
+    },
+    {
+      "repository": "https://github.com/data-gov-my/datagovmy-front",
+      "attribution": "data-gov-my/datagovmy-front",
+      "version": "474ddfae4d1824a9793778b6c6e6a8ff032e9da4",
+      "license": "MIT; data products retain publisher licences",
+      "stage": "local",
+      "role": "documentation reference",
+      "capability": "Inspected Malaysia open-data portal and GTFS API conventions; preserved category, service day, feed and route/stop IDs.",
+      "files": [
+        "sources/inputs.lock.json",
+        "public/data/transit-audit.json"
+      ],
+      "verifyCommand": "python scripts/ingest_reuse_check.py --repo data-gov-my/datagovmy-front"
+    },
+    {
+      "repository": "https://github.com/dosm-malaysia/data-open",
+      "attribution": "dosm-malaysia/data-open",
+      "version": "21a78e98efd4cd9b022a27a1bf67d167076b7591",
+      "license": "DOSM Open Data Licence",
+      "stage": "local",
+      "role": "data dependency",
+      "capability": "District comparator GeoJSON normalised to DOSM names and compared against dated OSM boundaries.",
+      "files": [
+        "public/data/boundary-comparison.json"
+      ],
+      "verifyCommand": "python scripts/ingest_reuse_check.py --repo dosm-malaysia/data-open"
+    },
+    {
+      "repository": "https://github.com/osmcode/osmium-tool",
+      "attribution": "osmcode/osmium-tool",
+      "version": "1.19.1",
+      "license": "GPL-3.0",
+      "stage": "networks",
+      "role": "offline build tool",
+      "capability": "Complete-way 6 km buffered PBF and reference integrity check.",
+      "files": [
+        "scripts/ingest_network.py",
+        "public/data/network-20250101.osm.pbf"
+      ],
+      "verifyCommand": "python scripts/ingest_reuse_check.py --repo osmcode/osmium-tool"
+    },
+    {
+      "repository": "https://github.com/gboeing/osmnx",
+      "attribution": "gboeing/osmnx",
+      "version": "2.2.0",
+      "license": "MIT",
+      "stage": "networks",
+      "role": "validation tool",
+      "capability": "Read the regional principal street graph and audit strongly connected components, nearest nodes and circuity.",
+      "files": [
+        "scripts/ingest_audit.py",
+        "public/data/spatial-audit.json"
+      ],
+      "verifyCommand": "python scripts/ingest_reuse_check.py --repo gboeing/osmnx"
+    },
+    {
+      "repository": "https://github.com/OvertureMaps/overturemaps-py",
+      "attribution": "OvertureMaps/overturemaps-py",
+      "version": "2.1.1",
+      "license": "MIT",
+      "stage": "networks",
+      "role": "offline build tool",
+      "capability": "Fetched the pinned Overture building and part release in bounding-box batches. Per-source attribution and release dates in city manifest.",
+      "files": [
+        "scripts/city_buildings.py",
+        "public/city/buildings.pmtiles",
+        "public/city/manifest.json"
+      ],
+      "verifyCommand": "python scripts/ingest_reuse_check.py --repo OvertureMaps/overturemaps-py"
+    },
+    {
+      "repository": "https://github.com/geopandas/geopandas",
+      "attribution": "geopandas/geopandas",
+      "version": "1.2.1",
+      "license": "BSD-3-Clause",
+      "stage": "spatial",
+      "role": "offline build tool",
+      "capability": "Build the authority/district GeoDataFrame, use a projected CRS and write the crosswalk.",
+      "files": [
+        "scripts/ingest_geo.py",
+        "public/data/zone-crosswalk.parquet"
+      ],
+      "verifyCommand": "python scripts/ingest_reuse_check.py --repo geopandas/geopandas"
+    },
+    {
+      "repository": "https://github.com/rasterio/rasterio",
+      "attribution": "rasterio/rasterio",
+      "version": "1.5.2",
+      "license": "BSD-3-Clause",
+      "stage": "spatial",
+      "role": "offline build dependency",
+      "capability": "Exactextract selected RasterioRasterSource for the 2025 WorldPop raster; Rasterio opens and reads pixel windows during fractional extraction.",
+      "files": [
+        "scripts/ingest_geo.py",
+        "sources/requirements.txt",
+        "public/data/crosswalk.json"
+      ],
+      "verifyCommand": "python scripts/ingest_reuse_check.py --repo rasterio/rasterio"
+    },
+    {
+      "repository": "https://github.com/isciences/exactextract",
+      "attribution": "isciences/exactextract",
+      "version": "0.3.0 Python bindings",
+      "license": "Apache-2.0",
+      "stage": "spatial",
+      "role": "offline build tool",
+      "capability": "Fractional WorldPop pixel intersections for thirteen district × authority geometries, then round under exact controls.",
+      "files": [
+        "scripts/ingest_geo.py",
+        "public/data/crosswalk.json"
+      ],
+      "verifyCommand": "python scripts/ingest_reuse_check.py --repo isciences/exactextract"
+    },
+    {
+      "repository": "https://github.com/duckdb/duckdb-spatial",
+      "attribution": "duckdb/duckdb-spatial",
+      "version": "2.0.1 DuckDB Spatial",
+      "license": "MIT",
+      "stage": "spatial",
+      "role": "validation tool",
+      "capability": "Independent SQL aggregation of residents and projected polygon area directly from GeoParquet.",
+      "files": [
+        "scripts/ingest_audit.py",
+        "public/data/spatial-audit.json"
+      ],
+      "verifyCommand": "python scripts/ingest_reuse_check.py --repo duckdb/duckdb-spatial"
+    },
+    {
+      "repository": "https://github.com/apache/arrow",
+      "attribution": "apache/arrow",
+      "version": "26.0.1 data preparation; 22.0.0 service",
+      "license": "Apache-2.0",
+      "stage": "spatial",
+      "role": "dependency",
+      "capability": "Typed Parquet population, ridership and KRI partitions. Regional source-aware CSV/Parquet import.",
+      "files": [
+        "scripts/ingest_observations.py",
+        "sources/imports.py",
+        "public/data/rapidod-20251015.parquet"
+      ],
+      "verifyCommand": "python scripts/ingest_reuse_check.py --repo apache/arrow"
+    },
+    {
+      "repository": "https://github.com/ActivitySim/populationsim",
+      "attribution": "ActivitySim/populationsim",
+      "version": "64449c8a0c345d654a1f30fa4cd237abea67656f",
+      "license": "BSD-3-Clause",
+      "stage": "households",
+      "role": "evaluated alternative",
+      "capability": "A fitting run would require a household/person seed with locally compatible controls. Evaluated seed and margin requirements; no PopulationSim fit is claimed.",
+      "files": [
+        "engines/population.py",
+        "sources/templates/diary.csv"
+      ],
+      "verifyCommand": "python scripts/ingest_reuse_check.py --repo ActivitySim/populationsim"
+    },
+    {
+      "repository": "https://github.com/msmobility/mito",
+      "attribution": "msmobility/mito",
+      "version": "7764a616a8ec2c3b45f0f70a2904510464ef010c",
+      "license": "No top-level repository licence identified; reference only",
+      "stage": "households",
+      "role": "architecture reference",
+      "capability": "Tour and time-of-day demand handoff reviewed; calibrated Munich and Manchester inputs have no matched Malaysian diary. Implemented KL demand adapter transfers local synthetic itineraries into MATSim plans.",
+      "files": [
+        "model/demand.py",
+        "engines/population.py",
+        "scripts/model_matsim.py"
+      ],
+      "verifyCommand": "python scripts/ingest_reuse_check.py --repo msmobility/mito"
+    },
+    {
+      "repository": "https://github.com/ActivitySim/activitysim",
+      "attribution": "ActivitySim/activitysim",
+      "version": "4916024bd75400e856d142f487d0b61af5768ead",
+      "license": "BSD-3-Clause",
+      "stage": "households",
+      "role": "evaluated alternative",
+      "capability": "Survey-estimated tour/mode coefficients and population seed are unavailable. KL model produces linked tours, persons and legs with documented assumptions.",
+      "files": [
+        "engines/population.py",
+        "model/parameters.json"
+      ],
+      "verifyCommand": "python scripts/ingest_reuse_check.py --repo ActivitySim/activitysim"
+    },
+    {
+      "repository": "https://github.com/AequilibraE/aequilibrae",
+      "attribution": "AequilibraE/aequilibrae",
+      "version": "1.5.0",
+      "license": "MIT with added clause, see distribution licence",
+      "stage": "assignment",
+      "role": "validation tool",
+      "capability": "IPF then static all-or-nothing AM traffic assignment on the interzonal network. No addition to dynamic link volumes.",
+      "files": [
+        "engines/static_assignment.py",
+        "public/diagnostics/static-assignment.json"
+      ],
+      "verifyCommand": "python scripts/ingest_reuse_check.py --repo AequilibraE/aequilibrae"
+    },
+    {
+      "repository": "https://github.com/matsim-org/matsim-libs",
+      "attribution": "matsim-org/matsim-libs",
+      "version": "2025.0",
+      "license": "GPL-2.0; bundled dependency licences apply",
+      "stage": "assignment",
+      "role": "runtime engine",
+      "capability": "QSim of sampled regional plans and capacity-limited scheduled transit. Reads prepared XML network, fleet, plans and GTFS-derived timetable; consumes link events. Outputs identify sample expansion and interpolation.",
+      "files": [
+        "scripts/model_matsim.py",
+        "scripts/model_native_transit.py",
+        "model/derived/matsim-baseline.json"
+      ],
+      "verifyCommand": "python scripts/ingest_reuse_check.py --repo matsim-org/matsim-libs"
+    },
+    {
+      "repository": "https://github.com/eclipse-sumo/sumo",
+      "attribution": "eclipse-sumo/sumo",
+      "version": "1.29.0",
+      "license": "EPL-2.0",
+      "stage": "assignment",
+      "role": "microscopic diagnostic",
+      "capability": "Kajang signalised junction sensitivity with regional boundary flow assumptions and OSM-generated signal programme.",
+      "files": [
+        "engines/junction.py",
+        "public/diagnostics/sumo-junction.json"
+      ],
+      "verifyCommand": "python scripts/ingest_reuse_check.py --repo eclipse-sumo/sumo"
+    },
+    {
+      "repository": "https://github.com/MobilityData/gtfs-validator",
+      "attribution": "MobilityData/gtfs-validator",
+      "version": "9.0.1",
+      "license": "Apache-2.0",
+      "stage": "transit",
+      "role": "validation tool",
+      "capability": "Canonical MobilityData schedule validation on all four operator archives. Reports preserve warnings.",
+      "files": [
+        "sources/validation/rkl-report.json",
+        "sources/validation/bus-report.json",
+        "sources/validation/ktmb-report.json",
+        "sources/validation/feeder-report.json"
+      ],
+      "verifyCommand": "python scripts/ingest_reuse_check.py --repo MobilityData/gtfs-validator"
+    },
+    {
+      "repository": "https://github.com/MobilityData/gtfs-realtime-bindings",
+      "attribution": "MobilityData/gtfs-realtime-bindings",
+      "version": "3.0.0 preparation; 1.0.0 service",
+      "license": "Apache-2.0",
+      "stage": "transit",
+      "role": "runtime dependency",
+      "capability": "Decoded actual bus positions and timestamps from protobuf, filtered bounds and hashed IDs. Per-feed server cache and archived examples.",
+      "files": [
+        "sources/realtime.py",
+        "public/data/observed-bus.json",
+        "public/data/observed-feeder.json"
+      ],
+      "verifyCommand": "python scripts/ingest_reuse_check.py --repo MobilityData/gtfs-realtime-bindings"
+    },
+    {
+      "repository": "https://github.com/matsim-org/pt2matsim",
+      "attribution": "matsim-org/pt2matsim",
+      "version": "c145190425e03d4c0c63277d5ada76c90612c466",
+      "license": "GPL-2.0",
+      "stage": "transit",
+      "role": "evaluated alternative",
+      "capability": "Reviewed GTFS converter. Local adapter handles publisher frequency windows, dated exclusions, missing KTMB shapes, matched feeder streets and scenario-supplied stop sequences. Writes MATSim transitSchedule and transitVehicles XML.",
+      "files": [
+        "scripts/model_native_transit.py",
+        "scripts/model_match_feeders.py"
+      ],
+      "verifyCommand": "python scripts/ingest_reuse_check.py --repo matsim-org/pt2matsim"
+    },
+    {
+      "repository": "https://github.com/conveyal/r5",
+      "attribution": "conveyal/r5",
+      "version": "7.5 and v7.5.1-r5py",
+      "license": "MIT",
+      "stage": "transit",
+      "role": "routing engine",
+      "capability": "R5 street/transit routing on the buffered PBF and locked GTFS schedule. Baseline and frequency scenarios produce independent travel-time matrices/access.",
+      "files": [
+        "scripts/model_r5.py",
+        "engines/accessibility.py",
+        "public/diagnostics/r5-access.json"
+      ],
+      "verifyCommand": "python scripts/ingest_reuse_check.py --repo conveyal/r5"
+    },
+    {
+      "repository": "https://github.com/r5py/r5py",
+      "attribution": "r5py/r5py",
+      "version": "1.1.0 core products; 1.1.7 independent check",
+      "license": "GPL-3.0-or-later OR MIT",
+      "stage": "transit",
+      "role": "offline build tool",
+      "capability": "Uses R5 transport network, departure window and zone representative points; carries calendar proxy metadata.",
+      "files": [
+        "model/derived/r5-baseline.json",
+        "public/diagnostics/r5-access.json"
+      ],
+      "verifyCommand": "python scripts/ingest_reuse_check.py --repo r5py/r5py"
+    },
+    {
+      "repository": "https://github.com/msmobility/silo",
+      "attribution": "msmobility/silo",
+      "version": "0.1.0-20251013.030032-22; source inspected f4dc72dd6b15e11ebd0a6eb0c073a5d95e070433",
+      "license": "GPL-2.0",
+      "stage": "housing",
+      "role": "runtime engine",
+      "capability": "Native Simulator shuffles and executes registered weighted household events. Upstream construction, development capacity, pricing and move strategies; annual KL transport feedback and census housing controls.",
+      "files": [
+        "engines/silo/KlangHousing.java",
+        "engines/silo/run.py",
+        "public/diagnostics/silo-growth.json"
+      ],
+      "verifyCommand": "python scripts/ingest_reuse_check.py --repo msmobility/silo"
+    },
+    {
+      "repository": "https://github.com/matsim-scenarios/matsim-munich",
+      "attribution": "matsim-scenarios/matsim-munich",
+      "version": "b40092b0a81602e6065838d74f9c5714db4c66fb",
+      "license": "GPL-2.0",
+      "stage": "housing",
+      "role": "architecture reference",
+      "capability": "Reviewed separate scenario geography, transport config and MATSim plan inputs. Used annual KL household/zone-to-demand and access handoff with regional calibration.",
+      "files": [
+        "engines/silo/run.py",
+        "model/engine.py"
+      ],
+      "verifyCommand": "python scripts/ingest_reuse_check.py --repo matsim-scenarios/matsim-munich"
+    },
+    {
+      "repository": "https://github.com/simwrapper/simwrapper",
+      "attribution": "simwrapper/simwrapper",
+      "version": "85c2286cbfb73b1f85f732cec8a556797107f32d",
+      "license": "GPL-3.0",
+      "stage": "housing",
+      "role": "output interchange",
+      "capability": "Published dashboard YAML, held-out gate diagnostic and mode shares in SimWrapper-readable CSV, generated from linked KL results. External viewer integration is file-based.",
+      "files": [
+        "engines/simwrapper.py",
+        "public/simwrapper/dashboard-1.yaml",
+        "public/simwrapper/heldout.csv"
+      ],
+      "verifyCommand": "python scripts/ingest_reuse_check.py --repo simwrapper/simwrapper"
+    },
+    {
+      "repository": "https://github.com/UDST/urbansim",
+      "attribution": "UDST/urbansim",
+      "version": "1a9a68e9bfe34dd31c68bf9480c4fc65334663e0",
+      "license": "BSD-3-Clause",
+      "stage": "housing",
+      "role": "evaluated alternative",
+      "capability": "No usable local parcel-level stock, rents and development history to estimate a defensible separate UrbanSim real-estate model. SILO receives census and optional source-attributed housing inputs.",
+      "files": [
+        "engines/silo/census2020.csv",
+        "engines/silo/housing-template.csv"
+      ],
+      "verifyCommand": "python scripts/ingest_reuse_check.py --repo UDST/urbansim"
+    },
+    {
+      "repository": "https://github.com/onthegomap/planetiler",
+      "attribution": "onthegomap/planetiler",
+      "version": "069bc4f0e11090ff3f22c58944dccb602920edb1",
+      "license": "Apache-2.0",
+      "stage": "tiles",
+      "role": "upstream build reference",
+      "capability": "Region extracted from a dated publisher-built Protomaps basemap. Regional project does not claim to rebuild the whole planet with Planetiler.",
+      "files": [
+        "scripts/city_basemap.sh",
+        "public/city/manifest.json"
+      ],
+      "verifyCommand": "python scripts/ingest_reuse_check.py --repo onthegomap/planetiler"
+    },
+    {
+      "repository": "https://github.com/felt/tippecanoe",
+      "attribution": "felt/tippecanoe",
+      "version": "2.79.0",
+      "license": "BSD-2-Clause",
+      "stage": "tiles",
+      "role": "offline build tool",
+      "capability": "Encode Overture buildings and locally derived access layers as zoom-limited vector tiles.",
+      "files": [
+        "scripts/city_buildings.py",
+        "scripts/city_network.py",
+        "public/city/buildings.pmtiles",
+        "public/city/access.pmtiles"
+      ],
+      "verifyCommand": "python scripts/ingest_reuse_check.py --repo felt/tippecanoe"
+    },
+    {
+      "repository": "https://github.com/protomaps/PMTiles",
+      "attribution": "protomaps/PMTiles",
+      "version": "4.3.0 (JS); archive specification v3",
+      "license": "BSD-3-Clause reference implementation; specification CC0/public domain",
+      "stage": "tiles",
+      "role": "runtime dependency",
+      "capability": "MapLibre protocol adapter streams local range requests for base, structures and elevation. OSM, Overture, Mapterhorn and font notices are asset-specific.",
+      "files": [
+        "src/map/style.js",
+        "public/city/manifest.json"
+      ],
+      "verifyCommand": "python scripts/ingest_reuse_check.py --repo protomaps/PMTiles"
+    },
+    {
+      "repository": "https://github.com/protomaps/go-pmtiles",
+      "attribution": "protomaps/go-pmtiles",
+      "version": "1.31.2",
+      "license": "BSD-3-Clause",
+      "stage": "tiles",
+      "role": "offline build tool",
+      "capability": "Extract publisher tiles by extent and zoom; verify local single-file archives.",
+      "files": [
+        "scripts/city_basemap.sh",
+        "public/city/klang-valley.pmtiles",
+        "public/city/relief.pmtiles"
+      ],
+      "verifyCommand": "python scripts/ingest_reuse_check.py --repo protomaps/go-pmtiles"
+    },
+    {
+      "repository": "https://github.com/donmccurdy/glTF-Transform",
+      "attribution": "donmccurdy/glTF-Transform",
+      "version": "4.2.1",
+      "license": "MIT",
+      "stage": "tiles",
+      "role": "asset production",
+      "capability": "Compiled, welded, deduplicated and pruned four original landmark meshes and nine reusable fleet/person shapes; both GLBs load in Chrome.",
+      "files": [
+        "scripts/city_landmarks.mjs",
+        "public/city/landmarks.glb",
+        "public/city/fleet.glb"
+      ],
+      "verifyCommand": "python scripts/ingest_reuse_check.py --repo donmccurdy/glTF-Transform"
+    },
+    {
+      "repository": "https://github.com/tordanik/OSM2World",
+      "attribution": "tordanik/OSM2World",
+      "version": "0.4.0",
+      "license": "MIT code; textures and OSM input have separate terms",
+      "stage": "tiles",
+      "role": "evaluation tool",
+      "capability": "Executed a headless station-area glTF 2.0 export. Its geometry-only size and reconstruction warnings are recorded alongside the source extract; public map uses independent Overture tiles and compact landmarks.",
+      "files": [
+        "scripts/ingest_osm2world.py",
+        "sources/osm2world-evaluation.json",
+        "sources/snapshots/kl-sentral-streets.osm"
+      ],
+      "verifyCommand": "python scripts/ingest_reuse_check.py --repo tordanik/OSM2World"
+    },
+    {
+      "repository": "https://github.com/maplibre/maplibre-gl-js",
+      "attribution": "maplibre/maplibre-gl-js",
+      "version": "5.7.3",
+      "license": "BSD-3-Clause, bundled notices apply",
+      "stage": "city",
+      "role": "runtime dependency",
+      "capability": "Owns the shared camera, Web Mercator projection, terrain, layer picking and the integration canvas.",
+      "files": [
+        "src/map/city.js",
+        "src/map/style.js"
+      ],
+      "verifyCommand": "python scripts/ingest_reuse_check.py --repo maplibre/maplibre-gl-js"
+    },
+    {
+      "repository": "https://github.com/mrdoob/three.js",
+      "attribution": "mrdoob/three.js",
+      "version": "0.179.1",
+      "license": "MIT",
+      "stage": "city",
+      "role": "runtime dependency",
+      "capability": "Shared-context 3D layer uses metre-scaled meshes, directional instances, vehicle orientation and landmarks.",
+      "files": [
+        "src/map/city.js"
+      ],
+      "verifyCommand": "python scripts/ingest_reuse_check.py --repo mrdoob/three.js"
+    },
+    {
+      "repository": "https://github.com/visgl/deck.gl",
+      "attribution": "visgl/deck.gl",
+      "version": "9.1.14",
+      "license": "MIT",
+      "stage": "city",
+      "role": "runtime dependency",
+      "capability": "Interleaved MapboxOverlay renders OD arcs and columns on the MapLibre camera.",
+      "files": [
+        "src/map/city.js"
+      ],
+      "verifyCommand": "python scripts/ingest_reuse_check.py --repo visgl/deck.gl"
+    },
+    {
+      "repository": "https://github.com/watergis/maplibre-gl-terradraw",
+      "attribution": "watergis/maplibre-gl-terradraw",
+      "version": "9fc70fb7f2ff5da829c21395e9e8de02e17232e6",
+      "license": "MIT",
+      "stage": "city",
+      "role": "evaluated alternative",
+      "capability": "Reviewed GeoJSON draw/export. The shipped editor adds street-network snap validation and effective-year scenario geometry.",
+      "files": [
+        "src/map/city.js",
+        "src/main.js"
+      ],
+      "verifyCommand": "python scripts/ingest_reuse_check.py --repo watergis/maplibre-gl-terradraw"
+    },
+    {
+      "repository": "https://github.com/Turfjs/turf",
+      "attribution": "Turfjs/turf",
+      "version": "7.2.0",
+      "license": "MIT",
+      "stage": "city",
+      "role": "runtime dependency",
+      "capability": "Validate drawn polygons and routes, compute areas/lengths and present scenario geometry feedback.",
+      "files": [
+        "src/main.js",
+        "package.json"
+      ],
+      "verifyCommand": "python scripts/ingest_reuse_check.py --repo Turfjs/turf"
+    },
+    {
+      "repository": "https://github.com/nagix/mini-tokyo-3d",
+      "attribution": "nagix/mini-tokyo-3d",
+      "version": "02b1338b7bc84f9dd089110b2ea2a418034a9aea",
+      "license": "MIT original code; external operator/asset terms separate",
+      "stage": "visual",
+      "role": "design reference",
+      "capability": "Tracked-camera and underground representation comparison; KL station and traveller following are built locally.",
+      "files": [
+        "src/map/city.js",
+        "evidence/shot-list.md"
+      ],
+      "verifyCommand": "python scripts/ingest_reuse_check.py --repo nagix/mini-tokyo-3d"
+    },
+    {
+      "repository": "https://github.com/nagix/gtfs-box",
+      "attribution": "nagix/gtfs-box",
+      "version": "b7e08560d92ef8d0e75457e820f081181820759a",
+      "license": "MIT code; third-party data retain original terms",
+      "stage": "visual",
+      "role": "design reference",
+      "capability": "Studied scheduled-vs-live vehicles and feed identification; KL uses local schedules and hashed bus observations.",
+      "files": [
+        "public/data/observed-bus.json",
+        "src/map/city.js"
+      ],
+      "verifyCommand": "python scripts/ingest_reuse_check.py --repo nagix/gtfs-box"
+    },
+    {
+      "repository": "https://github.com/ownerofglory/transport-simulator",
+      "attribution": "ownerofglory/transport-simulator",
+      "version": "f5e39bb29fe352b7684b2191c5ced0d399ee7e36",
+      "license": "MIT code, external assets separately licensed",
+      "stage": "visual",
+      "role": "design reference",
+      "capability": "Studied browser route following over GTFS scenery, applied to the KL feeder-to-rail itinerary.",
+      "files": [
+        "src/map/city.js",
+        "scripts/capture.mjs"
+      ],
+      "verifyCommand": "python scripts/ingest_reuse_check.py --repo ownerofglory/transport-simulator"
+    },
+    {
+      "repository": "https://github.com/alen-smajic/3D-Public-Transport-Simulator",
+      "attribution": "alen-smajic/3D-Public-Transport-Simulator",
+      "version": "9f636da2c7370fd90d70bd68cabe48d8e45020d4",
+      "license": "MIT",
+      "stage": "visual",
+      "role": "design reference",
+      "capability": "Reviewed Unity OSM procedural scene approach. KL uses a shared MapLibre/Three camera and actual tiled Overture footprints.",
+      "files": [
+        "src/map/style.js",
+        "public/city/buildings.pmtiles"
+      ],
+      "verifyCommand": "python scripts/ingest_reuse_check.py --repo alen-smajic/3D-Public-Transport-Simulator"
+    },
+    {
+      "repository": "https://github.com/snakemake/snakemake",
+      "attribution": "snakemake/snakemake",
+      "version": "9.13.1 diagnostics; 9.27.2 source DAG",
+      "license": "MIT",
+      "stage": "service",
+      "role": "offline build tool",
+      "capability": "Snakemake schedules the independent diagnostics plus source preparation using file dependencies.",
+      "files": [
+        "workflow/Snakefile",
+        "sources/Snakefile"
+      ],
+      "verifyCommand": "python scripts/ingest_reuse_check.py --repo snakemake/snakemake"
+    },
+    {
+      "repository": "https://github.com/fastapi/fastapi",
+      "attribution": "fastapi/fastapi",
+      "version": "0.115.14",
+      "license": "MIT",
+      "stage": "service",
+      "role": "runtime dependency",
+      "capability": "Serves local scenario, import, result, native job and observation endpoints; UI tracks run-scoped outputs.",
+      "files": [
+        "server/app.py",
+        "tests/test_service.py"
+      ],
+      "verifyCommand": "python scripts/ingest_reuse_check.py --repo fastapi/fastapi"
+    },
+    {
+      "repository": "https://github.com/pydantic/pydantic",
+      "attribution": "pydantic/pydantic",
+      "version": "2.14.4",
+      "license": "MIT",
+      "stage": "service",
+      "role": "runtime dependency",
+      "capability": "Validates edit request types and scenario parameters before mutation/job execution.",
+      "files": [
+        "server/app.py"
+      ],
+      "verifyCommand": "python scripts/ingest_reuse_check.py --repo pydantic/pydantic"
+    },
+    {
+      "repository": "https://github.com/optuna/optuna",
+      "attribution": "optuna/optuna",
+      "version": "5.1.0",
+      "license": "MIT",
+      "stage": "qa",
+      "role": "calibration tool",
+      "capability": "32 seeded training-only gate-station popularity trials. Independent held-out station pairs scored in gate units.",
+      "files": [
+        "engines/validation.py",
+        "public/diagnostics/validation.json"
+      ],
+      "verifyCommand": "python scripts/ingest_reuse_check.py --repo optuna/optuna"
+    },
+    {
+      "repository": "https://github.com/SALib/SALib",
+      "attribution": "SALib/SALib",
+      "version": "1.6.0",
+      "license": "MIT",
+      "stage": "qa",
+      "role": "sensitivity tool",
+      "capability": "Separate Morris screening of regional response to explicitly bounded input parameters.",
+      "files": [
+        "engines/validation.py",
+        "public/diagnostics/validation.json"
+      ],
+      "verifyCommand": "python scripts/ingest_reuse_check.py --repo SALib/SALib"
+    },
+    {
+      "repository": "https://github.com/pytest-dev/pytest",
+      "attribution": "pytest-dev/pytest",
+      "version": "8.4.1",
+      "license": "MIT",
+      "stage": "qa",
+      "role": "test dependency",
+      "capability": "Service and model tests plus export, data integrity and job validation.",
+      "files": [
+        "tests/test_service.py",
+        "tests/model_regression.py",
+        "tests/data_contracts.py"
+      ],
+      "verifyCommand": "python scripts/ingest_reuse_check.py --repo pytest-dev/pytest"
+    },
+    {
+      "repository": "https://github.com/microsoft/playwright",
+      "attribution": "microsoft/playwright",
+      "version": "1.61.0",
+      "license": "Apache-2.0",
+      "stage": "qa",
+      "role": "browser validation tool",
+      "capability": "Real browser captures, action traces, camera and run IDs; cold/steady frame diagnostics.",
+      "files": [
+        "scripts/capture.mjs",
+        "scripts/benchmark.mjs",
+        "evidence/shot-list.md"
+      ],
+      "verifyCommand": "python scripts/ingest_reuse_check.py --repo microsoft/playwright"
+    }
+  ]
+}

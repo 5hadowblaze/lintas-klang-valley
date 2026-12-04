@@ -1,0 +1,63 @@
+{
+  "speed": 60,
+  "run": "KV-E7D3D3B101A1",
+  "errors": [],
+  "results": [
+    {
+      "mode": "transit",
+      "ticks": 647,
+      "states": {
+        "walk / access": 52,
+        "walk / waiting": 235,
+        "bus / passenger": 29,
+        "walk / station transfer": 19,
+        "rail / passenger": 183,
+        "rail / station dwell": 20,
+        "walk / egress": 109
+      },
+      "out": [],
+      "tagClipped": [],
+      "maxLag": 34.973873441115494,
+      "minY": 340.62367197099604,
+      "wallSeconds": 53.898400000005964
+    },
+    {
+      "mode": "cycle",
+      "ticks": 117,
+      "states": {
+        "cycle / traveller": 117
+      },
+      "out": [],
+      "tagClipped": [],
+      "maxLag": 9.086472206349539e-8,
+      "minY": 375.4999999458188,
+      "wallSeconds": 9.72219999999553
+    },
+    {
+      "mode": "motorcycle",
+      "ticks": 133,
+      "states": {
+        "motorcycle / rider": 133
+      },
+      "out": [],
+      "tagClipped": [],
+      "maxLag": 5.418121418188093e-8,
+      "minY": 375.4999999729094,
+      "wallSeconds": 11.013800000004471
+    },
+    {
+      "mode": "taxi",
+      "ticks": 432,
+      "states": {
+        "taxi / empty approach": 67,
+        "taxi / occupied": 327,
+        "taxi / empty reposition": 38
+      },
+      "out": [],
+      "tagClipped": [],
+      "maxLag": 4.543229747887337e-8,
+      "minY": 375.4999999661367,
+      "wallSeconds": 35.92380000000447
+    }
+  ]
+}

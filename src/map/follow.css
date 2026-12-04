@@ -1,0 +1,6 @@
+.lintas-follow-marker{pointer-events:none;width:40px;height:40px;z-index:3}
+.lintas-follow-marker::before{content:"";position:absolute;inset:1px;border-radius:50%;border:1.5px solid #fffdf5;outline:1.5px solid #16584f;box-shadow:0 1px 5px #153b3e38}
+.lintas-follow-marker[data-mode="rail"]::before{border-style:dashed}
+.lintas-follow-tag{position:absolute;bottom:47px;left:50%;transform:translateX(-50%);white-space:nowrap;background:#193e3b;color:#fffdf7;border:1px solid #fffdf6;border-radius:5px;padding:5px 9px 6px;text-align:center;font:600 12px/1.22 "DM Sans",system-ui,sans-serif;box-shadow:0 2px 8px #1a332b33}
+.lintas-follow-tag small{display:block;margin-top:2px;font-size:10px;font-weight:450;color:#d8e8e1}
+.lintas-follow-tag::after{content:"";position:absolute;bottom:-4px;left:calc(50% - 3px);width:6px;height:6px;transform:rotate(45deg);background:#193e3b;border-right:1px solid #fffdf6;border-bottom:1px solid #fffdf6}
