@@ -1,3 +1,4 @@
+import { peopleInspector } from './people-view.js';
 import { pagesEdition } from './ui.js';
 import {
   icon,
@@ -266,5 +267,5 @@ function evidence(s) {
 export function panel(s) {
   if (s.nav === 'scenarios') return scenario(s);
   if (s.nav === 'evidence') return evidence(s);
-  return `${title(s, 'Klang Valley', 'Multimodal transport simulation')}<div class="panel-tabs">${tab('overview', 'Overview', s, 'chart-no-axes-column')}${tab('journeys', 'Journeys', s, 'route')}</div><div class="content">${s.tab === 'journeys' ? journeys(s) : overview(s)}</div>`;
+  return `${s.tab === 'people' ? title(s, 'People through the day', s.peopleMode === 'presence' && s.active?.scenario.year > 2025 ? s.active.scenario.year+' scenario · representative weekday' : 'Wednesday 15 October 2025') : title(s, 'Klang Valley', 'Multimodal transport simulation')}<div class="panel-tabs">${tab('people', 'People', s, 'users-round')}${tab('overview', 'Overview', s, 'chart-no-axes-column')}${tab('journeys', 'Journeys', s, 'route')}</div><div class="content">${s.tab === 'people' ? peopleInspector() : s.tab === 'journeys' ? journeys(s) : overview(s)}</div>`;
 }

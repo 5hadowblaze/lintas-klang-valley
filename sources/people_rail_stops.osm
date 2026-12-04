@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osm version="0.6" generator="osmium/1.19.1">
+  <bounds minlat="0.830813" minlon="99.25611" maxlat="7.736849" maxlon="119.668278"/>
+  <node id="6762842359" version="4" timestamp="2023-06-04T03:41:46Z" lat="3.0845354" lon="101.6219044">
+    <tag k="name" v="Seri Setia"/>
+    <tag k="name:en" v="Seri Setia"/>
+    <tag k="name:ms" v="Seri Setia"/>
+    <tag k="name:zh" v="斯里斯迪亚"/>
+    <tag k="name:zh-Hans" v="斯里斯迪亚"/>
+    <tag k="name:zh-Hant" v="斯里斯迪亞"/>
+    <tag k="public_transport" v="stop_position"/>
+    <tag k="railway" v="stop"/>
+    <tag k="train" v="yes"/>
+    <tag k="wikidata" v="Q12709671"/>
+    <tag k="wikipedia" v="en:Seri Setia Komuter station"/>
+  </node>
+  <node id="6762860758" version="5" timestamp="2023-10-19T03:49:01Z" lat="3.083194" lon="101.6114416">
+    <tag k="name" v="Setia Jaya"/>
+    <tag k="name:en" v="Setia Jaya"/>
+    <tag k="name:ms" v="Setia Jaya"/>
+    <tag k="name:zh" v="斯迪亚再也"/>
+    <tag k="name:zh-Hans" v="斯迪亚再也"/>
+    <tag k="name:zh-Hant" v="斯迪亞再也"/>
+    <tag k="public_transport" v="stop_position"/>
+    <tag k="railway" v="stop"/>
+    <tag k="train" v="yes"/>
+    <tag k="wikidata" v="Q6131802"/>
+    <tag k="wikipedia" v="en:Setia Jaya station"/>
+  </node>
+  <node id="7132901480" version="4" timestamp="2023-06-04T03:41:46Z" lat="3.0844964" lon="101.6219071">
+    <tag k="name" v="Seri Setia"/>
+    <tag k="name:en" v="Seri Setia"/>
+    <tag k="name:ms" v="Seri Setia"/>
+    <tag k="name:zh" v="斯里斯迪亚"/>
+    <tag k="name:zh-Hans" v="斯里斯迪亚"/>
+    <tag k="name:zh-Hant" v="斯里斯迪亞"/>
+    <tag k="public_transport" v="stop_position"/>
+    <tag k="railway" v="stop"/>
+    <tag k="train" v="yes"/>
+    <tag k="wikidata" v="Q12709671"/>
+    <tag k="wikipedia" v="en:Seri Setia Komuter station"/>
+  </node>
+  <node id="9901332523" version="4" timestamp="2023-10-19T03:49:01Z" lat="3.0831586" lon="101.611449">
+    <tag k="name" v="Setia Jaya"/>
+    <tag k="name:en" v="Setia Jaya"/>
+    <tag k="name:ms" v="Setia Jaya"/>
+    <tag k="name:zh" v="斯迪亚再也"/>
+    <tag k="name:zh-Hans" v="斯迪亚再也"/>
+    <tag k="name:zh-Hant" v="斯迪亞再也"/>
+    <tag k="public_transport" v="stop_position"/>
+    <tag k="railway" v="stop"/>
+    <tag k="train" v="yes"/>
+    <tag k="wikidata" v="Q6131802"/>
+    <tag k="wikipedia" v="en:Setia Jaya station"/>
+  </node>
+  <relation id="9985649" version="3" timestamp="2022-11-26T08:58:56Z">
+    <member type="way" ref="32757999" role=""/>
+    <member type="node" ref="6762860758" role="stop"/>
+    <member type="node" ref="9901332523" role="stop"/>
+    <member type="way" ref="263195358" role="platform"/>
+    <member type="way" ref="263195356" role="platform"/>
+    <tag k="name" v="Setia Jaya"/>
+    <tag k="public_transport" v="stop_area"/>
+    <tag k="type" v="public_transport"/>
+  </relation>
+  <relation id="9985650" version="3" timestamp="2022-07-21T08:07:12Z">
+    <member type="way" ref="763337555" role="platform"/>
+    <member type="way" ref="763337554" role="platform"/>
+    <member type="node" ref="6762842359" role="stop"/>
+    <member type="node" ref="7132901480" role="stop"/>
+    <member type="node" ref="7138216884" role="entrance"/>
+    <member type="way" ref="32757909" role="landuse"/>
+    <member type="way" ref="764080119" role="building"/>
+    <tag k="name" v="Seri Setia"/>
+    <tag k="public_transport" v="stop_area"/>
+    <tag k="type" v="public_transport"/>
+  </relation>
+</osm>

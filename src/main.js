@@ -4,6 +4,8 @@ import booleanValid from '@turf/boolean-valid';
 import lengthKm from '@turf/length';
 import areaM2 from '@turf/area';
 import './style.css';
+import './people.css';
+import { explainPeople, updatePeopleInspector, peopleLegend } from './people-view.js';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import { createCity } from './map/city.js';
 import { shell } from './shell.js';
@@ -36,14 +38,25 @@ const saved = () => {
     return [];
   }
 };
+const query = new URLSearchParams(location.search);
+const requestedView = query.get('view');
+const initialHour = query.has('hour') ? Number(query.get('hour')) : 8;
+const initialMinute = Number.isInteger(initialHour) && initialHour >= 0 && initialHour < 24 ? 60*initialHour : 480;
+const initialPeopleMode = requestedView === 'transport' ? null :
+  ['komuter','rapid'].includes(requestedView) ? requestedView : 'presence';
 const s = {
   nav: 'explore',
-  tab: 'overview',
-  minute: 480,
-  period: 'am',
+  tab: initialPeopleMode ? 'people' : 'overview',
+  peopleMode: initialPeopleMode,
+  lastPeopleMode: initialPeopleMode || 'presence',
+  peopleId: initialPeopleMode ? query.get('place') || null : null,
+  peoplePicked: false,
+  peopleSide: 'main',
+  minute: initialMinute,
+  period: periodOf(initialMinute),
   reportPeriod: 'daily',
-  playing: !matchMedia('(prefers-reduced-motion: reduce)').matches,
-  speed: 10,
+  playing: !query.has('hour') && initialPeopleMode !== 'rapid' && !matchMedia('(prefers-reduced-motion: reduce)').matches,
+  speed: initialPeopleMode ? 900 : 10,
   roadChoice: 'matsim',
   compare: false,
   observed: false,
@@ -175,7 +188,16 @@ function render() {
         : '') +
       '</select></label>';
   if ($('#road-engine')) $('#road-engine').value = roadEngine();
+  $('#people-mode').value = s.peopleMode || '';
+  if (s.peopleMode) {
+    $('#map-legend').innerHTML = peopleLegend(s.peopleMode);
+    document.body.dataset.people = s.peopleMode;
+  } else delete document.body.dataset.people;
   updateClock(true);
+}
+function peoplePanel() {
+  const city = s.compare && s.peopleSide === 'other' ? s.other : s.city;
+  updatePeopleInspector(city, s);
 }
 function updateClock(force = false) {
   const m = Math.floor(s.minute);
@@ -186,21 +208,29 @@ function updateClock(force = false) {
   const historic = historyMode(),
     slider = $('#scrub');
   slider.min = historic ? 480 : 0;
-  slider.max = historic ? 484.9833 : 1799;
+  const limit = s.peopleMode ? 1439 : 1799;
+  slider.max = historic ? 484.9833 : limit;
+  slider.disabled = s.peopleMode === 'rapid';
+  $('#speed').disabled = s.peopleMode === 'rapid';
+  $('#play').disabled = s.peopleMode === 'rapid';
   slider.step = historic ? 1 / 60 : 1;
   slider.value = s.minute;
   slider.style.setProperty(
     '--fill',
-    (historic ? (100 * (s.minute - 480)) / 5 : (100 * m) / 1799) + '%',
+    (historic ? (100 * (s.minute - 480)) / 5 : (100 * m) / limit) + '%',
   );
   $('.ticks').innerHTML = (
     historic
       ? ['08:00', '08:01', '08:02', '08:03', '08:05']
-      : ['00:00', '06:00', '12:00', '18:00', '24:00', '30:00']
+      : s.peopleMode ? ['00:00', '06:00', '12:00', '18:00', '24:00'] : ['00:00', '06:00', '12:00', '18:00', '24:00', '30:00']
   )
     .map((t) => '<span>' + t + '</span>')
     .join('');
-  $('#period-label').textContent = periods[periodOf(m)];
+  $('#period-label').textContent = s.peopleMode === 'rapid' ? 'Full-day station totals' : periods[periodOf(m)];
+  if (s.peopleMode && (force || s.peopleMinute !== Math.floor(m/5))) {
+    s.peopleMinute = Math.floor(m/5);
+    peoplePanel();
+  }
   $('#play').innerHTML = icon(s.playing ? 'pause' : 'play', 20);
   $('#play').setAttribute(
     'aria-label',
@@ -241,7 +271,7 @@ function bindRun(city, r) {
 function setTime(value) {
   s.minute = historyMode()
     ? Math.max(480, Math.min(484 + 59 / 60, Number(value)))
-    : (Number(value) + 1800) % 1800;
+    : s.peopleMode ? (Number(value) + 1440) % 1440 : (Number(value) + 1800) % 1800;
   if (historyMode()) observations.historical(s.minute);
   const p = periodOf(s.minute);
   if (s.period !== p) {
@@ -256,7 +286,7 @@ function setTime(value) {
 }
 let lastTick;
 function tick(t) {
-  if (lastTick && s.playing && (!s.observed || historyMode()))
+  if (lastTick && s.playing && (!s.peopleMode || s.city?.peopleStatus?.().ready) && (!s.observed || historyMode()))
     setTime(s.minute + (Math.min(t - lastTick, 250) * s.speed) / 60000);
   if (historyMode() && s.minute >= 484 + 59 / 60 && s.playing) {
     s.playing = false;
@@ -265,9 +295,45 @@ function tick(t) {
   lastTick = t;
   requestAnimationFrame(tick);
 }
+function setPeopleMode(mode) {
+  if (s.peopleMode === mode) return;
+  const previous = s.peopleMode;
+  s.peopleMode = mode;
+  s.peopleId = null;
+  s.peoplePicked = false;
+  s.peopleSide = 'main';
+  $('#people-quick').hidden = true;
+  if (previous === 'rapid') s.playing = s.resumePeoplePlayback ?? !matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (mode === 'rapid') { s.resumePeoplePlayback = s.playing; s.playing = false; }
+  if (mode) {
+    s.lastPeopleMode = mode;
+    if (!previous) { s.networkSpeed = s.speed; s.speed = s.peopleSpeed || 900; }
+    if (s.observed) { s.observed = false; s.city?.setObserved(false); }
+    s.city?.follow(null);
+    selectedVersion++;
+    s.selected = null;
+    $('#selection').hidden = true;
+  } else if (previous) { s.peopleSpeed = s.speed; s.speed = s.networkSpeed || 10; }
+  s.city?.setPeopleMode(mode);
+  s.other?.setPeopleMode(mode);
+  if (mode && s.minute >= 1440) setTime(s.minute % 1440);
+}
+function selectPeople(id, side = 'main', picked = true) {
+  s.peopleSide = side;
+  s.peopleId = id;
+  s.peoplePicked = picked;
+  s.city?.setPeopleSelection(id);
+  s.other?.setPeopleSelection(id);
+  selectedVersion++;
+  s.selected = null;
+  $('#selection').hidden = true;
+  $('#people-quick').hidden = !picked;
+  peoplePanel();
+}
 function nav(n, tab) {
   s.nav = n;
   if (tab) s.tab = tab;
+  setPeopleMode(n === 'explore' && s.tab === 'people' ? s.lastPeopleMode : null);
   document.body.classList.add('panel-open');
   render();
   $('#panel-body').scrollTop = 0;
@@ -295,7 +361,9 @@ function camera(source, c) {
 }
 async function initCity(target, which) {
   const city = await createCity(target, {
-    onPick: (p) => selection({ ...p, mapSide: which }),
+    onPick: (p) => { $('#people-quick').hidden = true; selection({ ...p, mapSide: which }); },
+    onPeoplePick: (p) => selectPeople(p.id, which),
+    onPeopleUpdate: () => { if (s.peopleMode) peoplePanel(); },
     onCamera: (c) => camera(which, c),
     onDrawError: (msg) => notify(msg),
     onDraw: (g) => {
@@ -320,10 +388,13 @@ async function initCity(target, which) {
     },
   });
   Object.entries(s.layers).forEach(([k, v]) => city.setLayer(k, v));
+  city.setPeopleMode(s.peopleMode);
+  if (s.peopleId) city.setPeopleSelection(s.peopleId);
   city.setTime(s.minute);
   return city;
 }
 function navigatePlace(p) {
+  $('#people-quick').hidden = true;
   $('#matches').hidden = true;
   $('#place-search').value = '';
   document.body.classList.remove('panel-open');
@@ -555,6 +626,7 @@ async function selection(p) {
 async function compare(force) {
   if (force === false || s.compare) {
     s.compare = false;
+    s.peopleSide = 'main';
     $('#map-other').hidden = true;
     $('#compare-labels').hidden = true;
     s.other?.destroy();
@@ -711,6 +783,16 @@ function changeView() {
   $('.camera-view').textContent = s.view3d ? '3D' : '2D';
 }
 const actions = {
+  'people-details': () => nav('explore', 'people'),
+  'people-locate': () => {
+    const city = s.compare && s.peopleSide === 'other' ? s.other : s.city;
+    const detail = city?.peopleDetail?.(s.peopleId || undefined) || city?.peopleDetail?.();
+    if (!detail || !Number.isFinite(detail.lon) || !Number.isFinite(detail.lat)) return;
+    selectPeople(detail.id,s.peopleSide);
+    document.body.classList.remove('panel-open');
+    city.flyTo([detail.lon,detail.lat],detail.kind === 'authority' ? 11.4 : 14.1);
+  },
+  'people-sources': explainPeople,
   'go-scenarios': () => nav('scenarios'),
   'toggle-compare': () => compare(),
   'close-dialog': () => $('#dialog').close(),
@@ -729,6 +811,7 @@ const actions = {
   'zoom-out': () => s.city?.zoomBy(-1),
   orbit: () => s.city?.orbit(),
   reset: () => {
+    if (s.peopleMode) selectPeople(null,'main',false);
     s.city?.follow(null);
     s.city?.reset();
     $('#selection').hidden = true;
@@ -745,7 +828,7 @@ const actions = {
     updateClock(true);
   },
   speed: () => {
-    const speeds = [1, 10, 60, 240];
+    const speeds = s.peopleMode ? [60, 240, 900, 1800] : [1, 10, 60, 240];
     s.speed = speeds[(speeds.indexOf(s.speed) + 1) % speeds.length];
     updateClock(true);
   },
@@ -954,6 +1037,12 @@ document.addEventListener(
     if (!ev.target.closest('#layer-pop,[data-action="toggle-layers"]'))
       $('#layer-pop').hidden = true;
     if (!b) return;
+    if (b.dataset.peopleHour != null) {
+      s.playing = false;
+      setTime(Number(b.dataset.peopleHour) * 60);
+      updateClock(true);
+      return;
+    }
     if (b.dataset.leg != null) {
       const leg = s.journey.legs[Number(b.dataset.leg)];
       setTime(leg.startMinute + 0.001);
@@ -999,6 +1088,10 @@ document.addEventListener(
     else if (b.dataset.clock) {
       const which = b.dataset.clock;
       if (which === 'history') await observations.openArchive();
+      if (['observed','history','refresh'].includes(which) && s.peopleMode) {
+        setPeopleMode(null);
+        s.tab = 'overview';
+      }
       const refreshing = which === 'refresh' && s.observed === 'current';
       $('#dialog').close();
       if (s.compare) await compare(false);
@@ -1039,6 +1132,18 @@ document.addEventListener(
   'change',
   guard(async (ev) => {
     const t = ev.target;
+    if (t.id === 'people-mode') {
+      const mode = t.value || null;
+      s.nav = 'explore';
+      s.tab = mode ? 'people' : 'overview';
+      setPeopleMode(mode);
+      render();
+      return;
+    }
+    if (t.id === 'people-focus') {
+      selectPeople(t.value, s.compare ? s.peopleSide : 'main', false);
+      return;
+    }
     if (t.id === 'road-engine') {
       s.roadChoice = t.value;
       bindRun(s.city, s.compare ? reference() : s.active);
@@ -1195,6 +1300,11 @@ Object.defineProperty(window, 'lintasDiagnostics', {
   value: (options = {}) => ({
     runId: s.active?.runId,
     scenarioId: s.scenario?.runId,
+    people: s.city?.peopleStatus?.(),
+    ...(options.people ? (() => {
+      const detail = s.city?.peopleDetail?.(s.peopleId || undefined) || s.city?.peopleDetail?.();
+      return {peopleDetail:detail,peopleScreen:detail && s.city.project([detail.lon,detail.lat])};
+    })() : {}),
     camera: s.city?.getCamera(),
     otherCamera: s.other?.getCamera(),
     minute: s.minute,

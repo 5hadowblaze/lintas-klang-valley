@@ -11,6 +11,7 @@ import {sharedScene} from './scene.js';
 import {stopReplay,stopReplayActor} from './stop-replay.js';
 import {matchedKomuter} from './komuter.js';
 import {railIndex} from './structures.js';
+import {createPeopleLayer} from './people-layer.js';
 import {dynamicWindows} from './windows.js';
 import {compileQSim,qsimPosition} from './qsim.js';
 import {mergeObservations,observationActors,observationMatcher} from './observations.js';
@@ -381,6 +382,7 @@ export async function createCity(container,events={}){
   await loaded;ready=true;
   const sceneLayer=sharedScene(vehicleObjects,()=>vis,()=>structureData);
   map.addLayer(sceneLayer,'region-labels');
+  const people=createPeopleLayer(map,events);
 
   map.on('move',()=>{
     prevBounds=null;
@@ -394,6 +396,7 @@ export async function createCity(container,events={}){
     const coords=e.lngLat.toArray();
     if(drawing){if(!drawingPending){vertices.push(coords);drawRevision++;drawPreview();}return;}
     const xy=e.point;
+    if(people.pick(xy,true))return;
     let matched=null,dist=13;
     for(const a of actors){const p=map.project(a.coordinates),d=Math.hypot(p.x-xy.x,p.y-xy.y);if(d<dist){matched=a;dist=d;}}
     if(matched){
@@ -415,6 +418,7 @@ export async function createCity(container,events={}){
   });
   map.on('mousemove',e=>{
     if(drawing)return;
+    if(people.pick(e.point,false)){map.getCanvas().style.cursor='pointer';return;}
     const hits=map.queryRenderedFeatures(e.point,{layers:['network-stops','roads-model','rail-routes','zone-hit']});
     map.getCanvas().style.cursor=hits.length?'pointer':'';
   });
@@ -432,9 +436,9 @@ export async function createCity(container,events={}){
       schedules=prepareSchedules({...patterns,...ktm.services},shaped,stops);for(const j of run?.examples||[])attachTimings(j,schedules);updateActors(true);
     });
   const api={
-    setTime(value){if(Number.isFinite(value)){const jumped=Math.abs(value-minute)>.5;minute=value;updateActors(jumped);}},
+    setTime(value){if(Number.isFinite(value)){const jumped=Math.abs(value-minute)>.5;minute=value;people.setTime(value);updateActors(jumped);}},
     setRun(next,p='am'){
-      run=next;period=p;for(const j of run?.examples||[])attachTimings(j,schedules);windows.invalidate();tileWindow=null;windowActors=null;
+      run=next;period=p;people.setRun(next);for(const j of run?.examples||[])attachTimings(j,schedules);windows.invalidate();tileWindow=null;windowActors=null;
       weakSegments=new Set();
       for(const l of run?.links||[])if(/schematic/i.test(l.geometrySource||''))for(let i=1;i<l.coordinates.length;i++)weakSegments.add(pairKey(l.coordinates[i-1],l.coordinates[i]));
       const product=run?.engineProducts?.matsim;
@@ -446,6 +450,11 @@ export async function createCity(container,events={}){
       if(!drawing)choose('drawing',fc((run?.scenario?.edits||[]).filter(e=>e.geometry).map(e=>({type:'Feature',properties:{edit:e.type},geometry:e.geometry}))));
       compareTraffic();paintOverlays();updateActors(true);
     },
+    setPeopleMode(mode){if(mode)stopFollowing();people.setMode(mode);},
+    setPeopleSelection(id){return people.setSelection(id);},
+    peopleDetail(id){return people.detail(id);},
+    peopleOptions(){return people.options();},
+    peopleStatus(options){return people.status(options);},
     setReference(baseline){reference=baseline;compareTraffic();},
     setObserved(value){observed=!!value;stopFollowing();compareTraffic();paintOverlays();updateActors(true);},
     setObservations(snapshots,options={}){if(options.replace)observationCache.clear();lastSnapshots=snapshots;mergeObservations(observationCache,snapshots,Date.now()/1000,matchGPS);if(observed)updateActors(true);},
@@ -562,11 +571,11 @@ export async function createCity(container,events={}){
     stats(){
       const el=map.getContainer(),actor=trackedForStats,p=actor?map.project(actor.coordinates):null;
       const centerPixel=map.project(map.getCenter()),offset=marker?.getOffset(),screen=p?[p.x+(offset?.x||0),p.y+(offset?.y||0)]:null;
-      return {followed:actor?{id:actor.id,mode:actor.mode,phase:actor.state||actor.role,coordinates:actor.coordinates,
+      return {people:people.status(),followed:actor?{id:actor.id,mode:actor.mode,phase:actor.state||actor.role,coordinates:actor.coordinates,
         screen,projectedCenter:[centerPixel.x,centerPixel.y],viewport:[el.clientWidth,el.clientHeight],
         safeFrame:screen[0]>=32&&screen[0]<=el.clientWidth-32&&screen[1]>=74&&screen[1]<=el.clientHeight-32,
         source:actor.sourceType||actor.source,structure:actor.structure||null}:null,elevationLock:altitude.locked?{driver:altitude.driver,target:altitude.target}:null,centerElevation:map.getCenterElevation(),groundAtCenter:map.queryTerrainElevation(map.getCenter()),lastRenderMs,totalRenderedFrames,glbAssets:{...sceneLayer.assets},windowStatus:windows.state(),dynamicTileCount:tileWindow?.tiles||0,comparisonReference:reference?.runId||null,loadedTiles:Object.values(map.style.sourceCaches||{}).reduce((n,s)=>n+Object.keys(s._tiles||{}).length,0),qsimTraces:nativeVehicles.length,activeActors:actors.length,displayedVehicles:(observed||map.getZoom()>=10.8)?actors.length:0,observedVehicles:observed?actors.length:0,hasBuildings:!!buildingManifest,scheduledPatterns:schedules.length,renderSources:['MapLibre','Three.js','deck.gl']};},
-    destroy(){destroyed=true;endCameraTween();windows.destroy();markFollow(null);ro.disconnect();map.remove();},
+    destroy(){destroyed=true;people.destroy();endCameraTween();windows.destroy();markFollow(null);ro.disconnect();map.remove();},
     ready:feed
   };
   return api;

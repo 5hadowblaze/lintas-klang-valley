@@ -4,6 +4,12 @@
 
 Lintas models regional transport and housing in the Klang Valley. The map covers Greater Kuala Lumpur’s ten core authorities plus Kuala Langat. It opens on Wednesday 15 October 2025 at 08:00 Malaysia time. The regional model has eleven travel analysis zones. Streets, mapped facilities, buildings, stations and vehicle paths have finer geometry than the demand estimates.
 
+## People through the day
+
+[Play the population map](https://5hadowblaze.github.io/lintas-klang-valley/?view=people) · [Watch the 17-second day replay](https://5hadowblaze.github.io/lintas-klang-valley/review/people-day.mp4). Move the clock or tap an hour in the chart. Each circle grows with the number of regional residents estimated to be present. Compare its outline at midnight with its size now. Tap an area to see where journeys are coming from and going to. Zoom from local authorities to neighbourhood cells. The finest cells are approximately one kilometre across.
+
+Use the map-view menu to switch to recorded rail travel on **15 October 2025**. The [08:00 KTM Komuter view at Rawang](https://5hadowblaze.github.io/lintas-klang-valley/?view=komuter&place=ktmb%3A17800&hour=8) shows station pairs by ticket transaction hour. The [Rapid Rail view at KLCC](https://5hadowblaze.github.io/lintas-klang-valley/?view=rapid&place=rkl%3AKJ10) shows full-day gate pairs. The people map covers all modelled resident travel modes. Housing, activity locations and trip timing determine where the model places people during the day. [Model and validation](model/PEOPLE.md) · [KTMB source](https://data.gov.my/data-catalogue/ridership_od_komuter) · [Prasarana source](https://data.gov.my/data-catalogue/ridership_od_rapidrail_daily)
+
 ## Web edition
 
 The public simulator runs on GitHub Pages. Search for KLCC to explore the 3D map, or tap **Compare** to see the baseline beside a doubled Kajang feeder service. On a narrow screen, **Inspector** opens the analysis panel. The initial studies load from prepared files. The first custom run downloads a Python runtime and model inputs, then calculates on your device. Imported CSV and Parquet evidence stays in that browser.

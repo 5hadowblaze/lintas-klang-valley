@@ -1,3 +1,4 @@
+import { peopleSelector } from './people-view.js';
 import { sitePath } from './paths.js';
 import { icon, button, iconButton } from './ui.js';
 export const shell = `
@@ -12,6 +13,8 @@ export const shell = `
  <div class="map-box">
   <div id="maps"><div id="map-main" class="map-pane" aria-label="Klang Valley map"></div><div id="map-other" class="map-pane" aria-label="Scenario comparison map" hidden></div></div>
   <div class="map-tools"><div class="search-wrap"><label class="search">${icon('search', 17)}<input id="place-search" type="search" placeholder="Find a place or station" aria-label="Find a place or station" autocomplete="off"><kbd>/</kbd></label><div id="matches" hidden></div></div><div class="map-mode">${button('toggle-layers', 'layers', 'Layers', 'class="map-button"')}${button('toggle-compare', 'columns-2', 'Compare', 'class="map-button"')}</div></div>
+  <div class="people-control">${peopleSelector()}</div>
+  <button type="button" id="people-quick" data-action="people-details" hidden><span><b></b><small></small></span>${icon('chevron-right',16)}</button>
   <div id="layer-pop" hidden></div><div id="compare-labels" hidden><b>Baseline</b><b>Scenario</b></div>
   <div id="map-message" role="status"></div><div id="drawing-bar" hidden>Click the map to add vertices. ${button('finish-draw', 'check', 'Finish')}${iconButton('cancel-draw', 'x', 'Cancel drawing')}</div>
   <div class="camera-tools"><div class="camera-strip">${iconButton('zoom-in', 'plus', 'Zoom in')}${iconButton('zoom-out', 'minus', 'Zoom out')}<span></span>${iconButton('reset', 'scan', 'Fit region')}${iconButton('orbit', 'rotate-cw', 'Orbit map')}</div><button class="camera-view" data-action="view" title="Toggle overhead and pitched view">3D</button></div>
