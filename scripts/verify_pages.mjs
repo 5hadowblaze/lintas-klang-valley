@@ -21,6 +21,10 @@ const action = key => page.locator('button[data-action="' + key + '"]:visible').
 try {
   await page.goto(url, {waitUntil:'domcontentloaded',timeout:120000});
   await page.waitForFunction(() => document.body.dataset.ready === 'true', null, {timeout:120000});
+  await page.waitForFunction(() => {
+    const map = window.lintasDiagnostics().map;
+    return map?.scheduledPatterns > 0 && map.hasBuildings;
+  }, null, {timeout:90000});
   const base = await state();
   assert.equal(base.runId, 'KV-AF1FEC4FC0A3');
   assert(base.map.scheduledPatterns > 0 && base.map.hasBuildings);
