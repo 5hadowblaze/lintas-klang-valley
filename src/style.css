@@ -1404,7 +1404,6 @@ body[data-workspace='scenarios'] .side-foot {
 
 @media (max-width: 760px) {
   body:not(.panel-open) #panel {
-    visibility: hidden;
-    pointer-events: none;
+    display: none;
   }
 }
