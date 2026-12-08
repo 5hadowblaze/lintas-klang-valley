@@ -15,9 +15,9 @@ const periods = ['am','pm','offpeak'];
 const shares = [.22,.24,.54];
 const forward = [.78,.5-.28*.22/.24,.5];
 
-function toy({homeToSite=70,local=0,mode='car',minutes=30}={}) {
+function toy({homeToSite=70,siteToHome=0,local=0,mode='car',minutes=30}={}) {
   const zones = [{id:'home',population:100},{id:'site',population:40}];
-  const matrix = [[local,homeToSite],[0,0]];
+  const matrix = [[local,homeToSite],[siteToHome,0]];
   const cells = zones.flatMap(z => [
     {id:z.id+'/west',zone:z.id,home:1,work:0,school:0,other:0},
     {id:z.id+'/east',zone:z.id,home:0,work:1,school:1,other:1},
@@ -89,6 +89,49 @@ test('same-authority tours move from residential cells to activity cells and clo
   close(m.at(-1440).cells[0],100);
 });
 
+test('resident lists retain each paired activity, clock home arrivals, and add across home cells',()=>{
+  const {run,geo}=toy({homeToSite:55,siteToHome:23,local:15,minutes:60});
+  run.zones[0].name='Home district';
+  run.zones[1].name='Site district';
+  geo.cells[0].home=.75;
+  geo.cells[1].home=.25;
+  const m=preparePresence(run,geo);
+  const total={outbound:{home:0,site:0},returning:{home:0,site:0}};
+  for(let h=0;h<24;h++){
+    const t=h*60, zone=m.detail('home',t), cell=m.detail('home/east',t);
+    const combined=m.detail(['home/east','home/west','home/west'],t);
+    const prior=m.at(t-60),current=m.at(t);
+    const other=m.detail('site',t),both=m.detail(['site','home/east'],t);
+    for(const kind of ['outbound','returning']){
+      const full=zone.residentFlows[kind];
+      assert.equal(full.length,2);
+      assert.deepEqual(full.map(r=>r.id).sort(),['home','site']);
+      assert.ok(full[0].count>=full[1].count);
+      for(const r of full){
+        assert.equal(r.name,run.zones.find(z=>z.id===r.id).name);
+        total[kind][r.id]+=r.count;
+        const countFrom=(d)=>d.residentFlows[kind].find(row=>row.id===r.id).count;
+        close(countFrom(cell),.25*r.count);
+        close(countFrom(combined),r.count);
+        close(countFrom(both),countFrom(other)+countFrom(cell));
+        // With a one-hour journey, each return reaches home in the next hour.
+        const expected=kind==='outbound'
+          ?current.flows.find(f=>f.origin==='home' && f.destination===r.id).outbound
+          :prior.flows.find(f=>f.origin===r.id && f.destination==='home').returns;
+        close(r.count,expected);
+      }
+    }
+    const departures=sum(zone.residentFlows.outbound.map(r=>r.count));
+    const arrivals=sum(zone.residentFlows.returning.map(r=>r.count));
+    close(m.detail('home',t+60).home-zone.home,arrivals-departures);
+    if(h===8)assert.ok(zone.arrivals>arrivals && zone.departures>departures);
+  }
+  for(const direction of Object.values(total)){
+    close(direction.home,15);
+    close(direction.site,55);
+  }
+});
+
 test('imported counts are bounded by available residents and empty travel uses no phantom people',()=>{
   const {run,geo}=toy({homeToSite:5000,minutes:70});
   const m=preparePresence(run,geo);
@@ -142,6 +185,13 @@ test('all 1,440 minutes conserve the native regional baseline and hourly directi
     for(const z of f.zones)assert.ok(z.home>=0 && z.home<=z.residentPopulation+1e-7);
     if(t%60)continue;
     const h=f.hour,p=(h>=7 && h<10)?0:(h>=16 && h<19)?1:2;
+    for(const area of f.zones){
+      const detail=m.detail(area.id,t);
+      assert.equal(detail.residentFlows.outbound.length,controls.length);
+      const departures=sum(detail.residentFlows.outbound.map(r=>r.count));
+      const arrivals=sum(detail.residentFlows.returning.map(r=>r.count));
+      close(m.detail(area.id,t+60).home-detail.home,arrivals-departures,1e-5);
+    }
     for(const flow of f.flows){
       const key=flow.origin+'|'+flow.destination;
       byPeriod[p].set(key,(byPeriod[p].get(key)||0)+flow.departures);

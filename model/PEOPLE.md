@@ -40,7 +40,11 @@ Each cell carries its authority, integer kilometre grid coordinates, area inside
 | `present` | Home + activity dwell + endpoint share of travel |
 | `arrivals`, `departures` | Person journeys arriving or leaving during the selected hour |
 | `topOrigins`, `topDestinations` | Ranked counterpart authorities for those hourly arrivals or departures, including movements within the same authority |
+| `residentFlows.outbound` | Residents of the selection who left home during the hour, grouped by the authority of their activity |
+| `residentFlows.returning` | Residents of the selection who arrived back home during the hour, grouped by the authority of the activity they left |
 | `flows` | Every directed authority pair in the selected hour, with outbound and return departures distinguished |
+
+Both resident lists use the same paired tours as the home stock. Each row carries the counterpart authority’s `id`, `name` and unrounded `count`. The lists include same-authority tours and zero counts. For a neighbourhood or cluster, each direction uses the selected share of the home authority’s residential population. A return enters the hour when the resident reaches home, including the scenario’s modelled travel time.
 
 The detail method accepts an authority, a cell, or a union of these IDs. For a neighbourhood, outbound departures and homeward arrivals follow the residential surface, while activity arrivals and homeward departures follow the purpose-specific opportunity surface. A neighbourhood's counterpart is known at authority resolution. Cell-to-cell travel is not observed. Fractional values preserve the model's weights and should be rounded for display.
 

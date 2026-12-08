@@ -133,7 +133,7 @@ function presenceDetail(data,row,minute,profile=true){
   return {id:row.id,name:cellName(row,index,data.stations),kind:row.kind,zoneId:row.zone,lon:row.lon,lat:row.lat,
     present:d.present,home:midnight,atHome:d.home,atActivity:d.visitors,enRoute:d.travelling,visitors:d.visitors,travelling:d.travelling,residentPopulation:d.residentPopulation,
     midnight,delta:d.present-midnight,arrivals:d.arrivals,departures:d.departures,
-    inbound:linksFromDetail(d.topOrigins,index),outbound:linksFromDetail(d.topDestinations,index),
+    inbound:linksFromDetail(d.topOrigins,index),outbound:linksFromDetail(d.topDestinations,index),residentFlows:d.residentFlows,
     profile:profile?data.profiles.get(row.id):[],sourceLabel:'Modelled people present',
     flowScope:row.kind==='authority'?'Current-hour authority movements':'Current-hour authority movements allocated to this '+row.size+' km area'};
 }
@@ -152,16 +152,16 @@ function railDetail(data,row,mode,minute){
     sourceLabel:(mode==='komuter'?'Observed Komuter transaction hour':'Observed Rapid Rail day')+' · '+data.date,
     flowScope:mode==='komuter'?'Matched station pairs in this published transaction hour':'Matched station pairs for the full published day'};
 }
-function curve(a,b,zoom,color,value,max,origin,destination){
+function curve(a,b,zoom,color,value,max,origin,destination,phase='station'){
   const lat=(a.lat+b.lat)/2,scale=Math.cos(lat*Math.PI/180),dx=(b.lon-a.lon)*scale,dy=b.lat-a.lat;
   const length=Math.hypot(dx,dy);if(length<.00005)return [];
   const cx=(a.lon+b.lon)/2-dy*.14/scale,cy=(a.lat+b.lat)/2+dx*.14;
   const at=t=>[(1-t)**2*a.lon+2*t*(1-t)*cx+t*t*b.lon,(1-t)**2*a.lat+2*t*(1-t)*cy+t*t*b.lat];
   const coordinates=Array.from({length:17},(_,i)=>at(i/16)),p=at(.64),q=at(.66);
   const ux=(q[0]-p[0])*scale,uy=q[1]-p[1],mag=Math.hypot(ux,uy)||1;
-  const size=Math.min(length*.08,360*scale/(512*2**zoom)*9);
+  const size=Math.min(length*(phase==='station'?.08:.23),360*scale/(512*2**zoom)*(phase==='station'?9:13));
   const vx=ux/mag*size,vy=uy/mag*size;
-  const props={color,width:1.1+3*Math.sqrt(value/Math.max(1,max)),value,origin,destination};
+  const props={color,width:1.1+3*Math.sqrt(value/Math.max(1,max)),value,origin,destination,phase};
   const triangle=[p,[p[0]-(vx+vy*.42)/scale,p[1]-vy+vx*.42],[p[0]-(vx-vy*.42)/scale,p[1]-vy-vx*.42],p];
   return [feature('LineString',coordinates,props),feature('Polygon',[triangle],props)];
 }
@@ -176,7 +176,7 @@ function install(map){
     paint:{'fill-color':['get','color'],'fill-opacity':['interpolate',['linear'],['zoom'],12.55,0,13.05,.12,16,.2],'fill-outline-color':'#526a62'}});
   map.addLayer({id:'people-connections',source:'people-links',type:'line',filter:['==',['geometry-type'],'LineString'],
     paint:{'line-color':['get','color'],'line-width':['get','width'],'line-opacity':.89}});
-  map.addLayer({id:'people-directions',source:'people-links',type:'fill',filter:['==',['geometry-type'],'Polygon'],
+  map.addLayer({id:'people-directions',source:'people-links',type:'fill',filter:['all',['==',['geometry-type'],'Polygon'],['==',['get','phase'],'station']],
     paint:{'fill-color':['get','color'],'fill-opacity':1}});
   for(const l of levels){
     const filter=['==',['get','level'],l.key];
@@ -188,6 +188,9 @@ function install(map){
       paint:{'circle-radius':['get','midRadius'],'circle-opacity':0,'circle-stroke-width':1,
         'circle-stroke-color':'#304c45','circle-stroke-opacity':faded(l,.83)}});
   }
+  map.addLayer({id:'people-resident-directions',source:'people-links',type:'fill',
+    filter:['all',['==',['geometry-type'],'Polygon'],['!=',['get','phase'],'station']],
+    paint:{'fill-color':['get','color'],'fill-outline-color':'#fff8ea','fill-opacity':1}});
   map.addLayer({id:'people-selected',source:'people-focus',type:'circle',
     paint:{'circle-radius':['get','radius'],'circle-opacity':0,'circle-stroke-width':2.4,'circle-stroke-color':'#222f36'}});
   for(const l of levels)map.addLayer({id:'people-name-'+l.key,source:'people-points',type:'symbol',filter:['==',['get','level'],l.key],
@@ -211,8 +214,17 @@ function visibleRows(rows,map){
 }
 function network(mode){return mode==='komuter'?'komuter':'rapid-rail';}
 function boxPolygon([w,s,e,n]){return [[[w,s],[e,s],[e,n],[w,n],[w,s]]];}
-function linksFor(detail,lookup,zoom){
+function linksFor(detail,lookup,zoom,phase){
   if(!detail)return [];
+  if(phase){
+    const rows=(detail.residentFlows?.[phase]||[]).filter(p=>p.count>0&&p.id!==detail.zoneId&&lookup(p.id));
+    const max=Math.max(1,...rows.map(p=>p.count));
+    return rows.flatMap(p=>{
+      const other=lookup(p.id),outward=phase==='outbound';
+      const a=outward?detail:other,b=outward?other:detail;
+      return curve(a,b,zoom,outward?loss:gain,p.count,max,a.id,b.id,phase);
+    });
+  }
   const select=list=>list.filter(p=>p.id!==detail.id&&p.value>0&&lookup(p.id)).slice(0,4);
   const incoming=select(detail.inbound),outgoing=select(detail.outbound);
   const max=Math.max(1,...incoming.map(p=>p.value),...outgoing.map(p=>p.value));
@@ -220,7 +232,76 @@ function linksFor(detail,lookup,zoom){
     ...outgoing.flatMap(p=>curve(detail,lookup(p.id),zoom,loss,p.value,max,detail.id,p.id))];
 }
 
+
+// The dots show direction at a legible display speed, independent of the model clock.
+// A transparent canvas reprojects a few short paths during camera motion without
+// rebuilding regional GeoJSON tiles on each animation frame.
+function residentParticles(map){
+  const preference=window.matchMedia('(prefers-reduced-motion: reduce)');
+  let reduced=preference.matches;
+  let canvas=null,context=null,paths=[],pending=0,lastPaint=0,count=0,frame=0,sample=null;
+  function clear(){
+    cancelAnimationFrame(pending);pending=0;
+    canvas?.remove();canvas=null;context=null;count=0;sample=null;
+  }
+  function paint(now){
+    if(!canvas)return;
+    if(reduced||document.hidden){clear();return;}
+    pending=requestAnimationFrame(paint);
+    if(now-lastPaint<32)return;
+    lastPaint=now;frame++;
+    const host=map.getCanvas(),width=host.clientWidth,height=host.clientHeight;
+    if(!width||!height)return;
+    const ratio=Math.min(2,window.devicePixelRatio||1);
+    if(canvas.width!==Math.round(width*ratio)||canvas.height!==Math.round(height*ratio)){
+      canvas.width=Math.round(width*ratio);canvas.height=Math.round(height*ratio);
+    }
+    context.setTransform(ratio,0,0,ratio,0,0);context.clearRect(0,0,width,height);
+    count=0;sample=null;
+    for(const path of paths){
+      for(let i=0;i<path.dots;i++){
+        const fraction=(now/path.duration+path.seed+i/path.dots)%1;
+        const index=fraction*(path.vertices.length-1),segment=Math.floor(index),local=index-segment;
+        const a=path.vertices[segment],b=path.vertices[segment+1],coordinate=[a[0]+(b[0]-a[0])*local,a[1]+(b[1]-a[1])*local];
+        const point=map.project(coordinate);
+        if(point.x<0||point.y<0||point.x>width||point.y>height)continue;
+        context.beginPath();context.arc(point.x,point.y,path.radius,0,Math.PI*2);
+        context.fillStyle=path.color;context.fill();
+        context.strokeStyle='#fffcf2';context.lineWidth=1.4;context.stroke();count++;
+        if(!sample)sample={origin:path.origin,destination:path.destination,fraction,coordinate};
+      }
+    }
+  }
+  function sync(){
+    if(!paths.length||reduced||document.hidden){clear();return;}
+    if(canvas)return;
+    canvas=document.createElement('canvas');canvas.className='people-flow-particles';
+    canvas.setAttribute('aria-hidden','true');
+    Object.assign(canvas.style,{position:'absolute',inset:'0',width:'100%',height:'100%',pointerEvents:'none'});
+    context=canvas.getContext('2d');if(!context){clear();return;}
+    map.getCanvasContainer().append(canvas);pending=requestAnimationFrame(paint);
+  }
+  const onPreference=event=>{reduced=event.matches;sync();};
+  document.addEventListener('visibilitychange',sync);preference.addEventListener('change',onPreference);
+  return {
+    set(lines){
+      const max=Math.max(1,...lines.map(line=>line.properties.value));
+      paths=lines.map(({geometry,properties:p},i)=>{
+        const share=Math.sqrt(p.value/max);
+        return {vertices:geometry.coordinates,origin:p.origin,destination:p.destination,color:p.color,
+          dots:1+Math.round(3*share),radius:2.2+1.3*share,duration:3500+i*177,seed:i*.181};
+      });
+      sync();
+    },
+    status:()=>({particleCount:count,particleFrame:frame,particleSample:sample,reducedMotion:reduced}),
+    destroy(){clear();document.removeEventListener('visibilitychange',sync);preference.removeEventListener('change',onPreference);},
+  };
+}
+
 export function createPeopleLayer(map,events){
+  const particles=residentParticles(map);
+  let flowPhase=null,flowRoutes=[],flowKey='';
+  let frameSelection=false;
   let mode=null,run=null,minute=480,selected=null,data=null,error=null,revision=0,installed=false,destroyed=false;
   let timer=null,dirty=false,lastPaint=-Infinity,lastKey='',lastResolution='',pointCount=0,flowCount=0,renderMinute=null,visibleLevels=[];
   let optionRows=[],optionList=[],defaultId=null,pickLayers=[],rendered=new Map(),detailCache=null;
@@ -228,6 +309,7 @@ export function createPeopleLayer(map,events){
   const put=(id,fs)=>map.getSource(id)?.setData(featureCollection(fs));
   function clear(){
     if(installed)for(const id of sourceIds)put(id,[]);
+    particles.set([]);flowPhase=null;flowRoutes=[];flowKey='';
     lastKey='';lastResolution='';pointCount=flowCount=0;renderMinute=null;visibleLevels=[];pickLayers=[];rendered.clear();
   }
   function lookup(id){
@@ -275,9 +357,32 @@ export function createPeopleLayer(map,events){
     }
     const row=lookup(selected),drawn=rendered.get(selected);
     if(row&&drawn)focus.push(feature('Point',[row.lon,row.lat],{radius:drawn.radius+3}));
-    const links=row?linksFor(detail(selected,false),lookup,zoom):[];
-    pointCount=points.length;flowCount=links.length/2;
-    put('people-points',points);put('people-cells',cells);put('people-links',links);put('people-focus',focus);
+    const nextFlowKey=[mode,selected,mode==='rapid'?'day':hour,zoom.toFixed(2)].join('/');
+    if(nextFlowKey!==flowKey){
+      flowKey=nextFlowKey;
+      flowPhase=row&&presence?(hour<12?'outbound':'returning'):null;
+      const links=row?linksFor(detail(selected,false),lookup,zoom,flowPhase):[];
+      const lines=links.filter(f=>f.geometry.type==='LineString');
+      flowRoutes=lines.map(({properties:p})=>({origin:p.origin,destination:p.destination,count:p.value}));
+      flowCount=lines.length;put('people-links',links);
+      particles.set(flowPhase?lines:[]);
+      // Frame a phone's first regional selection above its card. Keep the camera
+      // steady across hour changes so the outward and return paths can be compared.
+      if(frameSelection && flowPhase && row.kind==='authority' && lines.length &&
+          map.getZoom()<9.5 && map.getContainer().clientWidth>=260 &&
+          map.getContainer().clientHeight>=380 && matchMedia('(max-width: 760px)').matches) {
+        const coordinates=lines.flatMap(line=>line.geometry.coordinates);
+        const lon=coordinates.map(p=>p[0]),lat=coordinates.map(p=>p[1]);
+        const bounds=[[Math.min(...lon),Math.min(...lat)],[Math.max(...lon),Math.max(...lat)]];
+        const camera=map.cameraForBounds(bounds,{maxZoom:9.6,bearing:0,padding:{
+          left:34,right:42,top:92,bottom:Math.min(194,map.getContainer().clientHeight*.32),
+        }});
+        if(camera)map.easeTo({...camera,pitch:0,duration:matchMedia('(prefers-reduced-motion: reduce)').matches?0:540});
+      }
+      frameSelection=false;
+    }
+    pointCount=points.length;
+    put('people-points',points);put('people-cells',cells);put('people-focus',focus);
     if(lastResolution!==primary.label){lastResolution=primary.label;notify();}
   }
   function schedule(force=false){
@@ -311,7 +416,7 @@ export function createPeopleLayer(map,events){
   }
   function select(id){
     if(id&&data&&!lookup(id))return false;
-    if(selected!==id){selected=id||null;detailCache=null;schedule(true);}
+    if(selected!==id){selected=id||null;frameSelection=!!selected;detailCache=null;schedule(true);}
     return true;
   }
   function hit(point,emit){
@@ -335,11 +440,14 @@ export function createPeopleLayer(map,events){
   }
   function status(options){
     const result={mode,ready:!!data,error,resolution:lastResolution,selectedId:selected,defaultId,pointCount,flowCount,
-      levels:visibleLevels,renderMinute,selectedPoint:rendered.get(selected||defaultId)||null};
+      levels:visibleLevels,renderMinute,flowPhase,flowRoutes,...particles.status(),selectedPoint:rendered.get(selected||defaultId)||null};
     if(options?.rendered&&data&&pickLayers.length){
       const distinct=layers=>new Set(map.queryRenderedFeatures(undefined,{layers}).map(f=>f.properties.id)).size;
       result.renderedPoints=distinct(pickLayers);
       result.renderedLabels=distinct(visibleLevels.map(key=>'people-name-'+key));
+      result.renderedArrows=new Set(map.queryRenderedFeatures(undefined,{layers:[
+        mode==='presence'?'people-resident-directions':'people-directions'
+      ]}).map(f=>f.properties.origin+'/'+f.properties.destination)).size;
     }
     return result;
   }
@@ -350,6 +458,6 @@ export function createPeopleLayer(map,events){
     setTime(value){minute=normTime(value);schedule();},
     setSelection:select,pick:hit,detail,options:()=>optionList,
     status,
-    destroy(){destroyed=true;revision++;clearTimeout(timer);map.off('move',onMove);map.off('moveend',onMove);},
+    destroy(){destroyed=true;revision++;clearTimeout(timer);particles.destroy();map.off('move',onMove);map.off('moveend',onMove);},
   };
 }

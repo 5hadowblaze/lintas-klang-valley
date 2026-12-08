@@ -50,7 +50,7 @@ const s = {
   peopleMode: initialPeopleMode,
   lastPeopleMode: initialPeopleMode || 'presence',
   peopleId: initialPeopleMode ? query.get('place') || null : null,
-  peoplePicked: false,
+  peoplePicked: !!(initialPeopleMode && query.get('place')),
   peopleSide: 'main',
   minute: initialMinute,
   period: periodOf(initialMinute),
@@ -361,7 +361,10 @@ function camera(source, c) {
 }
 async function initCity(target, which) {
   const city = await createCity(target, {
-    onPick: (p) => { $('#people-quick').hidden = true; selection({ ...p, mapSide: which }); },
+    onPick: (p) => {
+      if (s.peopleMode) selectPeople(null,which,false);
+      selection({ ...p, mapSide: which });
+    },
     onPeoplePick: (p) => selectPeople(p.id, which),
     onPeopleUpdate: () => { if (s.peopleMode) peoplePanel(); },
     onCamera: (c) => camera(which, c),
@@ -399,6 +402,14 @@ function navigatePlace(p) {
   $('#place-search').value = '';
   document.body.classList.remove('panel-open');
   s.city?.follow(null);
+  if (s.peopleMode === 'presence' && p.kind === 'zone') {
+    const zoom = s.city?.getCamera().zoom;
+    const reframe = matchMedia('(max-width: 760px)').matches && zoom < 9.5 && s.peopleId !== p.id;
+    selectPeople(p.id);
+    if (!reframe && Number.isFinite(zoom)) s.city.flyTo(p.coordinates, Math.min(9.4, zoom));
+    return;
+  }
+  if (s.peopleMode) selectPeople(null,'main',false);
   s.city?.flyTo(p.coordinates, p.zoom || 14.5);
   if (p.kind === 'place' && p.id === 'sentral') {
     const station = s.searchIndex.find(
@@ -415,6 +426,8 @@ function search() {
         .filter((p) => p.name?.toLowerCase().includes(val))
         .sort(
           (a, b) =>
+            (s.peopleMode === 'presence' ? Number(b.kind === 'zone' && b.name.toLowerCase() === val) -
+              Number(a.kind === 'zone' && a.name.toLowerCase() === val) : 0) ||
             Number(b.name.toLowerCase().startsWith(val)) -
             Number(a.name.toLowerCase().startsWith(val)),
         )
@@ -424,7 +437,7 @@ function search() {
     ? rows
         .map(
           (p) =>
-            `<button data-search-id="${s.searchIndex.indexOf(p)}">${icon(p.kind === 'station' ? 'train-front' : p.kind === 'road' ? 'route' : 'map-pin', 16)}<span>${e(p.name)}<small>${e(p.detail || p.kind)}</small></span></button>`,
+            `<button data-search-id="${s.searchIndex.indexOf(p)}">${icon(p.kind === 'station' ? 'train-front' : p.kind === 'road' ? 'route' : 'map-pin', 16)}<span>${e(p.name)}<small>${e(s.peopleMode === 'presence' && p.kind === 'zone' ? 'Resident journeys by area' : p.detail || p.kind)}</small></span></button>`,
         )
         .join('')
     : '<p>No matching place in this inventory.</p>';
@@ -1141,7 +1154,7 @@ document.addEventListener(
       return;
     }
     if (t.id === 'people-focus') {
-      selectPeople(t.value, s.compare ? s.peopleSide : 'main', false);
+      selectPeople(t.value, s.compare ? s.peopleSide : 'main');
       return;
     }
     if (t.id === 'road-engine') {
@@ -1300,9 +1313,10 @@ Object.defineProperty(window, 'lintasDiagnostics', {
   value: (options = {}) => ({
     runId: s.active?.runId,
     scenarioId: s.scenario?.runId,
-    people: s.city?.peopleStatus?.(),
+    people: s.city?.peopleStatus?.({rendered:!!options.rendered}),
     ...(options.people ? (() => {
-      const detail = s.city?.peopleDetail?.(s.peopleId || undefined) || s.city?.peopleDetail?.();
+      const requestedId = typeof options.people === 'string' ? options.people : s.peopleId;
+      const detail = s.city?.peopleDetail?.(requestedId || undefined) || s.city?.peopleDetail?.();
       return {peopleDetail:detail,peopleScreen:detail && s.city.project([detail.lon,detail.lat])};
     })() : {}),
     camera: s.city?.getCamera(),

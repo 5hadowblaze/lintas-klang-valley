@@ -215,20 +215,30 @@ function createModel(run,geo,railEvidence) {
       weights[c].forEach((w,j)=>v[j]+=w);selection.set(z,v);
     }
     const origins=new Map(),destinations=new Map();
+    const residentDepartures = new Float64Array(n);
+    const residentReturns = new Float64Array(n);
     let home=0,residentPopulation=0,visitors=0,travelling=0;
     for(const [i,w] of selection){
       const z=frame.zones[i];home+=z.home*w[0];residentPopulation+=z.residentPopulation*w[0];travelling+=z.homeTravel*w[0];
       PURPOSES.forEach((a,j)=>{visitors+=z.activities[a]*w[j+1];travelling+=z.destinationTravel[j]*w[j+1]});
       for(let j=0;j<n;j++){
         const incoming=perHour[j*n+i][frame.hour],outgoing=perHour[i*n+j][frame.hour];
-        const arrivals=sum(incoming.retA)*w[0]+sum(incoming.outA.map((v,k)=>v*w[k+1]));
-        const departures=sum(outgoing.outD)*w[0]+sum(outgoing.retD.map((v,k)=>v*w[k+1]));
+        const leaveHome = sum(outgoing.outD) * w[0];
+        const arriveHome = sum(incoming.retA) * w[0];
+        residentDepartures[j] += leaveHome;
+        residentReturns[j] += arriveHome;
+        const arrivals=arriveHome+sum(incoming.outA.map((v,k)=>v*w[k+1]));
+        const departures=leaveHome+sum(outgoing.retD.map((v,k)=>v*w[k+1]));
         origins.set(ids[j],(origins.get(ids[j])||0)+arrivals);
         destinations.set(ids[j],(destinations.get(ids[j])||0)+departures);
       }
     }
     const rank=map=>[...map].filter(([,people])=>people>.001).map(([zone,people])=>({id:zone,zone,people})).sort((a,b)=>b.people-a.people);
-    return {id,minute:frame.minute,hour:frame.hour,residentPopulation,home,visitors,travelling,present:home+visitors+travelling,
+    const rankResidentAreas = counts => run.zones
+      .map(({id,name},j) => ({id,name:name || id,count:counts[j]}))
+      .sort((a,b) => b.count-a.count);
+    const residentFlows = {outbound:rankResidentAreas(residentDepartures), returning:rankResidentAreas(residentReturns)};
+    return {id,residentFlows,minute:frame.minute,hour:frame.hour,residentPopulation,home,visitors,travelling,present:home+visitors+travelling,
       arrivals:sum([...origins.values()]),departures:sum([...destinations.values()]),topOrigins:rank(origins),topDestinations:rank(destinations)};
   }
   return {at,detail,diagnostics};
