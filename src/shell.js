@@ -22,7 +22,7 @@ export const shell = `
   <div id="layer-pop" hidden></div><div id="compare-labels" hidden><b>Baseline</b><b>Scenario</b></div>
   <div id="map-message" role="status"></div><div id="drawing-bar" hidden>Click the map to add vertices. ${button('finish-draw', 'check', 'Finish')}${iconButton('cancel-draw', 'x', 'Cancel drawing')}</div>
   <div class="camera-tools"><div class="camera-strip">${iconButton('zoom-in', 'plus', 'Zoom in')}${iconButton('zoom-out', 'minus', 'Zoom out')}<span></span>${iconButton('reset', 'scan', 'Fit region')}${iconButton('orbit', 'rotate-cw', 'Orbit map')}</div><button class="camera-view" data-action="view" title="Toggle overhead and pitched view">3D</button></div>
-  <div class="map-bottom"><button class="show-panel" data-action="panel">${icon('panel-left')}<span>Inspector</span></button><div id="map-legend"></div></div>
+  <div class="map-bottom"><button class="show-panel" data-action="panel">${icon('panel-left')}<span>Inspector</span></button><button class="case-launch" data-action="cases">${icon('route',16)}Trip studies</button><div id="map-legend"></div></div>
   <div id="selection" hidden></div>
  </div>
  <footer class="playback">

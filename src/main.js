@@ -795,7 +795,31 @@ function changeView() {
   else s.city?.topDown();
   $('.camera-view').textContent = s.view3d ? '3D' : '2D';
 }
+function commuteExamples() {
+  return (s.active?.examples || []).filter(j =>
+    j.origin === 'petaling-jaya' && j.destination === 'kuala-lumpur' &&
+    j.period === 'am' && ['transit', 'bike_transit'].includes(j.mode));
+}
+function tripStudies() {
+  const trips = commuteExamples();
+  modal('Trip studies', `<div class="dialog-body case-list">
+    <section><h3>Petaling Jaya to Kuala Lumpur</h3><p>Compare morning commutes in the active model. Select an itinerary to follow its legs on the map.</p>
+    ${trips.map(j => `<button data-action="case-${e(j.mode)}"><span><strong>${j.mode === 'transit' ? 'Walk to transit' : 'Cycle to transit'}</strong><small>${j.legs.map(l => e(info(l.mode)[0])).join(' → ')}</small></span><b>${num(j.minutes, 1)} min</b></button>`).join('') || '<p>No matching examples are available for this run.</p>'}</section>
+    <section><h3>What if Kajang feeders ran twice as often?</h3><p>Compare estimated travel times and the jobs or services within reach under two schedules.</p>${button('kajang-access', 'git-compare-arrows', 'Compare feeder schedules')}</section>
+    <section><h3>Where did Rawang riders travel?</h3><p>Explore KTM ticket transactions for 08:00 MYT on 15 October 2025.</p><a href="${sitePath('/')}?view=komuter&amp;place=ktmb%3A17800&amp;hour=8">View Rawang station evidence →</a></section></div>`);
+}
+function openCommute(mode) {
+  const trip = commuteExamples().find(j => j.mode === mode);
+  if (!trip) return;
+  $('#dialog').close();
+  nav('explore', 'journeys');
+  follow(trip);
+  $('.journey-summary')?.scrollIntoView({block: 'nearest'});
+}
 const actions = {
+  cases: tripStudies,
+  'case-transit': () => openCommute('transit'),
+  'case-bike_transit': () => openCommute('bike_transit'),
   'people-details': () => nav('explore', 'people'),
   'people-locate': () => {
     const city = s.compare && s.peopleSide === 'other' ? s.other : s.city;

@@ -176,8 +176,8 @@ export async function showDialog(action, s) {
     regionalReport(r, action === 'zone-report' ? s.selected?.id : 'all');
     return;
   }
-  if (action === 'access') {
-    accessReport(r, await fetchJSON('/diagnostics/r5-access.json'));
+  if (action === 'access' || action === 'kajang-access') {
+    accessReport(r, await fetchJSON('/diagnostics/r5-access.json'), action === 'kajang-access' ? 'kajang' : undefined);
     return;
   }
   if (action === 'engines') {
