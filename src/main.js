@@ -42,10 +42,14 @@ const query = new URLSearchParams(location.search);
 const requestedView = query.get('view');
 const initialHour = query.has('hour') ? Number(query.get('hour')) : 8;
 const initialMinute = Number.isInteger(initialHour) && initialHour >= 0 && initialHour < 24 ? 60*initialHour : 480;
-const initialPeopleMode = requestedView === 'transport' ? null :
+const missionLanding = !requestedView && !query.has('place') && !query.has('hour');
+const initialPeopleMode = missionLanding || requestedView === 'transport' ? null :
   ['komuter','rapid'].includes(requestedView) ? requestedView : 'presence';
 const s = {
-  nav: 'explore',
+  nav: missionLanding ? 'scenarios' : 'explore',
+  missionTool: 'feeder_frequency',
+  missionValue: 2,
+  missionRun: null,
   tab: initialPeopleMode ? 'people' : 'overview',
   peopleMode: initialPeopleMode,
   lastPeopleMode: initialPeopleMode || 'presence',
@@ -78,6 +82,7 @@ const s = {
   editType: 'feeder_frequency',
   editZone: 'kajang',
   editValue: 2,
+  editingPlanIndex: null,
   geometry: null,
   year: 2025,
   saved: saved(),
@@ -146,7 +151,7 @@ function render() {
   document.body.dataset.workspace = s.nav;
   document
     .querySelectorAll('button[data-nav]')
-    .forEach((n) => n.classList.toggle('active', n.dataset.nav === s.nav));
+    .forEach((n) => n.classList.toggle('active', n.dataset.nav === (s.nav === 'mission' ? 'scenarios' : s.nav)));
   $('[data-action="toggle-compare"]').classList.toggle('on', s.compare);
   $('#run-status').textContent = s.observed
     ? historyMode()
@@ -375,7 +380,7 @@ async function initCity(target, which) {
         !booleanValid(feature) ||
         (g.type === 'LineString'
           ? lengthKm(feature) < 0.01
-          : areaM2(feature) < 10)
+          : g.type === 'Polygon' && areaM2(feature) < 10)
       ) {
         notify(
           'Draw a valid route longer than 10 m or an area larger than 10 m²',
@@ -384,6 +389,7 @@ async function initCity(target, which) {
         return;
       }
       s.geometry = g;
+      document.body.classList.add('panel-open');
       s.city?.setDrawing(null);
       $('#drawing-bar').hidden = true;
       render();
@@ -711,6 +717,7 @@ async function runScenario(spec, refresh = true) {
     s.reference = result.comparisonRunId
       ? await fetchJSON('/api/v1/runs/' + result.comparisonRunId)
       : s.baseline;
+    s.editingPlanIndex = null;
     s.scenario = result;
     s.active = result;
     s.observed = false;
@@ -736,11 +743,12 @@ function scenarioSpec() {
   if (s.editType === 'close_road') edit.linkId = $('#edit-link')?.value;
   const year = Number($('#edit-year')?.value || s.year);
   const previous = (s.scenario?.scenario?.edits || []).filter(
-    (x) =>
+    (x, index) => index !== s.editingPlanIndex &&
       !(
         x.type === edit.type &&
         x.zoneId === edit.zoneId &&
-        x.linkId === edit.linkId
+        x.linkId === edit.linkId &&
+        ((!x.geometry && !edit.geometry) || JSON.stringify(x.geometry) === JSON.stringify(edit.geometry))
       ),
   );
   return {
@@ -817,6 +825,16 @@ function openCommute(mode) {
   $('.journey-summary')?.scrollIntoView({block: 'nearest'});
 }
 const actions = {
+  mission: () => nav('mission'),
+  'mission-replay': async () => {
+    if (!s.compare) await compare();
+    if (s.compare) {
+      document.body.classList.remove('panel-open');
+      setTime(480);
+      s.playing = !matchMedia('(prefers-reduced-motion: reduce)').matches;
+      updateClock(true);
+    }
+  },
   cases: tripStudies,
   'case-transit': () => openCommute('transit'),
   'case-bike_transit': () => openCommute('bike_transit'),
@@ -876,9 +894,12 @@ const actions = {
     ),
   draw: () => {
     document.body.classList.remove('panel-open');
+    $('#drawing-bar').firstChild.textContent = s.editType === 'new_station'
+      ? 'Tap the map to place a station. ' : 'Tap vertices on the map, then finish. ';
+    $('[data-action="finish-draw"]').hidden = s.editType === 'new_station';
     $('#drawing-bar').hidden = false;
     s.city?.setDrawing(
-      s.editType === 'rezoning'
+      s.editType === 'new_station' ? 'point' : s.editType === 'rezoning'
         ? 'polygon'
         : s.editType === 'feeder_route'
           ? 'street'
@@ -909,6 +930,7 @@ const actions = {
   'reset-scenario': async () => {
     if (s.compare) await compare(false);
     s.scenario = null;
+    s.editingPlanIndex = null;
     s.reference = null;
     s.active = s.baseline;
     s.geometry = null;
@@ -1111,7 +1133,26 @@ document.addEventListener(
       updateClock(true);
       return;
     }
-    if (b.dataset.action) await handleAction(b.dataset.action);
+    if (b.dataset.editPlan != null) {
+      const index = Number(b.dataset.editPlan);
+      const edit = s.scenario.scenario.edits[index];
+      s.editingPlanIndex = index;
+      s.editType = edit.type;
+      s.editZone = edit.zoneId;
+      s.editValue = edit.value;
+      s.geometry = edit.geometry || null;
+      s.year = s.scenario.scenario.year;
+      s.assumption = s.scenario.scenario.assumption;
+      render();
+      if (edit.linkId) $('#edit-link').value = edit.linkId;
+      $('#edit-type').focus();
+    } else if (b.dataset.buildTool) {
+      s.editingPlanIndex = null;
+      s.editType = b.dataset.buildTool;
+      s.editValue = edits[s.editType][1];
+      s.geometry = null;
+      render();
+    } else if (b.dataset.action) await handleAction(b.dataset.action);
     else if (b.dataset.nav) nav(b.dataset.nav);
     else if (b.dataset.tab) nav('explore', b.dataset.tab);
     else if (b.dataset.place)
@@ -1200,11 +1241,18 @@ document.addEventListener(
       render();
     }
     if (t.id === 'edit-type') {
+      s.editingPlanIndex = null;
       s.editType = t.value;
       s.editValue = edits[t.value][1];
       s.geometry = null;
       render();
     }
+    if (t.id === 'mission-tool') {
+      s.missionTool = t.value;
+      s.missionValue = 2;
+      render();
+    }
+    if (t.id === 'mission-value') s.missionValue = Number(t.value);
     if (t.id === 'edit-value') s.editValue = Number(t.value);
     if (t.id === 'edit-zone') {
       s.editZone = t.value;
@@ -1241,6 +1289,21 @@ document.addEventListener('submit', (ev) => {
   ev.preventDefault();
   guard(async () => {
     if (ev.target.id === 'journey-form') await trace();
+    if (ev.target.id === 'mission-form' && s.baseline && !s.busy) {
+      const type = s.missionTool;
+      const value = Number($('#mission-value').value);
+      s.missionValue = value;
+      const result = await runScenario({...s.baseline.scenario,
+        id: edits[type][0] + ' · Kajang', edits: [{type, zoneId: 'kajang', value}]});
+      if (result) {
+        s.missionRun = result.runId;
+        setTime(480);
+        const zone = result.zones.find(z => z.id === 'kajang');
+        if (zone) s.city?.flyTo([zone.lon, zone.lat], 10.5);
+        render();
+        document.querySelector('#mission-debrief')?.focus();
+      }
+    }
     if (ev.target.id === 'scenario-form') await runScenario(scenarioSpec());
   })();
 });

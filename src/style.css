@@ -1438,3 +1438,11 @@ body[data-workspace='scenarios'] .side-foot {
 .case-list button + button { margin-top: 6px; }
 .case-list button b { margin-left: auto; white-space: nowrap; }
 .case-list small { display: block; margin-top: 4px; }
+.mission-table { width: 100%; border-collapse: collapse; font-size: 12px; font-variant-numeric: tabular-nums; }
+.mission-table caption { text-align: left; padding-bottom: 8px; }
+.mission-table td, .mission-table th { padding: 8px 3px; border-bottom: 1px solid #d3ded7; text-align: right; }
+.mission-table th:first-child { text-align: left; font-weight: 550; }
+.mission-table td:last-child { color: #194e43; font-weight: 700; }
+.build-tools { display: grid; grid-template-columns: 1fr 1fr; gap: 5px; margin-bottom: 14px; }
+.build-tools button { display: flex; align-items: center; gap: 6px; padding: 8px; min-height: 43px; text-align: left; border: 1px solid #c6d4cc; border-radius: 6px; }
+.build-tools button[aria-pressed="true"] { background: #194e43; color: white; }

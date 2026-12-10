@@ -1,5 +1,6 @@
 import './follow.css';
 import maplibregl from 'maplibre-gl';
+import booleanPointInPolygon from '@turf/boolean-point-in-polygon';
 import {Protocol} from 'pmtiles';
 import {sitePath} from '../paths.js';
 import {registerPagesArchives} from './pages-archives.js';
@@ -164,7 +165,7 @@ export async function createCity(container,events={}){
   });
   let classifyGrade=()=>null,structureData=empty(),matchGPS=null,lastSnapshots=[];
   let activeFollow=null,followDelay=0,drawing=null,vertices=[],actors=[],schedules=[],traffic=[];
-  let drawRevision=0,drawingPending=false;
+  let drawRevision=0,drawingPending=false,buildBoundary=[];
   let overlay,lastStamp=-Infinity,lastClock=-1,lastSource=-Infinity,routeFeatures=empty();
   let nativeVehicles=[],nativeById=new Map(),weakSegments=new Set(),tileWindow=null,windowActors=null,lastWindowCheck=-Infinity;
   let marker=null,tagTitle=null,tagNote=null,trackedForStats=null,trackingMode=null;
@@ -394,6 +395,10 @@ export async function createCity(container,events={}){
   map.on('dragstart',()=>{if(activeFollow)stopFollowing();});
   map.on('click',e=>{
     const coords=e.lngLat.toArray();
+    if(drawing && !buildBoundary.some(f=>booleanPointInPolygon(coords,f))){
+      events.onDrawError?.('Choose a location inside the Klang Valley study boundary.');return;
+    }
+    if(drawing==='point'){events.onDraw?.({type:'Point',coordinates:coords});return;}
     if(drawing){if(!drawingPending){vertices.push(coords);drawRevision++;drawPreview();}return;}
     const xy=e.point;
     if(people.pick(xy,true))return;
@@ -426,6 +431,7 @@ export async function createCity(container,events={}){
   const feed=Promise.all([json('/data/routes.geojson',empty()),json('/data/stations.geojson',empty()),json('/data/boundary.geojson',empty()),json('/data/service-patterns.json',{}),json('/city/structures.geojson',empty()),json('/city/komuter.json',{}),json('/city/airport-rail.geojson',empty())])
     .then(([r,st,boundary,patterns,structures,komuter,airport])=>{
       if(destroyed)return;
+      buildBoundary=boundary.features;
       structureData=structures;choose('structures',structures);classifyGrade=railIndex(structures);
       routeFeatures=normalizeRoutes(r);const stops=fc(st.features.map(f=>({...f,properties:{...f.properties,mode:stopMode(f.properties)}})));
       const ktm=matchedKomuter(routeFeatures,patterns,komuter);
