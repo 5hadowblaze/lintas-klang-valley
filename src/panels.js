@@ -159,16 +159,29 @@ function scenario(s) {
   const opts = zopts(s);
   const [name, base, min, max, step, unit] = edits[s.editType];
   const saved = s.saved || [];
-  return `${title(s, 'Scenario studio', 'Edit the network and compare outcomes.')}<div class="content">${section(
-    'Intervention',
-    `<form id="scenario-form">${label(
+  const groups = [
+    ['Stations & stops','train-front','new_station',['new_station','step_free']],
+    ['Buses','bus','feeder_frequency',['feeder_frequency','feeder_route','bus_lane']],
+    ['Trains','tram-front','rail_frequency',['rail_frequency','rail_extension']],
+    ['Streets & active travel','bike','crossing',['crossing','cycle_route','close_road','parking','toll','taxi_pickup']],
+  ];
+  const help = {
+    new_station: 'Place a station to model a connection from its nearest reporting zone. Without a pin, the model uses the selected authority centre.',
+    feeder_route: 'Draw from a pickup point towards rail. The model links a feeder ending within 5 km of a matching boarding station and adjusts service in the affected zones.',
+    rail_extension: 'Draw between different reporting zones to model a new rail connection. Within one zone the model adjusts local access only.',
+    cycle_route: 'The alignment selects reporting zones where the model improves cycling speed.',
+    step_free: 'Test a zone-wide access improvement using modelled journey times.',
+  };
+  return `${title(s, 'Build the network', 'Klang Valley transport sandbox')}<div class="content">${section(
+    'Build tools',
+    `<div class="build-tools">${groups.map(([name,ic,tool,types]) => `<button type="button" data-build-tool="${tool}" aria-pressed="${types.includes(s.editType)}">${icon(ic,18)}${name}</button>`).join('')}</div><form id="scenario-form">${label(
       'Change',
       select(
         'edit-type',
         Object.entries(edits).map(([k, v]) => [k, v[0]]),
         s.editType,
       ),
-    )}${label('Local authority', select('edit-zone', opts, s.editZone))}${
+    )}${help[s.editType] ? '<p class="fine">'+help[s.editType]+'</p>' : ''}${label('Local authority', select('edit-zone', opts, s.editZone))}${
       s.editType === 'close_road'
         ? label(
             'Directed link',
@@ -183,7 +196,7 @@ function scenario(s) {
             ),
           )
         : ''
-    }${label(name, `<div class="number-field"><input id="edit-value" type="number" required min="${min}" max="${max}" step="${step}" value="${s.editValue ?? base}"><span>${unit}</span></div>`)}${['feeder_route', 'rail_extension', 'rezoning', 'cycle_route'].includes(s.editType) ? button('draw', 'pencil-ruler', s.geometry ? 'Redraw geometry' : 'Draw on map', 'class="outline full"') : ''}${label(
+    }${label(name, `<div class="number-field"><input id="edit-value" type="number" required min="${min}" max="${max}" step="${step}" value="${s.editValue ?? base}"><span>${unit}</span></div>`)}${['new_station','feeder_route', 'rail_extension', 'rezoning', 'cycle_route'].includes(s.editType) ? button('draw', 'pencil-ruler', s.geometry ? 'Edit placement on map' : s.editType === 'new_station' ? 'Place station on map' : 'Draw on map', 'class="outline full"') : ''}${label(
       'Evaluation year',
       select(
         'edit-year',
@@ -205,8 +218,10 @@ function scenario(s) {
         ],
         s.assumption || 'central',
       ),
-    )}<button type="submit" class="primary full" ${s.busy ? 'disabled' : ''}>${icon('play', 15)}${s.busy ? 'Running scenario…' : 'Run scenario'}</button></form>`,
+    )}<button type="submit" class="primary full" ${s.busy ? 'disabled' : ''}>${icon('play', 15)}${s.busy ? 'Running scenario…' : s.editingPlanIndex != null ? 'Run revised plan' : 'Run scenario'}</button></form>`,
   )}
+ ${s.scenario ? section('Plan contents', '<ul>'+s.scenario.scenario.edits.map((edit,i) => '<li><button type="button" class="text-btn" data-edit-plan="'+i+'">Edit '+e(edits[edit.type]?.[0] || edit.type)+' · '+e(edit.zoneId || 'all')+' · '+num(edit.value,2)+'</button></li>').join('')+'</ul>') : ''}
+ ${button('mission','flag','Try the Kajang access challenge','class="outline full"')}
  ${s.scenario ? section('Compared with baseline', deltaTable(s) + `${button('inspect-change', 'route', 'Inspect largest flow change', 'class="text-btn full"')}<div class="action-pair">${button('toggle-compare', 'columns-2', s.compare ? 'Single map' : 'Compare maps', 'class="outline"')}${button('save', 'save', 'Save', 'class="outline"')}</div><div class="action-pair">${button('growth', 'building-2', 'Growth', 'class="text-btn"')}${button('reset-scenario', 'rotate-ccw', 'Reset edits', 'class="text-btn"')}</div>`) : ''}
  ${section(
    'Detailed road assignment',
@@ -224,7 +239,7 @@ function scenario(s) {
    )}${button('native', 'cpu', 'Run MATSim', 'class="outline full" ' + (s.busy ? 'disabled' : ''))}`,
  )}
  ${section('Saved scenarios', saved.length ? `<div class="link-list">${saved.map((v, i) => `<button data-saved="${i}">${icon('git-branch', 16)}<span>${e(v.id)}</span>${icon('chevron-right', 14)}</button>`).join('')}</div>` : '<p class="fine">Saved scenarios will appear here on this device.</p>')}
- ${button('import', 'upload', 'Import scenario or evidence', 'class="outline full"')}</div>`;
+ ${button('cases','route','Explore trips and station evidence','class="outline full"')}${button('import', 'upload', 'Import scenario or evidence', 'class="outline full"')}</div>`;
 }
 export function deltaTable(s) {
   const a = (s.reference || s.baseline)?.summary,
@@ -264,7 +279,40 @@ function evidence(s) {
     )
     .join('')}</div></div>`;
 }
+function missionDebrief(s) {
+  if (!s.scenario || s.missionRun !== s.scenario.runId) return '';
+  const runs = [s.reference || s.baseline, s.scenario];
+  const zones = runs.map(run => run.zones.find(zone => zone.id === 'kajang'));
+  if (zones.some(zone => !zone?.periods?.am)) return '';
+  const measures = [
+    ['Jobs within 45 min by transit', zones.map(z => z.access?.am?.transit?.['45']), 0],
+    ['Mean journey time (min)', zones.map(z => z.periods.am.meanMinutes), 2],
+    ['Walking (person-min)', zones.map(z => z.periods.am.walkingMinutes), 0],
+    ['Road vehicle distance (km)', zones.map(z => z.periods.am.vehicleKm), 0],
+  ];
+  const edit = s.scenario.scenario.edits[0];
+  return `<section class="group" id="mission-debrief" tabindex="-1"><h3>Decision debrief</h3>
+    <p>${e(edits[edit.type][0])} · ${num(edit.value, 2)} ${e(edits[edit.type][5])}</p>
+    <table class="mission-table"><caption>Kajang origins · modelled morning peak</caption>
+    <thead><tr><th scope="col">Measure</th><th scope="col">Baseline</th><th scope="col">Trial</th></tr></thead>
+    <tbody>${measures.map(([label,values,digits]) => `<tr><th scope="row">${label}</th>${values.map(v => `<td>${num(v,digits)}</td>`).join('')}</tr>`).join('')}</tbody></table>
+    <p class="fine">Job access is estimated from the reporting zone. Walking totals cover all modelled journeys starting in Kajang.</p>
+    ${button('mission-replay','columns-2','Replay both maps at 08:00','class="primary full"')}
+    <p class="fine">Scrub the timeline to inspect other periods. The debrief summarises the morning peak.</p></section>`;
+}
+function mission(s) {
+  const feeder = s.missionTool === 'feeder_frequency';
+  return `${title(s, 'Klang Valley policy lab', 'Kajang · 2025 baseline')}<div class="content">${section('Improve access from Kajang',
+    `<p>Can more residents reach jobs within 45 minutes by transit? Test a change, then weigh access against walking time and road travel.</p>
+    <form id="mission-form">${label('Policy lever', select('mission-tool', [['feeder_frequency','Feeder service frequency'],['parking','Parking charge']],s.missionTool))}
+    ${label(feeder ? 'Service frequency' : 'Parking charge change',select('mission-value',
+      (feeder ? [1.5,2,3] : [1,2,4]).map(v => [v,feeder ? v+'× baseline service' : '+RM '+v]),s.missionValue))}
+    <button class="primary full" ${s.busy || !s.active ? 'disabled' : ''}>${icon('play',16)}${s.busy ? 'Running trial…' : 'Run Kajang trial'}</button></form>`)}
+    ${missionDebrief(s)}
+    <div class="link-list">${button('go-scenarios','sliders-horizontal','Open full scenario studio')}${button('cases','route','Explore trips and station evidence')}</div></div>`;
+}
 export function panel(s) {
+  if (s.nav === 'mission') return mission(s);
   if (s.nav === 'scenarios') return scenario(s);
   if (s.nav === 'evidence') return evidence(s);
   return `${s.tab === 'people' ? title(s, 'People through the day', s.peopleMode === 'presence' && s.active?.scenario.year > 2025 ? s.active.scenario.year+' scenario · representative weekday' : 'Wednesday 15 October 2025') : title(s, 'Klang Valley', 'Multimodal transport simulation')}<div class="panel-tabs">${tab('people', 'People', s, 'users-round')}${tab('overview', 'Overview', s, 'chart-no-axes-column')}${tab('journeys', 'Journeys', s, 'route')}</div><div class="content">${s.tab === 'people' ? peopleInspector() : s.tab === 'journeys' ? journeys(s) : overview(s)}</div>`;
