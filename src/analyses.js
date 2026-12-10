@@ -25,9 +25,9 @@ function live(title, draw) {
   };
   redraw();
 }
-export function accessReport(r, data) {
+export function accessReport(r, data, origin = 'petaling-jaya') {
   live('Jobs and services within reach', (v) => {
-    const o = v.area || 'petaling-jaya',
+    const o = v.area || origin,
       mode = v.travel || 'public transport',
       minutes = v.threshold || '45',
       opportunity = v.opportunity || 'jobs',

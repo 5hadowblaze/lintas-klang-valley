@@ -1407,3 +1407,34 @@ body[data-workspace='scenarios'] .side-foot {
     display: none;
   }
 }
+
+.case-launch {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 40px;
+  padding: 0 12px;
+  border-radius: 7px;
+  background: #194e43;
+  color: white;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.case-list section + section { border-top: 1px solid #d3ded7; margin-top: 18px; padding-top: 16px; }
+.case-list h3 { margin: 0; }
+.case-list p { margin: 6px 0 12px; }
+.case-list button, .case-list a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  border-radius: 6px;
+  background: #edf4ef;
+  color: #194e43;
+  text-align: left;
+}
+.case-list button + button { margin-top: 6px; }
+.case-list button b { margin-left: auto; white-space: nowrap; }
+.case-list small { display: block; margin-top: 4px; }
